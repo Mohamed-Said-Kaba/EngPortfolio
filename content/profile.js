@@ -2,10 +2,10 @@
 window.SITE = window.SITE || {};
 window.SITE.profile = {
   "kpis": [
-    { "value": "20+", "label": { "fr": "structures conçues et calculées", "en": "structures designed and calculated" } },
+    { "value": "30+", "label": { "fr": "structures conçues et calculées", "en": "structures designed and calculated" } },
     { "value": "50+", "label": { "fr": "plans d'exécution et IFC pilotés", "en": "execution and IFC drawings managed" } },
     { "value": "50+", "label": { "fr": "notes de calcul détaillées", "en": "detailed calculation notes" } },
-    { "value": "5+", "label": { "fr": "outils d'ingénierie développés", "en": "engineering tools developed" } }
+    { "value": "10+", "label": { "fr": "outils d'ingénierie développés", "en": "engineering tools developed" } }
   ],
   "timeline": [
     {
@@ -58,12 +58,12 @@ window.SITE.profile = {
   ],
   "certifications": [
     { "title": "Construction Project Management", "meta": { "fr": "Columbia University, Coursera \u00b7 en cours", "en": "Columbia University, Coursera \u00b7 in progress" } },
-    { "title": { "fr": "Les fondements de la gestion de projet", "en": "Project Management Foundations" }, "meta": { "fr": "LinkedIn Learning, agr\u00e9\u00e9 PMI \u00b7 2026", "en": "LinkedIn Learning, PMI-approved \u00b7 2026" } },
-    { "title": "FEM, Linear & Nonlinear Analysis", "meta": "Coursera \u00b7 2023" },
-    { "title": "BIM Application for Engineers", "meta": "National Taiwan University, Coursera \u00b7 2023" },
-    { "title": { "fr": "Formations techniques JESA : 17 modules", "en": "JESA technical training: 17 modules" }, "meta": { "fr": "Charges de vent et de s\u00e9isme ASCE 7, calcul dynamique des fondations d\u0027\u00e9quipements, EC8, pipe racks, sp\u00e9cifications b\u00e9ton, protection anticorrosion \u00b7 2025", "en": "ASCE 7 wind and seismic loads, dynamic analysis of equipment foundations, EC8, pipe racks, concrete specifications, corrosion protection \u00b7 2025" } },
-    { "title": { "fr": "Dynamo et Revit API pour l\u0027ing\u00e9nierie", "en": "Dynamo and Revit API for engineering" }, "meta": { "fr": "Dynamo de z\u00e9ro, Revit vers Robot Structural Analysis, Generative Design \u00b7 Udemy et LinkedIn Learning", "en": "Dynamo from scratch, Revit to Robot Structural Analysis, Generative Design \u00b7 Udemy and LinkedIn Learning" } },
-    { "title": { "fr": "Revit : mise en place du processus BIM interne", "en": "Revit: setting up an internal BIM process" }, "meta": "LinkedIn Learning \u00b7 2023" },
-    { "title": { "fr": "L\u0027intelligence artificielle pour les leaders et les managers", "en": "Artificial intelligence for leaders and managers" }, "meta": "LinkedIn Learning" }
+    { "title": { "fr": "Les fondements de la gestion de projet", "en": "Project Management Foundations" }, "meta": { "fr": "LinkedIn Learning, agr\u00e9\u00e9 PMI \u00b7 2026", "en": "LinkedIn Learning, PMI-approved \u00b7 2026" }, "images": ["pm-fondements", "pm-conduite"] },
+    { "title": "FEM, Linear & Nonlinear Analysis", "meta": "Coursera \u00b7 2023", "images": ["fem-nonlinear"] },
+    { "title": "BIM Application & Fundamentals", "meta": "National Taiwan University, Coursera \u00b7 2023", "images": ["bim-application", "bim-fundamentals"] },
+    { "title": { "fr": "Formations techniques JESA : 17 modules", "en": "JESA technical training: 17 modules" }, "meta": { "fr": "Charges de vent et de s\u00e9isme ASCE 7, calcul dynamique des fondations d\u0027\u00e9quipements, EC8, pipe racks, sp\u00e9cifications b\u00e9ton, protection anticorrosion \u00b7 2025", "en": "ASCE 7 wind and seismic loads, dynamic analysis of equipment foundations, EC8, pipe racks, concrete specifications, corrosion protection \u00b7 2025" }, "images": ["jesa-asce7", "jesa-ec8", "jesa-dyn-fdn", "jesa-piperack", "jesa-concrete-spec", "jesa-concrete-dwg", "jesa-csa-req", "jesa-corrosion", "jesa-piping-iso", "jesa-mto-hangers", "jesa-ug", "jesa-aci", "jesa-sustain", "jesa-hvac", "jesa-hvac-plumbing", "jesa-iap", "jesa-confid"] },
+    { "title": { "fr": "Dynamo et Revit API pour l\u0027ing\u00e9nierie", "en": "Dynamo and Revit API for engineering" }, "meta": { "fr": "Dynamo de z\u00e9ro, Revit vers Robot Structural Analysis, Generative Design \u00b7 Udemy et LinkedIn Learning", "en": "Dynamo from scratch, Revit to Robot Structural Analysis, Generative Design \u00b7 Udemy and LinkedIn Learning" }, "images": ["udemy-dynamo", "udemy-revit-robot", "li-dynamo", "li-generative"] },
+    { "title": { "fr": "Revit : mise en place du processus BIM interne", "en": "Revit: setting up an internal BIM process" }, "meta": "LinkedIn Learning \u00b7 2023", "images": ["revit-bim-interne"] },
+    { "title": { "fr": "L\u0027intelligence artificielle pour les leaders et les managers", "en": "Artificial intelligence for leaders and managers" }, "meta": "LinkedIn Learning", "images": ["ia-leaders"] }
   ]
 };

@@ -3,7 +3,7 @@ window.SITE = window.SITE || {};
 window.SITE.site = {
   "firstName": "Mohamed Said",
   "lastName": "Kaba",
-  "photo": "assets/img/portrait.jpg",
+  "photo": "assets/img/portrait-cutout.webp",
   "title": {
     "fr": "Ingénieur Génie Civil : structures, infrastructures et outils d'ingénierie",
     "en": "Civil Engineer: structures, infrastructure and engineering tools"
@@ -13,7 +13,8 @@ window.SITE.site = {
     "en": "Trained across all of civil engineering, I have worked on buildings, industrial structures, bridges and roads. And I build the tools that automate the calculations."
   },
   "badges": ["Lauréat EMI · BPC", "JESA (OCP / Worley)", "Cap Ingénierie International"],
-  "location": { "fr": "Casablanca, Maroc · Mobile Maroc et Afrique de l'Ouest", "en": "Casablanca, Morocco · Mobile across Morocco and West Africa" },
+  "location": { "fr": "Casablanca, Maroc", "en": "Casablanca, Morocco" },
+  "brandPrefix": { "fr": "Ing.", "en": "Eng." },
   "contact": {
     "email": "saidkaba229mohamed@gmail.com",
     "phone": "+212 710 911 852",
@@ -24,6 +25,7 @@ window.SITE.site = {
   },
   "cv": { "fr": "cv/CV_Mohamed_Said_Kaba_FR.pdf", "en": "cv/CV_Mohamed_Said_Kaba_EN.pdf" },
   "nav": [
+    { "id": "projets", "label": { "fr": "Projets", "en": "Projects" } },
     { "id": "realisations", "label": { "fr": "Réalisations", "en": "Work" } },
     { "id": "outils", "label": { "fr": "Outils", "en": "Tools" } },
     { "id": "parcours", "label": { "fr": "Parcours", "en": "Career" } },
@@ -31,11 +33,16 @@ window.SITE.site = {
     { "id": "contact", "label": { "fr": "Contact", "en": "Contact" } }
   ],
   "ui": {
-    "seeWork": { "fr": "Voir les réalisations", "en": "See my work" },
+    "seeWork": { "fr": "Voir les projets", "en": "See my projects" },
+    "h_projects": { "fr": "Projets", "en": "Projects" },
+    "lead_projects": { "fr": "Les projets sur lesquels j'ai travaillé, et ce que j'y ai fait moi-même.", "en": "The projects I have worked on, and what I did on each of them." },
+    "myRole": { "fr": "Mon implication", "en": "My role" },
+    "viewCert": { "fr": "Voir le certificat", "en": "View certificate" },
+    "viewCerts": { "fr": "Voir les certificats", "en": "View certificates" },
     "contact": { "fr": "Me contacter", "en": "Get in touch" },
     "cv": { "fr": "Télécharger le CV", "en": "Download CV" },
-    "h_work": { "fr": "Réalisations", "en": "Selected work" },
-    "lead_work": { "fr": "Cliquez sur une fiche pour voir les images et le détail.", "en": "Click a card to see images and details." },
+    "h_work": { "fr": "Réalisations en images", "en": "Work in pictures" },
+    "lead_work": { "fr": "Outils, stages et études : cliquez sur une fiche pour voir les images et le détail.", "en": "Tools, internships and studies: click a card to see images and details." },
     "all": { "fr": "Tout", "en": "All" },
     "cat_tool": { "fr": "Outils", "en": "Tools" },
     "cat_project": { "fr": "Projets", "en": "Projects" },
@@ -56,7 +63,7 @@ window.SITE.site = {
     "close": { "fr": "Fermer", "en": "Close" },
     "soon": { "fr": "Visuel à venir", "en": "Visual coming soon" },
     "photos": { "fr": "images", "en": "images" },
-    "footer": { "fr": "Ing. Kaba : Civil Engineering & Dev BIM", "en": "Ing. Kaba: Civil Engineering & Dev BIM" },
+    "footer": { "fr": "Ing. Kaba : Civil Engineering & Dev BIM", "en": "Eng. Kaba: Civil Engineering & Dev BIM" },
     "top": { "fr": "Haut de page", "en": "Back to top" }
   }
 };
