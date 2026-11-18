@@ -322,10 +322,12 @@
         ])]),
       el('div', { class: 'links' }, [
         link('mail', 'Email', C.email, 'mailto:' + C.email),
-        link('phone', t(U.phone), C.phone, 'tel:' + C.phone.replace(/\s/g, '')),
-        link('linkedin', 'LinkedIn', C.linkedinLabel, C.linkedin, true),
-        link('github', 'GitHub', C.githubLabel, C.github, true),
-        link('download', 'Portfolio PDF', lang === 'fr' ? 'Version imprimable' : 'Printable version', 'book.html', true)
+        el('div', { class: 'lk' }, [icon('phone'), el('div', null, [el('small', { text: t(U.phone) }),
+          el('a', { href: 'tel:' + C.phone.replace(/\s/g, ''), text: C.phone }),
+          C.phone2 ? el('a', { href: 'tel:' + C.phone2.replace(/\s/g, ''), text: C.phone2 }) : null])]),
+        link('linkedin', 'LinkedIn', 'mohamed-said-kaba', C.linkedin, true),
+        link('github', 'GitHub', 'Mohamed-Said-Kaba', C.github, true),
+        link('images', 'Portfolio', lang === 'fr' ? 'Version imprimable' : 'Printable version', 'book.html', true)
       ])
     ])]);
   }
@@ -356,11 +358,7 @@
   }
   function checkCv() {
     var path = D.site.cv[lang] || D.site.cv.fr;
-    if (location.protocol === 'file:') return;
-    fetch(path, { method: 'HEAD' }).then(function (r) {
-      if (!r.ok) return;
-      ['cv-btn', 'cv-btn-2'].forEach(function (id) { var b = document.getElementById(id); if (b) { b.href = path; b.classList.remove('hidden'); } });
-    }).catch(function () {});
+    ['cv-btn', 'cv-btn-2'].forEach(function (id) { var b = document.getElementById(id); if (b) { b.href = path; b.classList.remove('hidden'); } });
   }
 
   /* ---------- Assemblage ---------- */

@@ -18,12 +18,13 @@ window.SITE.site = {
   "contact": {
     "email": "saidkaba229mohamed@gmail.com",
     "phone": "+212 710 911 852",
+    "phone2": "+212 669 678 459",
     "linkedin": "https://www.linkedin.com/in/mohamed-said-kaba",
     "linkedinLabel": "linkedin.com/in/mohamed-said-kaba",
     "github": "https://github.com/Mohamed-Said-Kaba",
     "githubLabel": "github.com/Mohamed-Said-Kaba"
   },
-  "cv": { "fr": "cv/CV_Mohamed_Said_Kaba_FR.pdf", "en": "cv/CV_Mohamed_Said_Kaba_EN.pdf" },
+  "cv": { "fr": "cv/CV_Mohamed_Said_Kaba_FR.pdf", "en": "cv/CV_Mohamed_Said_Kaba_FR.pdf" },
   "nav": [
     { "id": "projets", "label": { "fr": "Projets", "en": "Projects" } },
     { "id": "realisations", "label": { "fr": "Réalisations", "en": "Work" } },
@@ -41,7 +42,7 @@ window.SITE.site = {
     "viewCerts": { "fr": "Voir les certificats", "en": "View certificates" },
     "contact": { "fr": "Me contacter", "en": "Get in touch" },
     "cv": { "fr": "Télécharger le CV", "en": "Download CV" },
-    "h_work": { "fr": "Réalisations en images", "en": "Work in pictures" },
+    "h_work": { "fr": "Réalisations", "en": "Work" },
     "lead_work": { "fr": "Outils, stages et études : cliquez sur une fiche pour voir les images et le détail.", "en": "Tools, internships and studies: click a card to see images and details." },
     "all": { "fr": "Tout", "en": "All" },
     "cat_tool": { "fr": "Outils", "en": "Tools" },
