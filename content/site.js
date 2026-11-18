@@ -49,7 +49,7 @@ window.SITE.site = {
     "cat_project": { "fr": "Projets", "en": "Projects" },
     "cat_study": { "fr": "Stages & études", "en": "Internships & studies" },
     "h_tools": { "fr": "Ma chaîne d'outils Robot", "en": "My Robot toolchain" },
-    "lead_tools": { "fr": "Chaque outil part de la méthode réelle de l'équipe, puis l'automatise.", "en": "Each tool starts from the team's real method, then automates it." },
+    "lead_tools": { "fr": "Chaque outil part d'un manque réel du bureau d'études et le comble : moins de saisie, moins d'erreurs, des livrables plus rapides.", "en": "Each tool starts from a real gap in the design office and fills it: less typing, fewer errors, faster deliverables." },
     "h_career": { "fr": "Parcours", "en": "Career" },
     "h_skills": { "fr": "Compétences", "en": "Skills" },
     "h_certs": { "fr": "Certifications", "en": "Certifications" },

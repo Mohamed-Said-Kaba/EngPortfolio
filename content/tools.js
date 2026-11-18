@@ -35,8 +35,8 @@ window.SITE.tools = {
     }
   ],
   "principles": {
-    "fr": ["Jamais de comportement d'API supposé : une sonde, un relevé, puis le code.", "Les données d'une note de calcul sont figées et datées.", "L'ingénieur garde la main : l'outil prépare, Robot calcule."],
-    "en": ["No assumed API behaviour: a probe, a readout, then the code.", "Calculation note data is frozen and dated.", "The engineer stays in control: the tool prepares, Robot calculates."]
+    "fr": ["Moins de saisie : les efforts passent de Robot au dimensionnement sans être recopiés à la main.", "Moins de cas à vérifier : 32 à 60 cas sismiques réduits aux seuls cas qui dimensionnent.", "Des notes de calcul reproductibles : données figées et datées, contrôle plus simple pour le bureau de contrôle."],
+    "en": ["Less typing: forces go from Robot to design without being copied by hand.", "Fewer cases to check: 32 to 60 seismic cases reduced to the ones that govern.", "Reproducible calculation notes: frozen, dated data, easier review by the checking engineer."]
   },
   "status": { "prod": { "fr": "En production", "en": "In use" }, "dev": { "fr": "En développement", "en": "In development" } }
 };
