@@ -242,7 +242,7 @@ window.SITE.tools = {
         "fr": "Semelle filante sous voile sismique",
         "en": "Strip footing under a seismic wall"
       },
-      "capture": "assets/img/tools/footing-pilotage.webp",
+      "capture": "assets/img/tools/footing-pilotage.png",
       "problem": {
         "fr": "Sous un voile sismique, la semelle reçoit un effort normal et deux moments, dans le plan et hors plan. Le module natif de Robot traite mal ce cas : les efforts réduits étaient relevés voile par voile, puis recombinés à la main dans Excel.",
         "en": "Under a seismic wall, the footing takes an axial force and two moments, in-plane and out-of-plane. Robot's native module handles this poorly: reduced forces were read wall by wall, then recombined by hand in Excel."
@@ -312,7 +312,7 @@ window.SITE.tools = {
         "fr": "Des réactions d'appui aux actions sur le radier",
         "en": "From support reactions to raft actions"
       },
-      "capture": "assets/img/tools/raft-pilotage.webp",
+      "capture": "assets/img/tools/raft-pilotage.png",
       "problem": {
         "fr": "Pour dimensionner un radier sous un groupe de voiles, on ne refait pas tout le modèle sismique : on isole une sous-structure et on y applique les réactions d'appui, signe inversé. À la main, c'est un report nœud par nœud et cas par cas.",
         "en": "To design a raft under a group of walls, you don't rebuild the whole seismic model: you isolate a substructure and apply the support reactions with reversed sign. By hand, that means copying node by node, case by case."
@@ -378,7 +378,7 @@ window.SITE.tools = {
         "fr": "Coupes sur panneaux : effort tranchant et poinçonnement",
         "en": "Cuts on shell panels: shear and punching"
       },
-      "capture": "assets/img/tools/panel-pilotage.webp",
+      "capture": "assets/img/tools/panel-pilotage.png",
       "problem": {
         "fr": "Robot donne des cartographies. Mais pour vérifier l'effort tranchant le long d'une ligne, ou le poinçonnement d'une dalle de transfert sous un voile, il faut tracer chaque coupe à la main, au bon endroit et à la bonne distance, puis relire les résultats.",
         "en": "Robot gives contour maps. But to check shear along a line, or punching of a transfer slab under a wall, each cut has to be drawn by hand, at the right place and distance, and its results read back."

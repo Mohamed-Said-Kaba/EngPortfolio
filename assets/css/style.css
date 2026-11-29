@@ -602,3 +602,13 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .tn-row.tn-h{background:#fff;border-bottom:1px solid var(--line)}
 .tn-matrix{border-color:var(--line)}
 .tn-row{border-top-color:var(--line)}
+
+/* Visionneuse : les images hautes (pages de pilotage, plans) défilent à la molette au lieu d'être réduites */
+.lb-media .stage{max-height:calc(100vh - 140px);overflow:auto;place-items:start center;overscroll-behavior:contain}
+.lb-media .stage img{max-height:none;max-width:100%;width:auto;height:auto}
+.lb-media .nav-btn{position:sticky;top:50%}
+.lb-media .stage{display:block;text-align:center}
+.lb-media .stage img{display:inline-block}
+.lb-media .nav-btn.prev,.lb-media .nav-btn.next{position:absolute;top:50%}
+.lb-media{position:relative}
+.lb-media .stage{position:static}
