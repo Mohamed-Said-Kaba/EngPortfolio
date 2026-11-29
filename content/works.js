@@ -1,7 +1,5 @@
-// Réalisations affichées en fiches. Pour en ajouter une : copier un bloc { ... } dans "items".
-// cat : "tool" (outil), "project" (projet), "study" (stage ou étude).
-// images : chemins dans assets/img/work/. La première image sert de couverture.
-// Laisser "images": [] si aucun visuel n'est encore prêt : la fiche affiche un fond graphique.
+// Stages et projets d'école affichés en fiches (cat : "study").
+// Les anciennes fiches "tool" restent ici pour mémoire mais ne sont plus affichées : les outils sont dans content/tools.js.
 window.SITE = window.SITE || {};
 window.SITE.works = {
   "items": [
@@ -244,8 +242,11 @@ window.SITE.works = {
       "id": "dome",
       "cat": "study",
       "featured": true,
-      "org": "BET Planete Etudes",
-      "period": "2022 - 2023",
+      "org": {
+        "fr": "Stage · BET Planète Études",
+        "en": "Internship · BET Planète Études"
+      },
+      "period": "2023",
       "title": {
         "fr": "Couverture métallique d'une salle omnisports",
         "en": "Steel roof of a multi-sports hall"
@@ -334,52 +335,6 @@ window.SITE.works = {
       ]
     },
     {
-      "id": "ec2",
-      "cat": "study",
-      "org": {
-        "fr": "Méthode",
-        "en": "Method"
-      },
-      "period": "2025",
-      "title": {
-        "fr": "Fissuration EC2 : Robot sous contrôle",
-        "en": "EC2 cracking: checking Robot"
-      },
-      "summary": {
-        "fr": "Recalcul de l'ouverture des fissures d'une dalle et comparaison avec Robot (méthode analytique et Wood & Armer).",
-        "en": "Recalculation of slab crack width and comparison with Robot (analytical and Wood & Armer methods)."
-      },
-      "points": {
-        "fr": [
-          "Je recalcule ce que le logiciel annonce avant de l'utiliser en production."
-        ],
-        "en": [
-          "I recalculate what the software reports before using it in production."
-        ]
-      },
-      "tags": [
-        "EC2",
-        "Robot",
-        "ELS"
-      ],
-      "images": [
-        {
-          "src": "assets/img/work/ec2-fissuration.webp",
-          "caption": {
-            "fr": "Wk : méthode analytique contre Wood & Armer",
-            "en": "Wk: analytical vs Wood & Armer"
-          }
-        },
-        {
-          "src": "assets/img/work/ec2-fissuration-calc.webp",
-          "caption": {
-            "fr": "Recalcul pas à pas",
-            "en": "Step-by-step recalculation"
-          }
-        }
-      ]
-    },
-    {
       "id": "ocp",
       "cat": "project",
       "featured": false,
@@ -452,8 +407,11 @@ window.SITE.works = {
       "id": "tgcc",
       "cat": "study",
       "featured": true,
-      "org": "TGCC",
-      "period": "2023",
+      "org": {
+        "fr": "Stage · TGCC",
+        "en": "Internship · TGCC"
+      },
+      "period": "2022",
       "title": {
         "fr": "Al Jinane, Rabat : chantier et maquette",
         "en": "Al Jinane, Rabat: site and BIM model"
@@ -532,8 +490,11 @@ window.SITE.works = {
     {
       "id": "adm",
       "cat": "study",
-      "org": "ADM \u00b7 BET MEP",
-      "period": "2022",
+      "org": {
+        "fr": "Stages · ADM · BET MEP",
+        "en": "Internships · ADM · BET MEP"
+      },
+      "period": "2022 - 2023",
       "title": {
         "fr": "Ouvrages d'art et routes",
         "en": "Bridges and roads"
@@ -544,7 +505,7 @@ window.SITE.works = {
       },
       "points": {
         "fr": [
-          "Diagnostic d'ouvrage : relev\u00e9 des desordres, appuis, joints, état des poutres.",
+          "Diagnostic d'ouvrage : relevé des desordres, appuis, joints, état des poutres.",
           "Étude routière : tracé, profils et assainissement de la RP420.",
           "Également : études de fluides en bureau MEP à Kénitra."
         ],

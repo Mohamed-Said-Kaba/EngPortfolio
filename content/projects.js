@@ -1,19 +1,31 @@
 // Projets réels, classés par employeur. Textes bilingues { fr, en }.
 // "role" : ce que j'ai fait moi-même (vérifié sur les cartouches des documents).
-// "images" : à remplir plus tard avec des visuels retraités (aucun document client brut).
+// "images" : visuels retraités (kind : photo, render = visuel d'illustration, concept = schéma). La première sert de couverture.
 window.SITE = window.SITE || {};
 window.SITE.projects = {
   "groups": [
     {
       "org": "Cap Ingénierie International",
-      "line": { "fr": "Bureau d'études structure, Casablanca · depuis septembre 2026", "en": "Structural design office, Casablanca · since September 2026" },
+      "line": {
+        "fr": "Bureau d'études structure, Casablanca · depuis septembre 2026",
+        "en": "Structural design office, Casablanca · since September 2026"
+      },
       "items": [
         {
           "id": "mrm",
           "icon": "building",
-          "title": { "fr": "Médina Royal Mansour, Marrakech", "en": "Medina Royal Mansour, Marrakech" },
-          "where": { "fr": "Projet d'envergure à usages mixtes · plusieurs blocs béton armé", "en": "Large mixed-use development · several reinforced concrete blocks" },
-          "period": { "fr": "Depuis sept. 2026", "en": "Since Sept. 2026" },
+          "title": {
+            "fr": "Médina Royal Mansour, Marrakech",
+            "en": "Medina Royal Mansour, Marrakech"
+          },
+          "where": {
+            "fr": "Projet d'envergure à usages mixtes · plusieurs blocs béton armé",
+            "en": "Large mixed-use development · several reinforced concrete blocks"
+          },
+          "period": {
+            "fr": "Depuis sept. 2026",
+            "en": "Since Sept. 2026"
+          },
           "summary": {
             "fr": "Des bâtiments en béton armé conçus pour résister au séisme, suivis du modèle de calcul jusqu'aux plans d'exécution et au chantier.",
             "en": "Reinforced concrete buildings designed to withstand earthquakes, followed from the analysis model to execution drawings and the site."
@@ -23,28 +35,135 @@ window.SITE.projects = {
               "Modèles sismiques RPS 2011 sous Robot, dimensionnement EC2 de plusieurs blocs en parallèle.",
               "Dalle de transfert : flexion, flèche et poinçonnement.",
               "Plans d'exécution, réponses aux remarques du bureau de contrôle avec le chef de projet.",
-              "Cohérence entre la maquette Revit et le modèle de calcul, interfaces avec les autres lots."
+              "Cohérence entre la maquette Revit et le modèle de calcul, interfaces avec les autres lots.",
+              "Sur le chantier : réception du ferraillage des voiles, poteaux et fondations avec l'ingénieur chantier."
             ],
             "en": [
               "RPS 2011 seismic models in Robot, EC2 design of several blocks in parallel.",
               "Transfer slab: bending, deflection and punching shear.",
               "Execution drawings, replies to the checking engineer's comments with the project manager.",
-              "Consistency between the Revit model and the analysis model, interfaces with other trades."
+              "Consistency between the Revit model and the analysis model, interfaces with other trades.",
+              "On site: inspection of wall, column and foundation reinforcement with the site engineer."
             ]
           },
-          "tags": ["RPS 2011", "EC2", "Robot", "Revit"]
+          "tags": [
+            "RPS 2011",
+            "EC2",
+            "Robot",
+            "Revit"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/mrm/vue-principale.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "L'extension de la Médina, vue d'ensemble · visuel d'illustration",
+                "en": "The Medina extension, overall view · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/chantier-vue-aerienne.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Chantier en cours : fondations et premiers voiles",
+                "en": "Site in progress: foundations and first walls"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/reception-ferraillage.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Réception du ferraillage des voiles avec l'ingénieur chantier",
+                "en": "Wall reinforcement inspection with the site engineer"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/chantier-poteaux.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Attentes de poteaux et de voiles",
+                "en": "Column and wall starter bars"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/chantier-fondations.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Semelles et longrines",
+                "en": "Footings and ground beams"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/chantier-bloc.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Fondations d'un bloc",
+                "en": "Foundations of one block"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/voile-coule.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Voile coulé, ferraillage de la levée suivante",
+                "en": "Cast wall, reinforcement for the next lift"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/echafaudage-voile.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Voile en élévation",
+                "en": "Wall rising"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/chantier-ensemble.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Vue du chantier",
+                "en": "Site view"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/trait-dore.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Le plan masse en trait · schéma conceptuel",
+                "en": "Site plan in line drawing · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/mrm/sur-le-chantier.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Sur le chantier, visite de réception",
+                "en": "On site, inspection visit"
+              }
+            }
+          ],
+          "featured": true
         }
       ]
     },
     {
       "org": "JESA (OCP / Worley)",
-      "line": { "fr": "Ingénierie du groupe OCP · août 2024 à juillet 2026", "en": "OCP Group engineering · August 2024 to July 2026" },
+      "line": {
+        "fr": "Ingénierie du groupe OCP · août 2024 à juillet 2026",
+        "en": "OCP Group engineering · August 2024 to July 2026"
+      },
       "items": [
         {
           "id": "sph",
           "icon": "bridge",
-          "title": { "fr": "Corridor Safi : site existant vers Safi Phosphate Hub", "en": "Safi corridor: existing site to Safi Phosphate Hub" },
-          "where": { "fr": "Programme SP2M · Safi", "en": "SP2M programme · Safi" },
+          "title": {
+            "fr": "Corridor Safi : site existant vers Safi Phosphate Hub",
+            "en": "Safi corridor: existing site to Safi Phosphate Hub"
+          },
+          "where": {
+            "fr": "Programme SP2M · Safi",
+            "en": "SP2M programme · Safi"
+          },
           "period": "2024 - 2026",
           "summary": {
             "fr": "Un couloir de plusieurs kilomètres où passent les canalisations entre l'ancien site et le nouveau hub : ponts de tuyauteries, supports au sol, fosses de relevage.",
@@ -64,17 +183,95 @@ window.SITE.projects = {
               "Technical evaluation of 10 bids on two packages."
             ]
           },
-          "tags": ["Pipe bridges", "Sleepers", "Robot", "EC2 / EC3", "ITB / TBE"]
+          "tags": [
+            "Pipe bridges",
+            "Sleepers",
+            "Robot",
+            "EC2 / EC3",
+            "ITB / TBE"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/sph/vue-2.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Le corridor et un pipe bridge au-dessus d'une route · visuel d'illustration",
+                "en": "The corridor and a pipe bridge over a road · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/schema.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Du site existant de Safi au SPH · schéma conceptuel",
+                "en": "From the existing Safi site to SPH · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-1.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Le tracé vers le nouveau hub · visuel d'illustration",
+                "en": "The route to the new hub · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-3.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Unité MP1 : réservoirs et zone de pompage · visuel d'illustration",
+                "en": "MP1 unit: tanks and pumping area · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-4.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Trois conduites sur sleepers · visuel d'illustration",
+                "en": "Three pipes on sleepers · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-5.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Pipe rack et traversée · visuel d'illustration",
+                "en": "Pipe rack and crossing · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-6.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Supports le long d'une route · visuel d'illustration",
+                "en": "Supports along a road · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sph/vue-7.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Fosse de relevage et pompes · visuel d'illustration",
+                "en": "Sump pit and pumps · illustrative visual"
+              }
+            }
+          ]
         },
         {
           "id": "sap",
           "icon": "truss",
-          "title": { "fr": "Zone de stockage de soufre (MPH SAP), Mzinda", "en": "Sulphur storage area (MPH SAP), Mzinda" },
-          "where": { "fr": "Programme SP2M · Mzinda Phosphate Hub", "en": "SP2M programme · Mzinda Phosphate Hub" },
+          "title": {
+            "fr": "Unité d'acide sulfurique (MPH SAP), Mzinda",
+            "en": "Sulfuric acid plant (MPH SAP), Mzinda"
+          },
+          "where": {
+            "fr": "Programme SP2M · Mzinda Phosphate Hub",
+            "en": "SP2M programme · Mzinda Phosphate Hub"
+          },
           "period": "2024 - 2026",
           "summary": {
-            "fr": "Les ouvrages autour des réservoirs de soufre : plateformes, escaliers de franchissement, pipe rack, fosse de relevage et fondation de pompe.",
-            "en": "The structures around the sulphur tanks: platforms, crossover stairs, pipe rack, sump pit and pump foundation."
+            "fr": "Les ouvrages autour des réservoirs d'acide sulfurique : plateformes, escaliers de franchissement, pipe rack, fosse de relevage et fondation de pompe.",
+            "en": "The structures around the sulfuric acid tanks: platforms, crossover stairs, pipe rack, sump pit and pump foundation."
           },
           "role": {
             "fr": [
@@ -88,13 +285,42 @@ window.SITE.projects = {
               "Acting civil lead: followed suppliers' deliverables, checked their notes and drawings, approved or rejected them."
             ]
           },
-          "tags": ["Pipe rack", "EC3", "EC2", "VDR"]
+          "tags": [
+            "Pipe rack",
+            "EC3",
+            "EC2",
+            "VDR"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/sap/vue-reservoirs.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Les réservoirs d'acide sulfurique et leurs structures · visuel d'illustration",
+                "en": "Sulfuric acid tanks and their structures · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/sap/schema.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Les ouvrages autour des réservoirs · schéma conceptuel",
+                "en": "The structures around the tanks · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "dry",
           "icon": "beam",
-          "title": { "fr": "Unité de séchage : stockage de 4 sécheurs rotatifs", "en": "Drying unit: storage of 4 rotary dryers" },
-          "where": { "fr": "Programme SP2M · Mzinda", "en": "SP2M programme · Mzinda" },
+          "title": {
+            "fr": "Unité de séchage : stockage de 4 sécheurs rotatifs",
+            "en": "Drying unit: storage of 4 rotary dryers"
+          },
+          "where": {
+            "fr": "Programme SP2M · Mzinda",
+            "en": "SP2M programme · Mzinda"
+          },
           "period": "2025 - 2026",
           "summary": {
             "fr": "Quatre cylindres de 185 tonnes devaient attendre leur montage sur une dalle provisoire non armée. Il fallait les supporter sans risque.",
@@ -110,13 +336,49 @@ window.SITE.projects = {
               "Wrote the tender package for the storage area fencing."
             ]
           },
-          "tags": ["STAAD / Mat3D", "EC2 / EC3", "Ancrages"]
+          "tags": [
+            "STAAD / Mat3D",
+            "EC2 / EC3",
+            "Ancrages"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/dry/ensemble.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Les quatre sécheurs sur charpente et radier · schéma conceptuel",
+                "en": "The four dryers on steel frame and raft · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/dry/ossature.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Ce qui porte un sécheur : selles, charpente, radier · schéma conceptuel",
+                "en": "What carries a dryer: saddles, steel frame, raft · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/dry/rapprochee.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Vue au ras du sol · schéma conceptuel",
+                "en": "Ground-level view · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "cms",
           "icon": "water",
-          "title": { "fr": "Pipeline d'acide phosphorique Mzinda - Safi", "en": "Mzinda - Safi phosphoric acid pipeline" },
-          "where": { "fr": "Environ 96 km · stations de pompage, de vannes et terminale", "en": "About 96 km · pumping, valve and terminal stations" },
+          "title": {
+            "fr": "Pipeline d'acide phosphorique Mzinda - Safi",
+            "en": "Mzinda - Safi phosphoric acid pipeline"
+          },
+          "where": {
+            "fr": "Environ 96 km · stations de pompage, de vannes et terminale",
+            "en": "About 96 km · pumping, valve and terminal stations"
+          },
           "period": "2025 - 2026",
           "summary": {
             "fr": "L'un des plus grands projets du programme : une conduite enterrée qui transporte l'acide de Mzinda jusqu'à Safi.",
@@ -136,13 +398,58 @@ window.SITE.projects = {
               "Wrote the civil, structural and architectural requisition for the EPC package."
             ]
           },
-          "tags": ["Owner's engineer", "Basic design", "Navisworks", "EPC"]
+          "tags": [
+            "Owner's engineer",
+            "Basic design",
+            "Navisworks",
+            "EPC"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/cms/station-pompage.webp",
+              "kind": "render",
+              "caption": {
+                "fr": "Station de pompage et départ des conduites · visuel d'illustration",
+                "en": "Pumping station and pipeline start · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/projects/cms/systeme.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Le système, de la pompe à la station terminale · schéma conceptuel",
+                "en": "The system, from pump to terminal · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/cms/depart.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Départ : pompes et pig launchers · schéma conceptuel",
+                "en": "Start: pumps and pig launchers · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/cms/arrivee.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Arrivée : pig receivers et stockage · schéma conceptuel",
+                "en": "Arrival: pig receivers and storage · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "lph",
           "icon": "building",
-          "title": { "fr": "Bâtiments du PFC Laâyoune", "en": "Laayoune PFC buildings" },
-          "where": { "fr": "Phosboucraa · clinique, caserne de pompiers, ateliers et vestiaires", "en": "Phosboucraa · clinic, fire station, workshops and changing rooms" },
+          "title": {
+            "fr": "Bâtiments du PFC Laâyoune",
+            "en": "Laayoune PFC buildings"
+          },
+          "where": {
+            "fr": "Phosboucraa · clinique, caserne de pompiers, ateliers et vestiaires",
+            "en": "Phosboucraa · clinic, fire station, workshops and changing rooms"
+          },
           "period": "2025",
           "summary": {
             "fr": "Les bâtiments de vie autour de l'usine, en béton armé, avec une charpente métallique pour la caserne.",
@@ -160,13 +467,58 @@ window.SITE.projects = {
               "Revision of all structural drawings: foundations, floors, details, steel frame."
             ]
           },
-          "tags": ["Robot", "BAEL", "RPS 2011", "Plans"]
+          "tags": [
+            "Robot",
+            "BAEL",
+            "RPS 2011",
+            "Plans"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/lph/plan-masse-conceptuel.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Les trois bâtiments dans le site · schéma conceptuel",
+                "en": "The three buildings on site · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/lph/clinique_structure.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Clinique : ossature en béton armé · schéma conceptuel",
+                "en": "Clinic: reinforced concrete frame · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/lph/caserne_structure.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Caserne : béton armé et charpente · schéma conceptuel",
+                "en": "Fire station: concrete and steel · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/lph/ateliers-vestiaires_structure.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Ateliers et vestiaires · schéma conceptuel",
+                "en": "Workshops and changing rooms · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "boucraa",
           "icon": "road",
-          "title": { "fr": "Extension de la mine de Boucraa", "en": "Boucraa mine expansion" },
-          "where": { "fr": "Phosboucraa · convoyeurs et tours de transfert", "en": "Phosboucraa · conveyors and transfer towers" },
+          "title": {
+            "fr": "Extension de la mine de Boucraa",
+            "en": "Boucraa mine expansion"
+          },
+          "where": {
+            "fr": "Phosboucraa · convoyeurs et tours de transfert",
+            "en": "Phosboucraa · conveyors and transfer towers"
+          },
           "period": "2025 - 2026",
           "summary": {
             "fr": "De nouvelles bandes transporteuses et tours de transfert pour acheminer le minerai, sur fondations béton et charpentes.",
@@ -184,13 +536,41 @@ window.SITE.projects = {
               "Planning of the discipline's tasks and deliverables (DTDP)."
             ]
           },
-          "tags": ["ITB", "TBE", "DTDP"]
+          "tags": [
+            "ITB",
+            "TBE",
+            "DTDP"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/boucraa/geotechnique.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Campagne géotechnique sur le tracé des convoyeurs · schéma conceptuel",
+                "en": "Geotechnical campaign along the conveyors · conceptual diagram"
+              }
+            },
+            {
+              "src": "assets/img/projects/boucraa/coupe.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Sondages sous une tour de transfert · schéma conceptuel",
+                "en": "Boreholes under a transfer tower · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "jorf",
           "icon": "truss",
-          "title": { "fr": "Jorf Lasfar : extension du stockage aval", "en": "Jorf Lasfar: downstream storage expansion" },
-          "where": { "fr": "Package convoyeurs · génie civil et charpente", "en": "Conveyor package · civil and steel" },
+          "title": {
+            "fr": "Jorf Lasfar : extension du stockage aval",
+            "en": "Jorf Lasfar: downstream storage expansion"
+          },
+          "where": {
+            "fr": "Package convoyeurs · génie civil et charpente",
+            "en": "Conveyor package · civil and steel"
+          },
           "period": "2025",
           "summary": {
             "fr": "Pour stocker plus de produit, de nouveaux convoyeurs et une tour de transfert, à confier à des entreprises.",
@@ -206,13 +586,33 @@ window.SITE.projects = {
               "Class 2 take-off of the foundations: about 750 m³ of concrete and 60 t of rebar."
             ]
           },
-          "tags": ["ITB", "BOQ", "MTO"]
+          "tags": [
+            "ITB",
+            "BOQ",
+            "MTO"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/jorf/convoyeurs.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Package convoyeurs : fondations et métré · schéma conceptuel",
+                "en": "Conveyor package: foundations and take-off · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "tsp",
           "icon": "chart",
-          "title": { "fr": "TSP Handling & Storage, Jorf Lasfar", "en": "TSP Handling & Storage, Jorf Lasfar" },
-          "where": { "fr": "Silos, tour de transfert, clôture", "en": "Silos, transfer tower, fencing" },
+          "title": {
+            "fr": "TSP Handling & Storage, Jorf Lasfar",
+            "en": "TSP Handling & Storage, Jorf Lasfar"
+          },
+          "where": {
+            "fr": "Convoyeurs, tours de transfert et silo d'engrais",
+            "en": "Fertilizer conveyors, transfer towers and silo"
+          },
           "period": "2025 - 2026",
           "summary": {
             "fr": "Le stockage et le transport de l'engrais TSP, conçus par des fournisseurs et vérifiés par l'ingénierie.",
@@ -220,21 +620,40 @@ window.SITE.projects = {
           },
           "role": {
             "fr": [
-              "Revue et commentaires des notes de calcul et plans des fournisseurs : silo, tour de transfert, clôture.",
+              "Revue des notes de vérification et des plans de fondations de trois convoyeurs : 23 documents du fournisseur.",
               "Dossier d'appel d'offres du suivi topographique."
             ],
             "en": [
-              "Review and comments on suppliers' calculation notes and drawings: silo, transfer tower, fencing.",
-              "Tender package for the survey follow-up."
+              "Review of the supplier's foundation checks and drawings for three conveyors: 23 documents.",
+              "Tender package for the topographic survey."
             ]
           },
-          "tags": ["VDR", "ITB"]
+          "tags": [
+            "VDR",
+            "ITB"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/tsp/fondations-convoyeurs.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Fondations des convoyeurs revues · schéma conceptuel",
+                "en": "Conveyor foundations reviewed · conceptual diagram"
+              }
+            }
+          ]
         },
         {
           "id": "ahf",
           "icon": "soil",
-          "title": { "fr": "AHF1 Infra OSBL, Jorf Lasfar", "en": "AHF1 Infra OSBL, Jorf Lasfar" },
-          "where": { "fr": "Pipe racks et fondations autour d'une usine d'acide fluorhydrique", "en": "Pipe racks and foundations around a hydrofluoric acid plant" },
+          "title": {
+            "fr": "AHF1 Infra OSBL, Jorf Lasfar",
+            "en": "AHF1 Infra OSBL, Jorf Lasfar"
+          },
+          "where": {
+            "fr": "Pipe racks et fondations autour d'une usine d'acide fluorhydrique",
+            "en": "Pipe racks and foundations around a hydrofluoric acid plant"
+          },
           "period": "2025",
           "summary": {
             "fr": "Les réseaux qui alimentent l'usine (vapeur, eau, matières premières) passent sur des pipe racks posés sur des fondations béton.",
@@ -252,7 +671,22 @@ window.SITE.projects = {
               "Take-offs of the pipe racks and their foundations, replies to bidders' questions."
             ]
           },
-          "tags": ["Pipe racks", "ITB", "MTO", "RFC"]
+          "tags": [
+            "Pipe racks",
+            "ITB",
+            "MTO",
+            "RFC"
+          ],
+          "images": [
+            {
+              "src": "assets/img/projects/ahf/appel-d-offres.webp",
+              "kind": "concept",
+              "caption": {
+                "fr": "Pipe racks OSBL et cycle d'appel d'offres · schéma conceptuel",
+                "en": "OSBL pipe racks and tender cycle · conceptual diagram"
+              }
+            }
+          ]
         }
       ]
     }
