@@ -612,3 +612,8 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .lb-media .nav-btn.prev,.lb-media .nav-btn.next{position:absolute;top:50%}
 .lb-media{position:relative}
 .lb-media .stage{position:static}
+/* Visionneuse calée sur la hauteur réelle de l'écran (même quand la page est agrandie) */
+.lightbox{height:var(--vh,100vh)}
+.lb-box{max-height:calc(var(--vh,100vh) - 48px)}
+.lb-media .stage{max-height:calc(var(--vh,100vh) - 140px)}
+@media (max-width:620px){.lb-box{max-height:calc(var(--vh,100vh) * .92)}}

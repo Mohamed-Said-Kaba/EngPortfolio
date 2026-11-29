@@ -506,6 +506,7 @@
     var w = document.documentElement.clientWidth, base = 1360;
     var z = w > base * 1.08 ? Math.min(w / base, 4) : 1;
     document.documentElement.style.zoom = z === 1 ? '' : String(z);
+    document.documentElement.style.setProperty('--vh', (window.innerHeight / z) + 'px');
   }
   fitWide();
   window.addEventListener('resize', fitWide);
