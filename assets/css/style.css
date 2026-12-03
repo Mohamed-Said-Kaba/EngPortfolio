@@ -617,3 +617,11 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .lb-box{max-height:calc(var(--vh,100vh) - 48px)}
 .lb-media .stage{max-height:calc(var(--vh,100vh) - 140px)}
 @media (max-width:620px){.lb-box{max-height:calc(var(--vh,100vh) * .92)}}
+/* Captures de modèles de calcul dans les fiches ouvrages : image entière, compteur de la galerie */
+.sf-col:not(:last-child) .sf-img:not(.soon){background:#eef3f8}
+.sf-col:not(:last-child) .sf-img:not(.soon) img{object-fit:contain}
+.sf-img .count{position:absolute;right:8px;top:8px;display:flex;align-items:center;gap:5px;background:rgba(20,30,55,.75);color:#fff;font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:99px}
+.sf-img .count .ico{width:13px;height:13px}
+.lb-box.media-only{grid-template-columns:1fr;width:min(1240px,100%)}
+.lb-box.media-only .lb-media{background:#eef3f8}
+.lb-box.media-only #lb-img{object-fit:contain}

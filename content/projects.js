@@ -171,13 +171,15 @@ window.SITE.projects = {
           },
           "role": {
             "fr": [
-              "Modélisation, chargement et calcul sous Robot des pipe bridges, des sleepers et des supports en T.",
+              "Pipe bridges et pipe racks : modèle Robot de la charpente, charges des tuyauteries, dimensionnement des profilés, puis fondations (fûts sur radiers) à partir des réactions.",
+              "Calcul des sleepers et des supports en T.",
               "Notes de calcul de fosses de relevage enterrées (poussée des terres, étanchéité).",
               "Rédaction de 8 dossiers d'appel d'offres : génie civil, charpente, clôture, décapage, topographie, laboratoire, géotechnique.",
               "Analyse technique de 10 offres sur deux packages."
             ],
             "en": [
-              "Modelling, loading and Robot analysis of pipe bridges, sleepers and T-supports.",
+              "Pipe bridges and pipe racks: Robot model of the steelwork, piping loads, member design, then foundations (pedestals on rafts) from the reactions.",
+              "Design of sleepers and T-supports.",
               "Calculation notes for buried sump pits (earth pressure, watertightness).",
               "Wrote 8 tender packages: civil, steel, fencing, stripping, survey, laboratory, geotechnics.",
               "Technical evaluation of 10 bids on two packages."
@@ -192,11 +194,75 @@ window.SITE.projects = {
           ],
           "images": [
             {
+              "src": "assets/img/structures/pb-navis.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Pipe bridges sur fûts et radiers · maquette 3D Navisworks",
+                "en": "Pipe bridges on pedestals and rafts · Navisworks 3D model"
+              }
+            },
+            {
               "src": "assets/img/projects/sph/vue-2.webp",
               "kind": "render",
               "caption": {
                 "fr": "Le corridor et un pipe bridge au-dessus d'une route · visuel d'illustration",
                 "en": "The corridor and a pipe bridge over a road · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-positions.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Position des ponts 1 à 4 le long du corridor · maquette 3D",
+                "en": "Location of bridges 1 to 4 along the corridor · 3D model"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-modele.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Pipe bridge et ses fondations · modèle de calcul Robot",
+                "en": "Pipe bridge and its foundations · Robot calculation model"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-pipe-rack.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Pipe rack du corridor · modèle de calcul Robot",
+                "en": "Corridor pipe rack · Robot calculation model"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-charges-friction.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Charges des tuyauteries : cas du frottement",
+                "en": "Piping loads: friction case"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-reactions.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Réactions en pied de poteau, reprises pour les fondations",
+                "en": "Column base reactions, used for the foundations"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-pression-sol.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Pression sur le sol sous les radiers",
+                "en": "Soil pressure under the rafts"
+              }
+            },
+            {
+              "src": "assets/img/structures/pb-ferraillage.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Ferraillage du radier",
+                "en": "Raft reinforcement"
               }
             },
             {
@@ -298,6 +364,38 @@ window.SITE.projects = {
               "caption": {
                 "fr": "Les réservoirs d'acide sulfurique et leurs structures · visuel d'illustration",
                 "en": "Sulfuric acid tanks and their structures · illustrative visual"
+              }
+            },
+            {
+              "src": "assets/img/structures/pr-modele.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Pipe rack, escalier et plateformes · modèle de calcul Robot",
+                "en": "Pipe rack, stair and platforms · Robot calculation model"
+              }
+            },
+            {
+              "src": "assets/img/structures/pr-charges.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Charges des tuyauteries appliquées",
+                "en": "Applied piping loads"
+              }
+            },
+            {
+              "src": "assets/img/structures/pr-acier.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Dimensionnement des profilés",
+                "en": "Member design"
+              }
+            },
+            {
+              "src": "assets/img/structures/pr-reactions.webp",
+              "kind": "model",
+              "caption": {
+                "fr": "Réactions transmises aux fondations",
+                "en": "Reactions passed to the foundations"
               }
             },
             {

@@ -62,6 +62,7 @@ window.SITE.site = {
     "lead_studies": { "fr": "Avant l'ingénierie industrielle : chantier, ouvrages d'art et charpente.", "en": "Before industrial engineering: site work, bridges and steel structures." },
     "concept": { "fr": "Schéma", "en": "Diagram" },
     "render": { "fr": "Illustration", "en": "Illustration" },
+    "model": { "fr": "Modèle de calcul", "en": "Calculation model" },
     "photo": { "fr": "Photo", "en": "Photo" },
     "seeWork": { "fr": "Voir les projets", "en": "See my projects" },
     "h_projects": { "fr": "Projets", "en": "Projects" },

@@ -63,18 +63,6 @@ window.SITE.profile = {
       }
     },
     {
-      "when": "2022 - 2023",
-      "role": {
-        "fr": "Stages d'ingénieur",
-        "en": "Engineering internships"
-      },
-      "org": "Planète Études · TGCC · ADM · BET MEP",
-      "line": {
-        "fr": "Dôme métallique de stade, R+4, chantier Al Jinane, inspection d'ouvrage d'art, route RP420.",
-        "en": "Stadium steel dome, G+4 building, Al Jinane site, bridge inspection, RP420 road."
-      }
-    },
-    {
       "when": "2021 - 2024",
       "role": {
         "fr": "Ingénieur d'État en Génie Civil",
@@ -102,6 +90,21 @@ window.SITE.profile = {
       "line": {
         "fr": "Mathématiques et physique, concours d'entrée aux écoles d'ingénieurs.",
         "en": "Mathematics and physics, engineering school entrance exams."
+      }
+    },
+    {
+      "when": "2019",
+      "role": {
+        "fr": "Baccalauréat, série Sciences mathématiques",
+        "en": "Baccalaureate, Mathematical Sciences"
+      },
+      "org": {
+        "fr": "Guinée",
+        "en": "Guinea"
+      },
+      "line": {
+        "fr": "",
+        "en": ""
       }
     }
   ],

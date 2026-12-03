@@ -159,7 +159,8 @@
   /* ---------- Ouvrages ---------- */
   var structIdx = 0;
   function slot(img, soon, cls) {
-    if (img && img.src) return el('button', { type: 'button', class: 'sf-img ' + (cls || ''), onclick: function () { openWork({ title: '', images: [img] }, 0); } }, [el('img', { src: img.src, alt: t(img.caption), loading: 'lazy' }), img.caption ? el('span', { class: 'sf-cap', text: t(img.caption) }) : null]);
+    var all = Array.isArray(img) ? img : (img ? [img] : []);
+    if (all.length && all[0].src) { var f = all[0]; return el('button', { type: 'button', class: 'sf-img ' + (cls || ''), onclick: function () { openWork({ title: '', images: all }, 0); } }, [el('img', { src: f.src, alt: t(f.caption), loading: 'lazy' }), f.caption ? el('span', { class: 'sf-cap', text: t(f.caption) }) : null, all.length > 1 ? el('span', { class: 'count' }, [icon('images'), String(all.length)]) : null]); }
     return el('div', { class: 'sf-img soon ' + (cls || '') }, [icon('chart'), el('span', { text: soon })]);
   }
   function structFiche(s) {
@@ -226,7 +227,7 @@
     lbWork = w; lbIdx = idx || 0; lastFocus = document.activeElement;
     var U = D.site.ui, imgs = w.images || [];
     lb.textContent = '';
-    var box = el('div', { class: 'lb-box' + (imgs.length ? '' : ' no-media') });
+    var box = el('div', { class: 'lb-box' + (imgs.length ? '' : ' no-media') + (imgs.length && !t(w.title) ? ' media-only' : '') });
     box.appendChild(el('button', { type: 'button', class: 'lb-close', 'aria-label': t(U.close), onclick: closeWork }, [icon('close')]));
     if (imgs.length) {
       var stage = el('div', { class: 'stage' }, [el('img', { id: 'lb-img', alt: '' })]);
@@ -244,7 +245,7 @@
       stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
       stage.addEventListener('touchend', function (e) { if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(lbIdx + (dx < 0 ? 1 : -1)); x0 = null; });
     }
-    box.appendChild(el('div', { class: 'lb-info' }, [
+    if (!(imgs.length && !t(w.title))) box.appendChild(el('div', { class: 'lb-info' }, [
       el('div', { class: 'card-meta meta', style: 'font-size:.75rem;font-weight:600;letter-spacing:.04em;color:var(--blue);text-transform:uppercase', text: [t(w.org), t(w.period)].filter(Boolean).join(' · ') }),
       el('h3', { text: t(w.title) }),
       el('p', { text: t(w.summary) }),
