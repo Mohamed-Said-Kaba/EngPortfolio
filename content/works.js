@@ -243,8 +243,8 @@ window.SITE.works = {
       "cat": "study",
       "featured": true,
       "org": {
-        "fr": "Stage · BET Planète Études",
-        "en": "Internship · BET Planète Études"
+        "fr": "Stage · Planète Études SARL",
+        "en": "Internship · Planète Études SARL"
       },
       "period": "2023",
       "title": {
@@ -259,14 +259,12 @@ window.SITE.works = {
         "fr": [
           "Modélisation complète de la charpente, des arcs, des pannes et des appuis.",
           "Charges de vent établies selon l'EC1 et comparées aux règles NV65, puis appliquées par zones.",
-          "Vérification des barres à l'EC3 : flambement, déversement, stabilité, choix des sections tubulaires.",
-          "Également : immeuble R+4 en béton armé à Témara."
+          "Vérification des barres à l'EC3 : flambement, déversement, stabilité, choix des sections tubulaires."
         ],
         "en": [
           "Full model of the roof structure, arches, purlins and supports.",
           "Wind loads derived to EC1, compared with the NV65 rules, then applied zone by zone.",
-          "EC3 member checks: buckling, lateral-torsional buckling, stability, tubular section sizing.",
-          "Also: G+4 RC building in Temara."
+          "EC3 member checks: buckling, lateral-torsional buckling, stability, tubular section sizing."
         ]
       },
       "tags": [
@@ -333,6 +331,42 @@ window.SITE.works = {
           }
         }
       ]
+    },
+    {
+      "id": "r4",
+      "cat": "study",
+      "icon": "building",
+      "org": {
+        "fr": "Stage · Planète Études SARL",
+        "en": "Internship · Planète Études SARL"
+      },
+      "period": "2022",
+      "title": {
+        "fr": "Immeuble R+4 à Témara : conception et coffrage",
+        "en": "G+4 building in Temara: design and formwork"
+      },
+      "summary": {
+        "fr": "Ingénieur études, conception et dimensionnement. Prédimensionnement et plans de coffrage en béton armé d'un complexe immobilier R+4.",
+        "en": "Design engineer intern. Preliminary sizing and RC formwork drawings for a G+4 residential complex."
+      },
+      "points": {
+        "fr": [
+          "Prédimensionnement des éléments en béton armé (BAEL).",
+          "Modélisation sous Revit Structure et annotation du modèle.",
+          "Plans de coffrage du complexe."
+        ],
+        "en": [
+          "Preliminary sizing of RC members (BAEL).",
+          "Revit Structure model and annotation.",
+          "Formwork drawings for the complex."
+        ]
+      },
+      "tags": [
+        "BAEL",
+        "Revit",
+        "Coffrage"
+      ],
+      "images": []
     },
     {
       "id": "ocp",
@@ -413,12 +447,12 @@ window.SITE.works = {
       },
       "period": "2022",
       "title": {
-        "fr": "Al Jinane, Rabat : chantier et maquette",
+        "fr": "Al Jinane, Rabat : chantier et maquette BIM",
         "en": "Al Jinane, Rabat: site and BIM model"
       },
       "summary": {
-        "fr": "Hôtel et centre commercial, trois sous-sols. Suivi des travaux sur site et modélisation de la structure sous Revit.",
-        "en": "Hotel and shopping mall, three basement levels. Site follow-up and Revit structural modelling."
+        "fr": "Assistant ingénieur travaux & BIM. Hôtel 5 étoiles de 8 niveaux et centre commercial de 6 niveaux, dont 3 sous-sols.",
+        "en": "Assistant site & BIM engineer. 8-storey 5-star hotel and 6-level shopping mall with 3 basements."
       },
       "points": {
         "fr": [
@@ -491,35 +525,70 @@ window.SITE.works = {
       "id": "adm",
       "cat": "study",
       "org": {
-        "fr": "Stages · ADM · BET MEP",
-        "en": "Internships · ADM · BET MEP"
+        "fr": "Stage · Autoroutes du Maroc (ADM)",
+        "en": "Internship · Autoroutes du Maroc (ADM)"
       },
-      "period": "2022 - 2023",
+      "period": "2023",
       "title": {
-        "fr": "Ouvrages d'art et routes",
-        "en": "Bridges and roads"
+        "fr": "Pont sur l'oued Ykem, autoroute A1",
+        "en": "Oued Ykem bridge, A1 motorway"
       },
       "summary": {
-        "fr": "Inspection structurelle du pont sur l'oued Ykem pour Autoroutes du Maroc, et étude de la route RP420.",
-        "en": "Structural inspection of the oued Ykem bridge for Autoroutes du Maroc, and RP420 road study."
+        "fr": "Diagnostic et inspection d'ouvrages d'art, dont le pont sur l'oued Ykem, sur l'autoroute A1 entre Rabat et Casablanca.",
+        "en": "Diagnosis and inspection of bridges, including the oued Ykem bridge on the A1 motorway between Rabat and Casablanca."
       },
       "points": {
         "fr": [
-          "Diagnostic d'ouvrage : relevé des desordres, appuis, joints, état des poutres.",
-          "Étude routière : tracé, profils et assainissement de la RP420.",
-          "Également : études de fluides en bureau MEP à Kénitra."
+          "Relevé des désordres : appuis, joints, état des poutres et du tablier.",
+          "Diagnostic de l'état de l'ouvrage et rapport d'inspection."
         ],
         "en": [
-          "Bridge diagnosis: survey of defects, bearings, joints, beam condition.",
-          "Road study: alignment, profiles and drainage of the RP420.",
-          "Also: MEP design office work in Kenitra."
+          "Survey of defects: bearings, joints, condition of beams and deck.",
+          "Condition assessment and inspection report."
         ]
       },
       "tags": [
         "Ouvrages d'art",
-        "Diagnostic",
-        "VRD"
+        "Inspection",
+        "Diagnostic"
       ],
+      "images": [],
+      "icon": "bridge"
+    },
+    {
+      "id": "mep",
+      "cat": "study",
+      "org": {
+        "fr": "Stage · Management Études Projets (MEP)",
+        "en": "Internship · Management Études Projets (MEP)"
+      },
+      "period": "2022",
+      "title": {
+        "fr": "Route RP420 : élargissement et renforcement",
+        "en": "RP420 road: widening and strengthening"
+      },
+      "summary": {
+        "fr": "Ingénieur d'études routières, Kénitra. Conception géométrique et dimensionnement de chaussée pour l'élargissement et le renforcement d'une chaussée existante.",
+        "en": "Road design engineer, Kenitra. Geometric design and pavement design for widening and strengthening an existing road."
+      },
+      "points": {
+        "fr": [
+          "Étude d'exécution de la RP420 (3e catégorie) en vue des travaux.",
+          "Profils en long et en travers de la nouvelle chaussée sous Piste 5.",
+          "Relevé des coordonnées sur la carte topographique sous AutoCAD."
+        ],
+        "en": [
+          "Detailed design of the RP420 (3rd category) for construction.",
+          "Long and cross sections of the new pavement in Piste 5.",
+          "Coordinates taken from the topographic map in AutoCAD."
+        ]
+      },
+      "tags": [
+        "Routes",
+        "Piste 5",
+        "AutoCAD"
+      ],
+      "icon": "road",
       "images": []
     }
   ]

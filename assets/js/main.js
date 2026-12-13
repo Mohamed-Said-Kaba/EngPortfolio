@@ -82,8 +82,7 @@
       el('p', { class: 'tagline', text: t(S.tagline) }),
       el('div', { class: 'btns' }, [
         el('a', { class: 'btn primary', href: '#projets' }, [t(S.ui.seeWork), icon('arrow')]),
-        el('a', { class: 'btn ghost', href: '#contact', text: t(S.ui.contact) }),
-        el('a', { class: 'btn ghost hidden', id: 'cv-btn', href: '#', download: '' }, [icon('download'), t(S.ui.cv)])
+        el('a', { class: 'btn ghost', href: '#contact', text: t(S.ui.contact) })
       ]),
       el('div', { class: 'place' }, [icon('pin'), t(S.location)])
     ]);
@@ -97,7 +96,7 @@
     }));
     // bandeau d'images : visuels des projets, dupliqués pour une boucle continue
     var pics = [];
-    D.projects.groups.forEach(function (g) { g.items.forEach(function (p) { (p.images || []).slice(0, p.featured ? 4 : 2).forEach(function (im, k) { pics.push({ p: p, g: g, im: im, k: k }); }); }); });
+    D.projects.groups.forEach(function (g) { (g.items || []).forEach(function (p) { (p.images || []).slice(0, p.featured ? 4 : 2).forEach(function (im, k) { pics.push({ p: p, g: g, im: im, k: k }); }); }); });
     var marquee = null;
     if (pics.length) {
       var track = el('div', { class: 'marquee-track' });
@@ -112,21 +111,44 @@
 
   /* ---------- Projets ---------- */
   function projOpen(p, g, i) {
-    openWork({ title: p.title, org: g.org, period: p.period, summary: p.summary, points: p.role, tags: p.tags, images: p.images || [] }, i || 0);
+    openWork({ title: p.title, org: g.org, period: p.period, summary: p.summary, points: p.role, pointsLabel: D.site.ui.myRole, tags: p.tags, images: p.images || [] }, i || 0);
+  }
+  // Grille équilibrée : rangées de 3, mais jamais une carte seule en bout de rangée
+  // (4 → 2+2, 5 → 3+2, 7 → 3+2+2). Grille de 6 colonnes : 3 par rangée = span 2, 2 par rangée = span 3.
+  function balanced(nodes, fixed) {
+    var n = nodes.length, rows = [], r = n;
+    if (fixed) rows = fixed.slice();
+    else if (n <= 3) rows = [n];
+    else while (r > 0) { if (r === 4) { rows.push(2, 2); r = 0; } else if (r === 2) { rows.push(2); r = 0; } else { rows.push(3); r -= 3; } }
+    var k = 0;
+    rows.forEach(function (size) { for (var j = 0; j < size; j++) { var nd = nodes[k++]; if (nd) nd.classList.add('s' + (6 / size)); } });
+    return el('div', { class: 'pc-grid bal' }, nodes);
   }
   function kindLabel(k) { var U = D.site.ui; return k ? t(U[k]) : ''; }
   function renderProjects() {
     var PR = D.projects, U = D.site.ui; if (!PR) return null;
     var n = 0;
     var groups = PR.groups.map(function (g) {
-      var items = g.items.map(function (p) {
+      // en-tête sur 3 lignes : entreprise, activité, poste · contrat · dates (ou accroche pour les stages)
+      var ghead = el('div', { class: 'pj-ghead' }, [
+        el('h3', { text: t(g.org) }),
+        g.line ? el('div', { class: 'pj-gline', text: t(g.line) }) : null,
+        g.role ? el('div', { class: 'pj-grole', text: t(g.role) }) : null,
+        g.intro ? el('div', { class: 'pj-gintro', text: t(g.intro) }) : null
+      ]);
+      // groupe Stages : petites cartes (contenu de works.js)
+      if (g.stages) {
+        var W = (D.works && D.works.items) || [];
+        var cards = g.stages.map(function (id) { return W.filter(function (w) { return w.id === id; })[0]; }).filter(Boolean).map(card);
+        return el('div', { class: 'pj-group pj-stages' }, [ghead, balanced(cards, g.rows)]);
+      }
+      var items = (g.items || []).map(function (p) {
         n++;
         var imgs = p.images || [], num = (n < 10 ? '0' : '') + n;
         var cover;
         if (imgs.length) {
           cover = el('button', { type: 'button', class: 'pc-cover', 'aria-label': t(p.title), onclick: function () { projOpen(p, g, 0); } }, [
             el('img', { src: imgs[0].src, alt: t(imgs[0].caption), loading: 'lazy' }),
-            el('span', { class: 'pc-kind', text: kindLabel(imgs[0].kind) }),
             imgs.length > 1 ? el('span', { class: 'pc-count' }, [icon('images'), String(imgs.length)]) : null
           ]);
         } else {
@@ -143,15 +165,23 @@
           el('h3', { text: t(p.title) }),
           el('div', { class: 'pj-where', text: t(p.where) }),
           el('p', { class: 'pj-sum', text: t(p.summary) }),
-          el('div', { class: 'pj-role' }, [el('b', { text: t(U.myRole) }), el('ul', null, list(p.role).map(function (r) { return el('li', { text: r }); }))]),
-          tags(p.tags)
+          // l'implication détaillée s'ouvre au clic (visionneuse), la carte reste légère
+          el('button', { type: 'button', class: 'pj-more', onclick: function () { projOpen(p, g, 0); } }, [t(U.myRole), icon('arrow')])
         ]);
         return el('article', { class: 'pc' + (p.featured ? ' featured' : '') }, [el('div', { class: 'pc-media' }, [cover, strip]), body]);
       });
-      return el('div', { class: 'pj-group' }, [
-        el('div', { class: 'pj-ghead' }, [el('h3', { text: g.org }), el('span', { text: t(g.line) })]),
-        el('div', { class: 'pc-grid' }, items)
-      ]);
+      var blocks = [ghead];
+      if (g.subs) {
+        // sous-groupes (ex. programme SP2M) : on garde l'ordre des projets défini dans chaque sous-groupe
+        var byId = {}; g.items.forEach(function (p, i) { byId[p.id] = items[i]; });
+        g.subs.forEach(function (sg) {
+          blocks.push(el('div', { class: 'pj-sub' }, [el('h4', { text: t(sg.label) }), sg.intro ? el('p', { text: t(sg.intro) }) : null]));
+          blocks.push(balanced(sg.items.map(function (id) { return byId[id]; }).filter(Boolean)));
+        });
+      } else {
+        blocks.push(balanced(items));
+      }
+      return el('div', { class: 'pj-group' }, blocks);
     });
     return section('projets', '', [head(t(U.h_projects), t(U.lead_projects))].concat(groups));
   }
@@ -249,6 +279,7 @@
       el('div', { class: 'card-meta meta', style: 'font-size:.75rem;font-weight:600;letter-spacing:.04em;color:var(--blue);text-transform:uppercase', text: [t(w.org), t(w.period)].filter(Boolean).join(' · ') }),
       el('h3', { text: t(w.title) }),
       el('p', { text: t(w.summary) }),
+      w.pointsLabel ? el('b', { class: 'lb-plabel', text: t(w.pointsLabel) }) : null,
       el('ul', null, list(w.points).map(function (p) { return el('li', { text: p }); })),
       tags(w.tags)
     ]));
@@ -463,7 +494,7 @@
     var bp = document.getElementById('brand-prefix'); if (bp) bp.textContent = t(D.site.brandPrefix) || 'Ing.';
     var S = D.site, app = document.getElementById('app');
     app.textContent = '';
-    [renderHero, renderProjects, renderStructures, renderTools, renderTenders, renderCareer, renderStudies, renderSkills, renderVideos, renderContact].forEach(function (f) { var n = f(); if (n) app.appendChild(n); });
+    [renderHero, renderProjects, renderStructures, renderTools, renderTenders, renderCareer, renderSkills, renderVideos, renderContact].forEach(function (f) { var n = f(); if (n) app.appendChild(n); });
     var nav = document.getElementById('nav'); nav.textContent = '';
     S.nav.forEach(function (n) { nav.appendChild(el('a', { href: '#' + n.id, text: t(n.label) })); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });

@@ -7,8 +7,8 @@ window.SITE.projects = {
     {
       "org": "Cap Ingénierie International",
       "line": {
-        "fr": "Bureau d'études structure, Casablanca · depuis septembre 2026",
-        "en": "Structural design office, Casablanca · since September 2026"
+        "fr": "Bureau d'études Structure, MEP et BIM, Casablanca",
+        "en": "Structural, MEP and BIM design office, Casablanca"
       },
       "items": [
         {
@@ -144,13 +144,17 @@ window.SITE.projects = {
           ],
           "featured": true
         }
-      ]
+      ],
+      "role": {
+        "fr": "Ingénieur Structure & Développement d'Outils · CDI · depuis sept. 2026",
+        "en": "Structural & Tools Development Engineer · Permanent contract · since Sept. 2026"
+      }
     },
     {
-      "org": "JESA (OCP / Worley)",
+      "org": "JESA S.A. (OCP / Worley)",
       "line": {
-        "fr": "Ingénierie du groupe OCP · août 2024 à juillet 2026",
-        "en": "OCP Group engineering · August 2024 to July 2026"
+        "fr": "Ingénierie et gestion de projets du groupe OCP",
+        "en": "Engineering and project management for the OCP Group"
       },
       "items": [
         {
@@ -786,6 +790,68 @@ window.SITE.projects = {
             }
           ]
         }
+      ],
+      "role": {
+        "fr": "Civil & Structural Engineer · CDD de 2 ans · août 2024 – juil. 2026 · Casablanca",
+        "en": "Civil & Structural Engineer · 2-year fixed-term contract · Aug. 2024 – July 2026 · Casablanca"
+      },
+      "subs": [
+        {
+          "id": "sp2m",
+          "label": {
+            "fr": "Programme SP2M – Central Axis",
+            "en": "SP2M – Central Axis programme"
+          },
+          "intro": {
+            "fr": "Le grand programme d'OCP qui relie la mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub) au Safi Phosphate Hub et à son port, pour produire plus d'engrais.",
+            "en": "OCP's major programme linking the mine and the new Mzinda plants (Mzinda Phosphate Hub) to the Safi Phosphate Hub and its port, to produce more fertiliser."
+          },
+          "items": [
+            "sph",
+            "sap",
+            "dry",
+            "cms"
+          ]
+        },
+        {
+          "id": "other",
+          "label": {
+            "fr": "Autres projets du groupe OCP : Laâyoune, Boucraa, Jorf Lasfar",
+            "en": "Other OCP Group projects: Laayoune, Boucraa, Jorf Lasfar"
+          },
+          "items": [
+            "lph",
+            "boucraa",
+            "jorf",
+            "tsp",
+            "ahf"
+          ]
+        }
+      ]
+    },
+    {
+      "org": {
+        "fr": "Stages d'ingénieur",
+        "en": "Engineering internships"
+      },
+      "line": {
+        "fr": "2022 – 2023",
+        "en": "2022 – 2023"
+      },
+      "stages": [
+        "tgcc",
+        "adm",
+        "dome",
+        "r4",
+        "mep"
+      ],
+      "intro": {
+        "fr": "Pendant ma formation, j'ai effectué 5 stages en entreprise, en plus de mon projet de fin d'études.",
+        "en": "During my studies, I completed 5 company internships, in addition to my final-year project."
+      },
+      "rows": [
+        2,
+        3
       ]
     }
   ]

@@ -625,3 +625,33 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .lb-box.media-only{grid-template-columns:1fr;width:min(1240px,100%)}
 .lb-box.media-only .lb-media{background:#eef3f8}
 .lb-box.media-only #lb-img{object-fit:contain}
+/* En-têtes des groupes de projets : entreprise, activité, poste et contrat */
+.pj-ghead{display:block}
+.pj-gtitle{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.pj-grole{margin-top:6px;font-size:.9rem;font-weight:600;color:var(--gold)}
+.pj-sub{margin:26px 0 14px}
+.pj-sub:first-of-type{margin-top:6px}
+.pj-sub h4{font-size:1.02rem;font-weight:700;color:var(--navy);display:flex;align-items:center;gap:10px}
+.pj-sub h4::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--gold);transform:rotate(45deg);flex:none}
+.pj-sub p{margin:6px 0 0;color:var(--muted);font-size:.92rem;max-width:none}
+.pj-stages .grid{margin-top:4px}
+/* En-tête de groupe sur 3 lignes, tailles décroissantes */
+.pj-ghead h3{font-size:1.35rem;line-height:1.25}
+.pj-gline{margin-top:4px;color:var(--muted);font-size:.92rem}
+.pj-grole{margin-top:6px;font-size:.84rem;font-weight:600;color:var(--gold);letter-spacing:.01em}
+.pj-gintro{margin-top:6px;font-size:.92rem;color:var(--ink)}
+/* 3 projets par rangée sur grand écran */
+@media (min-width:1101px){.pc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.pc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Cartes projets allégées : l'implication s'ouvre au clic */
+.pj-more{all:unset;box-sizing:border-box;align-self:flex-start;margin-top:auto;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:99px;border:1px solid var(--line);font-size:.8rem;font-weight:600;color:var(--navy);cursor:pointer;transition:all .2s}
+.pj-more:hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.pj-more .ico{width:14px;height:14px}
+.pc-body{display:flex;flex-direction:column}
+.lb-plabel{display:block;margin-top:8px;font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+/* Grille équilibrée sur 6 colonnes */
+.pc-grid.bal{grid-template-columns:repeat(6,minmax(0,1fr))}
+.pc-grid.bal>.s2{grid-column:span 2}
+.pc-grid.bal>.s3{grid-column:span 3}
+.pc-grid.bal>.s6,.pc-grid.bal>.pc.featured{grid-column:1/-1}
+@media (max-width:900px){.pc-grid.bal>*{grid-column:1/-1}}

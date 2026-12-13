@@ -5,12 +5,12 @@ window.SITE.site = {
   "lastName": "Kaba",
   "photo": "assets/img/portrait-cutout.webp",
   "title": {
-    "fr": "Ingénieur Génie Civil : structures, infrastructures et outils d'ingénierie",
-    "en": "Civil Engineer: structures, infrastructure and engineering tools"
+    "fr": "Ingénieur d'État en Génie Civil : structures, infrastructures, BIM et automatisation",
+    "en": "Civil Engineer: structures, infrastructure, BIM and automation"
   },
   "tagline": {
-    "fr": "Formé à tout le génie civil, j'ai travaillé sur des bâtiments, des ouvrages industriels, des ponts et des routes. Et je développe les outils qui automatisent le calcul.",
-    "en": "Trained across all of civil engineering, I have worked on buildings, industrial structures, bridges and roads. And I build the tools that automate the calculations."
+    "fr": "J'ai travaillé sur des ouvrages industriels, des bâtiments, des ponts et des routes. Je développe aussi des outils connectés à Autodesk Robot et Revit par leurs API, qui automatisent le calcul et produisent vite les livrables.",
+    "en": "I have worked on industrial structures, buildings, bridges and roads. I also build tools connected to Autodesk Robot and Revit through their APIs, which automate calculations and deliver faster."
   },
   "badges": ["Lauréat EMI · BPC", "JESA (OCP / Worley)", "Cap Ingénierie International"],
   "location": { "fr": "Casablanca, Maroc", "en": "Casablanca, Morocco" },
@@ -66,7 +66,7 @@ window.SITE.site = {
     "photo": { "fr": "Photo", "en": "Photo" },
     "seeWork": { "fr": "Voir les projets", "en": "See my projects" },
     "h_projects": { "fr": "Projets", "en": "Projects" },
-    "lead_projects": { "fr": "Les projets sur lesquels j'ai travaillé, et ce que j'y ai fait moi-même.", "en": "The projects I have worked on, and what I did on each of them." },
+    "lead_projects": { "fr": "L'ingénierie des grands projets industriels d'OCP et de la Médina Royal Mansour de Marrakech (MRM, un projet d'envergure à usages mixtes) : ce que j'ai conçu, dimensionné et piloté.", "en": "Engineering for major OCP industrial projects and the Medina Royal Mansour in Marrakech (MRM, a large mixed-use development): what I designed, sized and managed." },
     "myRole": { "fr": "Mon implication", "en": "My role" },
     "viewCert": { "fr": "Voir le certificat", "en": "View certificate" },
     "viewCerts": { "fr": "Voir les certificats", "en": "View certificates" },
@@ -94,7 +94,7 @@ window.SITE.site = {
     "close": { "fr": "Fermer", "en": "Close" },
     "soon": { "fr": "Visuel à venir", "en": "Visual coming soon" },
     "photos": { "fr": "images", "en": "images" },
-    "footer": { "fr": "Ing. Kaba : Civil Engineering & Dev BIM", "en": "Eng. Kaba: Civil Engineering & Dev BIM" },
+    "footer": { "fr": "Ing. Kaba : Civil Engineering & Tools Development", "en": "Eng. Kaba: Civil Engineering & Tools Development" },
     "top": { "fr": "Haut de page", "en": "Back to top" }
   }
 };
