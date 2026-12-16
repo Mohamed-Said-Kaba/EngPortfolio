@@ -19,31 +19,29 @@ window.SITE.projects = {
             "en": "Medina Royal Mansour, Marrakech"
           },
           "where": {
-            "fr": "Projet d'envergure à usages mixtes · plusieurs blocs béton armé",
-            "en": "Large mixed-use development · several reinforced concrete blocks"
+            "fr": "Marrakech, Maroc",
+            "en": "Marrakech, Morocco"
           },
           "period": {
             "fr": "Depuis sept. 2026",
             "en": "Since Sept. 2026"
           },
           "summary": {
-            "fr": "Des bâtiments en béton armé conçus pour résister au séisme, suivis du modèle de calcul jusqu'aux plans d'exécution et au chantier.",
-            "en": "Reinforced concrete buildings designed to withstand earthquakes, followed from the analysis model to execution drawings and the site."
+            "fr": "La Médina Royal Mansour est un grand ensemble à usages mixtes à Marrakech, en zone sismique : villas, résidences haut de gamme et commerces, en blocs de deux sous-sols et trois niveaux. Cap Ingénierie International, bureau d'études de l'entreprise, assure les études techniques, structure et coordination BIM, du modèle de calcul aux plans d'exécution.",
+            "en": "The Medina Royal Mansour is a large mixed-use development in Marrakech, in a seismic zone: villas, high-end residences and shops, in blocks of two basements and three levels. Cap Ingénierie International, the contractor's design office, carries out the technical studies, structure and BIM coordination, from the analysis model to the construction drawings."
           },
           "role": {
             "fr": [
-              "Modèles sismiques RPS 2011 sous Robot, dimensionnement EC2 de plusieurs blocs en parallèle.",
-              "Dalle de transfert : flexion, flèche et poinçonnement.",
-              "Plans d'exécution, réponses aux remarques du bureau de contrôle avec le chef de projet.",
-              "Cohérence entre la maquette Revit et le modèle de calcul, interfaces avec les autres lots.",
-              "Sur le chantier : réception du ferraillage des voiles, poteaux et fondations avec l'ingénieur chantier."
+              "modèles sismiques sous Robot (RPS 2011) et dimensionnement en béton armé (Eurocode 2) ;",
+              "fondations, notamment les grands radiers sous séisme, et dalles de transfert, avec le suivi de la variante post-tension auprès du bureau d'études spécialisé ;",
+              "notes de calcul et plans d'exécution, en cohérence avec la maquette Revit et en lien avec les autres lots et les intervenants BIM ;",
+              "amélioration des méthodes de calcul et développement d'outils sur mesure qui utilisent l'API de Robot, déployés auprès de l'équipe."
             ],
             "en": [
-              "RPS 2011 seismic models in Robot, EC2 design of several blocks in parallel.",
-              "Transfer slab: bending, deflection and punching shear.",
-              "Execution drawings, replies to the checking engineer's comments with the project manager.",
-              "Consistency between the Revit model and the analysis model, interfaces with other trades.",
-              "On site: inspection of wall, column and foundation reinforcement with the site engineer."
+              "seismic models in Robot (RPS 2011) and reinforced concrete design (Eurocode 2);",
+              "foundations, notably large raft foundations under seismic loads, and transfer slabs, following the post-tension variant with the specialist design office;",
+              "calculation notes and construction drawings, consistent with the Revit model and coordinated with the other trades and BIM stakeholders;",
+              "improving calculation methods and developing custom tools that use the Robot API, deployed across the team."
             ]
           },
           "tags": [
@@ -57,8 +55,8 @@ window.SITE.projects = {
               "src": "assets/img/projects/mrm/vue-principale.webp",
               "kind": "render",
               "caption": {
-                "fr": "L'extension de la Médina, vue d'ensemble · visuel d'illustration",
-                "en": "The Medina extension, overall view · illustrative visual"
+                "fr": "La Médina, vue d'ensemble · visuel d'illustration",
+                "en": "The Medina, overall view · illustrative visual"
               }
             },
             {
@@ -142,7 +140,123 @@ window.SITE.projects = {
               }
             }
           ],
-          "featured": true
+          "featured": true,
+          "story": {
+            "fr": "Au sein de l'équipe de Cap, je travaille aux côtés du chef de projet sur plusieurs blocs à la fois :",
+            "en": "Within Cap's team, I work alongside the project manager on several blocks at once:"
+          },
+          "hyp": {
+            "button": {
+              "fr": "Données de conception",
+              "en": "Design data"
+            },
+            "title": {
+              "fr": "MRM : données de conception",
+              "en": "MRM: design data"
+            },
+            "items": [
+              {
+                "k": {
+                  "fr": "Durée d'utilisation",
+                  "en": "Design working life"
+                },
+                "v": {
+                  "fr": "100 ans",
+                  "en": "100 years"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Règlement sismique",
+                  "en": "Seismic code"
+                },
+                "v": {
+                  "fr": "RPS 2000 version 2011",
+                  "en": "RPS 2000, 2011 version"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Zone sismique",
+                  "en": "Seismic zone"
+                },
+                "v": {
+                  "fr": "Za = 4 (0,18 g sur 100 ans)",
+                  "en": "Za = 4 (0.18 g over 100 years)"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Classe de la structure",
+                  "en": "Structure class"
+                },
+                "v": {
+                  "fr": "II, bâtiment du grand public (I = 1,20)",
+                  "en": "II, public building (I = 1.20)"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Site et ductilité",
+                  "en": "Site and ductility"
+                },
+                "v": {
+                  "fr": "Site S2, ductilité faible (ND1)",
+                  "en": "Site S2, low ductility (ND1)"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Contreventement",
+                  "en": "Bracing system"
+                },
+                "v": {
+                  "fr": "Voiles (K = 1,4)",
+                  "en": "Shear walls (K = 1.4)"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Béton",
+                  "en": "Concrete"
+                },
+                "v": {
+                  "fr": "C35/45 en sous-sols et fondations, C30/37 en étages",
+                  "en": "C35/45 in basements and foundations, C30/37 above"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Acier",
+                  "en": "Steel"
+                },
+                "v": {
+                  "fr": "HA 500 classe B",
+                  "en": "Rebar 500 class B"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Sol et fondations",
+                  "en": "Soil and foundations"
+                },
+                "v": {
+                  "fr": "Fondations superficielles, 7 bars à l'ELS",
+                  "en": "Shallow foundations, 7 bar at SLS"
+                }
+              },
+              {
+                "k": {
+                  "fr": "Normes",
+                  "en": "Standards"
+                },
+                "v": {
+                  "fr": "Eurocodes et RPS 2011",
+                  "en": "Eurocodes and RPS 2011"
+                }
+              }
+            ]
+          }
         }
       ],
       "role": {
@@ -170,21 +284,21 @@ window.SITE.projects = {
           },
           "period": "2024 - 2026",
           "summary": {
-            "fr": "Un couloir de plusieurs kilomètres où passent les canalisations entre l'ancien site et le nouveau hub : ponts de tuyauteries, supports au sol, fosses de relevage.",
-            "en": "A multi-kilometre corridor carrying pipelines between the existing site and the new hub: pipe bridges, ground supports, sump pits."
+            "fr": "Un corridor de plusieurs kilomètres où passent les pipes entre le site existant de Safi et le nouveau hub : pipe bridges, pipe racks, sleepers, sump pits.",
+            "en": "A multi-kilometre corridor carrying the pipes between the existing Safi site and the new hub: pipe bridges, pipe racks, sleepers, sump pits."
           },
           "role": {
             "fr": [
               "Pipe bridges et pipe racks : modèle Robot de la charpente, charges des tuyauteries, dimensionnement des profilés, puis fondations (fûts sur radiers) à partir des réactions.",
               "Calcul des sleepers et des supports en T.",
-              "Notes de calcul de fosses de relevage enterrées (poussée des terres, étanchéité).",
+              "Notes de calcul de sump pits semi-enterrés (poussée des terres, étanchéité).",
               "Rédaction de 8 dossiers d'appel d'offres : génie civil, charpente, clôture, décapage, topographie, laboratoire, géotechnique.",
               "Analyse technique de 10 offres sur deux packages."
             ],
             "en": [
               "Pipe bridges and pipe racks: Robot model of the steelwork, piping loads, member design, then foundations (pedestals on rafts) from the reactions.",
               "Design of sleepers and T-supports.",
-              "Calculation notes for buried sump pits (earth pressure, watertightness).",
+              "Calculation notes for semi-buried sump pits (earth pressure, watertightness).",
               "Wrote 8 tender packages: civil, steel, fencing, stripping, survey, laboratory, geotechnics.",
               "Technical evaluation of 10 bids on two packages."
             ]
@@ -241,7 +355,7 @@ window.SITE.projects = {
               "src": "assets/img/structures/pb-charges-friction.webp",
               "kind": "model",
               "caption": {
-                "fr": "Charges des tuyauteries : cas du frottement",
+                "fr": "Charges des pipes : cas du frottement",
                 "en": "Piping loads: friction case"
               }
             },
@@ -297,7 +411,7 @@ window.SITE.projects = {
               "src": "assets/img/projects/sph/vue-4.webp",
               "kind": "render",
               "caption": {
-                "fr": "Trois conduites sur sleepers · visuel d'illustration",
+                "fr": "Trois pipes sur sleepers · visuel d'illustration",
                 "en": "Three pipes on sleepers · illustrative visual"
               }
             },
@@ -321,11 +435,15 @@ window.SITE.projects = {
               "src": "assets/img/projects/sph/vue-7.webp",
               "kind": "render",
               "caption": {
-                "fr": "Fosse de relevage et pompes · visuel d'illustration",
+                "fr": "Sump pit et pompes · visuel d'illustration",
                 "en": "Sump pit and pumps · illustrative visual"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer chez JESA, j'ai modélisé sous Robot les pipe bridges et les pipe racks du corridor : charpente métallique, charges des pipes données par la discipline piping, dimensionnement des profilés, puis fondations (fûts sur radiers) à partir des réactions. J'ai aussi calculé les sleepers, les supports en T et les sump pits enterrés. Côté marchés, j'ai rédigé huit dossiers d'appel d'offres (génie civil, charpente, clôture, décapage, topographie, laboratoire, géotechnique) et analysé techniquement dix offres sur deux packages.",
+            "en": "As a Civil & Structural Engineer at JESA, I modelled the corridor's pipe bridges and pipe racks in Robot: steel structure, pipe loads from the piping discipline, member design, then foundations (pedestals on rafts) from the reactions. I also designed the sleepers, the T-supports and the buried sump pits. On the procurement side, I wrote eight tender packages (civil, steel, fencing, stripping, survey, laboratory, geotechnics) and technically assessed ten bids on two packages."
+          }
         },
         {
           "id": "sap",
@@ -340,12 +458,12 @@ window.SITE.projects = {
           },
           "period": "2024 - 2026",
           "summary": {
-            "fr": "Les ouvrages autour des réservoirs d'acide sulfurique : plateformes, escaliers de franchissement, pipe rack, fosse de relevage et fondation de pompe.",
+            "fr": "Les ouvrages autour des réservoirs d'acide sulfurique : plateformes, escaliers de franchissement, pipe rack, sump pit et fondation de pompe.",
             "en": "The structures around the sulfuric acid tanks: platforms, crossover stairs, pipe rack, sump pit and pump foundation."
           },
           "role": {
             "fr": [
-              "Rédacteur des notes de calcul : plateforme PTF01 (charpente et fondations), crossover, plateformes d'accès, pipe rack PR01, fosse de relevage, fondation de pompe.",
+              "Rédacteur des notes de calcul : plateforme PTF01 (charpente et fondations), crossover, plateformes d'accès, pipe rack PR01, sump pit, fondation de pompe.",
               "Spécifications de construction et de peinture de la charpente, annexes d'appel d'offres.",
               "Intérim du chef de projet génie civil : suivi des livrables des fournisseurs, vérification des notes et plans, validation ou rejet."
             ],
@@ -382,7 +500,7 @@ window.SITE.projects = {
               "src": "assets/img/structures/pr-charges.webp",
               "kind": "model",
               "caption": {
-                "fr": "Charges des tuyauteries appliquées",
+                "fr": "Charges des pipes appliquées",
                 "en": "Applied piping loads"
               }
             },
@@ -410,13 +528,17 @@ window.SITE.projects = {
                 "en": "The structures around the tanks · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai rédigé les notes de calcul des ouvrages autour des réservoirs : plateforme PTF01 (charpente et fondations), escalier de franchissement du mur de rétention, plateformes d'accès, pipe rack PR01, sump pit et fondation de pompe. J'ai aussi écrit les spécifications de construction et de peinture de la charpente pour l'appel d'offres. Pendant le congé du chef de projet génie civil, j'ai assuré son intérim : suivi des livrables des fournisseurs, vérification de leurs notes et plans, validation ou rejet.",
+            "en": "As a Civil & Structural Engineer, I wrote the calculation notes for the structures around the tanks: PTF01 platform (steelwork and foundations), crossover stair over the containment wall, access platforms, PR01 pipe rack, sump pit and pump foundation. I also wrote the construction and painting specifications of the steelwork for the tender. While the civil project lead was on leave, I stood in for him: follow-up of supplier deliverables, review of their notes and drawings, approval or rejection."
+          }
         },
         {
           "id": "dry",
           "icon": "beam",
           "title": {
-            "fr": "Unité de séchage : stockage de 4 sécheurs rotatifs",
+            "fr": "Unité de séchage : stockage de 4 dryers rotatifs",
             "en": "Drying unit: storage of 4 rotary dryers"
           },
           "where": {
@@ -448,7 +570,7 @@ window.SITE.projects = {
               "src": "assets/img/projects/dry/ensemble.webp",
               "kind": "concept",
               "caption": {
-                "fr": "Les quatre sécheurs sur charpente et radier · schéma conceptuel",
+                "fr": "Les quatre dryers sur charpente et radier · schéma conceptuel",
                 "en": "The four dryers on steel frame and raft · conceptual diagram"
               }
             },
@@ -456,7 +578,7 @@ window.SITE.projects = {
               "src": "assets/img/projects/dry/ossature.webp",
               "kind": "concept",
               "caption": {
-                "fr": "Ce qui porte un sécheur : selles, charpente, radier · schéma conceptuel",
+                "fr": "Ce qui porte un dryer : selles, charpente, radier · schéma conceptuel",
                 "en": "What carries a dryer: saddles, steel frame, raft · conceptual diagram"
               }
             },
@@ -468,7 +590,11 @@ window.SITE.projects = {
                 "en": "Ground-level view · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai conçu la solution de stockage des quatre dryers de 185 t et établi sa note de calcul jusqu'à l'IFC : une charpente métallique sous les selles, avec platines et ancrages, posée sur un radier neuf en béton armé coulé sur la dalle provisoire, et un appui ajouté à mi-portée de chaque dryer. J'ai aussi rédigé le dossier d'appel d'offres de la clôture de la zone de stockage.",
+            "en": "As a Civil & Structural Engineer, I designed the storage solution for the four 185 t dryers and issued its calculation note up to IFC: a steel frame under the saddles, with base plates and anchors, on a new reinforced concrete raft cast over the temporary slab, plus an extra support at each dryer's mid-span. I also wrote the tender package for the storage area fence."
+          }
         },
         {
           "id": "cms",
@@ -511,7 +637,7 @@ window.SITE.projects = {
               "src": "assets/img/projects/cms/station-pompage.webp",
               "kind": "render",
               "caption": {
-                "fr": "Station de pompage et départ des conduites · visuel d'illustration",
+                "fr": "Station de pompage et départ des pipes · visuel d'illustration",
                 "en": "Pumping station and pipeline start · illustrative visual"
               }
             },
@@ -539,7 +665,11 @@ window.SITE.projects = {
                 "en": "Arrival: pig receivers and storage · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer côté maître d'ouvrage, j'ai suivi la phase de conception : coordination avec les concepteurs, réunions, contrôle de la maquette 3D des stations. J'ai revu les plans de basic design de génie civil (vent, agressivité de l'acide, fondations de pompes), qui ont servi au premier bordereau de prix, puis rédigé la réquisition génie civil, structure et architecture du package EPC.",
+            "en": "As a Civil & Structural Engineer on the owner's side, I followed the design phase: coordination with the designers, meetings, control of the stations' 3D model. I reviewed the civil basic design drawings (wind, acid aggressiveness, pump foundations), which fed the first bill of quantities, then wrote the civil, structural and architectural requisition for the EPC package."
+          }
         },
         {
           "id": "lph",
@@ -608,7 +738,11 @@ window.SITE.projects = {
                 "en": "Workshops and changing rooms · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai modélisé sous Robot la clinique, la caserne de pompiers et les ateliers-vestiaires, et produit les carnets de ferraillage des poutres : plus de 500 pages, selon le BAEL et le RPS 2011. J'ai ensuite révisé l'ensemble des plans de structure : fondations, planchers, détails et charpente.",
+            "en": "As a Civil & Structural Engineer, I modelled the clinic, the fire station and the workshops and changing rooms in Robot, and produced the beam reinforcement booklets: over 500 pages, to BAEL and RPS 2011. I then reviewed all the structural drawings: foundations, slabs, details and steel roof."
+          }
         },
         {
           "id": "boucraa",
@@ -660,7 +794,11 @@ window.SITE.projects = {
                 "en": "Boreholes under a transfer tower · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai rédigé la réquisition et le bordereau du package génie civil et structure de la manutention, analysé techniquement les offres de la campagne géotechnique et planifié les tâches et livrables de la discipline (DTDP).",
+            "en": "As a Civil & Structural Engineer, I wrote the requisition and bill of quantities for the material handling civil and structural package, technically assessed the geotechnical survey bids and planned the discipline's tasks and deliverables (DTDP)."
+          }
         },
         {
           "id": "jorf",
@@ -702,7 +840,11 @@ window.SITE.projects = {
                 "en": "Conveyor package: foundations and take-off · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai préparé les dossiers d'appel d'offres génie civil et charpente du package convoyeurs : réquisitions, spécifications, limites de prestation et bordereaux. J'ai aussi établi le métré de classe 2 des fondations, soit environ 750 m³ de béton et 60 t d'acier.",
+            "en": "As a Civil & Structural Engineer, I prepared the civil and steel tender packages for the conveyor package: requisitions, specifications, battery limits and bills of quantities. I also produced the class 2 take-off of the foundations, about 750 m³ of concrete and 60 t of steel."
+          }
         },
         {
           "id": "tsp",
@@ -743,7 +885,11 @@ window.SITE.projects = {
                 "en": "Conveyor foundations reviewed · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai revu pour l'ingénierie les notes de vérification et les plans de fondations de trois convoyeurs, soit 23 documents du fournisseur, avec commentaires et statuts. J'ai aussi rédigé le dossier d'appel d'offres du suivi topographique.",
+            "en": "As a Civil & Structural Engineer, I reviewed for the engineering team the check notes and foundation drawings of three conveyors, 23 supplier documents, with comments and statuses. I also wrote the tender package for the topographic survey."
+          }
         },
         {
           "id": "ahf",
@@ -788,7 +934,11 @@ window.SITE.projects = {
                 "en": "OSBL pipe racks and tender cycle · conceptual diagram"
               }
             }
-          ]
+          ],
+          "story": {
+            "fr": "En tant que Civil & Structural Engineer, j'ai posé la base et les critères de conception, puis préparé les dossiers d'appel d'offres génie civil et charpente, ainsi que les réquisitions géotechnique, géoscan, topographie et bureau de contrôle. J'ai établi les métrés des pipe racks et de leurs fondations et répondu aux questions des soumissionnaires.",
+            "en": "As a Civil & Structural Engineer, I set the design basis and criteria, then prepared the civil and steel tender packages and the geotechnical, geoscan, survey and checking engineer requisitions. I produced the take-offs of the pipe racks and their foundations and answered the bidders' questions."
+          }
         }
       ],
       "role": {
@@ -803,8 +953,8 @@ window.SITE.projects = {
             "en": "SP2M – Central Axis programme"
           },
           "intro": {
-            "fr": "Le grand programme d'OCP qui relie la mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub) au Safi Phosphate Hub et à son port, pour produire plus d'engrais.",
-            "en": "OCP's major programme linking the mine and the new Mzinda plants (Mzinda Phosphate Hub) to the Safi Phosphate Hub and its port, to produce more fertiliser."
+            "fr": "SP2M (Central Axis) est le programme d'OCP qui déplace la production d'acide et d'engrais à l'intérieur des terres. La mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub), près de Youssoufia, sont reliées par des pipelines et des corridors au Safi Phosphate Hub et à son port. JESA en assure l'ingénierie. J'y ai travaillé sur quatre projets : le corridor de pipes de Safi, l'unité d'acide sulfurique et l'unité de séchage de Mzinda, et le pipeline d'acide phosphorique qui relie les deux sites.",
+            "en": "SP2M (Central Axis) is OCP's programme moving acid and fertiliser production inland. The mine and the new Mzinda plants (Mzinda Phosphate Hub), near Youssoufia, are linked by pipelines and corridors to the Safi Phosphate Hub and its port. JESA is the programme's engineer. I worked on four of its projects: the Safi pipe corridor, the sulfuric acid plant and the drying unit in Mzinda, and the phosphoric acid pipeline linking the two sites."
           },
           "items": [
             "sph",

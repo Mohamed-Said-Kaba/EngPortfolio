@@ -111,7 +111,7 @@
 
   /* ---------- Projets ---------- */
   function projOpen(p, g, i) {
-    openWork({ title: p.title, org: g.org, period: p.period, summary: p.summary, points: p.role, pointsLabel: D.site.ui.myRole, tags: p.tags, images: p.images || [] }, i || 0);
+    openWork({ title: p.title, org: g.org, period: p.period, summary: p.summary, story: p.story, points: (p.featured || !p.story) ? p.role : null, pointsLabel: D.site.ui.myRole, tags: p.tags, images: p.images || [] }, i || 0);
   }
   // Grille équilibrée : rangées de 3, mais jamais une carte seule en bout de rangée
   // (4 → 2+2, 5 → 3+2, 7 → 3+2+2). Grille de 6 colonnes : 3 par rangée = span 2, 2 par rangée = span 3.
@@ -131,7 +131,7 @@
     var groups = PR.groups.map(function (g) {
       // en-tête sur 3 lignes : entreprise, activité, poste · contrat · dates (ou accroche pour les stages)
       var ghead = el('div', { class: 'pj-ghead' }, [
-        el('h3', { text: t(g.org) }),
+        el('h3', { text: ((g.line && !g.stages) ? (lang === 'en' ? 'At ' : 'Chez ') : '') + t(g.org) }),
         g.line ? el('div', { class: 'pj-gline', text: t(g.line) }) : null,
         g.role ? el('div', { class: 'pj-grole', text: t(g.role) }) : null,
         g.intro ? el('div', { class: 'pj-gintro', text: t(g.intro) }) : null
@@ -165,8 +165,9 @@
           el('h3', { text: t(p.title) }),
           el('div', { class: 'pj-where', text: t(p.where) }),
           el('p', { class: 'pj-sum', text: t(p.summary) }),
+          (p.featured && p.story) ? el('div', { class: 'pj-rolebox' }, [el('b', { text: t(U.myRole) }), el('p', { text: t(p.story) }), el('ul', null, list(p.role).map(function (x) { return el('li', { text: x }); }))]) : null,
           // l'implication détaillée s'ouvre au clic (visionneuse), la carte reste légère
-          el('button', { type: 'button', class: 'pj-more', onclick: function () { projOpen(p, g, 0); } }, [t(U.myRole), icon('arrow')])
+          el('button', { type: 'button', class: 'pj-more', onclick: function () { if (p.hyp) { openPanel(hypNode(p.hyp)); } else { projOpen(p, g, 0); } } }, [p.hyp ? t(p.hyp.button) : ((p.featured && p.story) ? (lang === 'en' ? 'See photos' : 'Voir les photos') : t(U.myRole)), icon('arrow')])
         ]);
         return el('article', { class: 'pc' + (p.featured ? ' featured' : '') }, [el('div', { class: 'pc-media' }, [cover, strip]), body]);
       });
@@ -280,6 +281,7 @@
       el('h3', { text: t(w.title) }),
       el('p', { text: t(w.summary) }),
       w.pointsLabel ? el('b', { class: 'lb-plabel', text: t(w.pointsLabel) }) : null,
+      w.story ? el('p', { class: 'lb-story', text: t(w.story) }) : null,
       el('ul', null, list(w.points).map(function (p) { return el('li', { text: p }); })),
       tags(w.tags)
     ]));
@@ -301,6 +303,9 @@
   }
 
   /* ---------- Outils ---------- */
+  function hypNode(h) {
+    return el('div', { class: 'hyp' }, [el('h3', { text: t(h.title) }), el('dl', null, [].concat.apply([], h.items.map(function (it) { return [el('dt', { text: t(it.k) }), el('dd', { text: t(it.v) })]; })))]);
+  }
   function openPanel(node) {
     lastFocus = document.activeElement; lbWork = { images: [] };
     lb.textContent = '';
@@ -354,7 +359,17 @@
   function renderTools() {
     var T = D.tools, U = D.site.ui; if (!T) return null;
     var kids = [head(t(U.h_tools), t(U.lead_tools))];
-    (T.live || []).forEach(function (x, i) { kids.push(toolFiche(x, i)); });
+    var grid = el('div', { class: 'tc-grid' });
+    (T.live || []).forEach(function (x, i) {
+      var det = toolFiche(x, 0);
+      det.querySelectorAll('.tf-block').forEach(function (bl) { if (bl.querySelector('.tf-steps')) bl.remove(); });
+      var open = function () { openPanel(det); };
+      grid.appendChild(el('button', { type: 'button', class: 'tc', onclick: open }, [
+        el('img', { src: x.capture, alt: '', loading: 'lazy' }),
+        el('span', { class: 'tc-t' }, [el('b', { text: x.name }), el('i', { text: x.version }), el('small', { text: t(x.subtitle) })]),
+        icon('arrow')]));
+    });
+    kids.push(grid);
     var more = el('div', { class: 'tf-more' }, (T.dev || []).map(function (n) {
       return el('div', { class: 'tf-dev' }, [icon('code'), el('b', { text: n }), el('span', { class: 'st dev', text: t(U.t_dev) })]);
     }));
@@ -535,8 +550,8 @@
   /* Grand écran ou zoom arrière : la page s'agrandit proportionnellement pour remplir la largeur,
      au lieu de rester une colonne étroite au milieu (comme une application web). */
   function fitWide() {
-    var w = document.documentElement.clientWidth, base = 1360;
-    var z = w > base * 1.08 ? Math.min(w / base, 4) : 1;
+    var w = document.documentElement.clientWidth, base = 1700;
+    var z = w >= 1000 ? Math.max(0.7, Math.min(w / base, 4)) : 1;
     document.documentElement.style.zoom = z === 1 ? '' : String(z);
     document.documentElement.style.setProperty('--vh', (window.innerHeight / z) + 'px');
   }

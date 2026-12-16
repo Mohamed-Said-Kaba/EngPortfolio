@@ -19,8 +19,8 @@ window.SITE.site = {
     "email": "saidkaba229mohamed@gmail.com",
     "phone": "+212 710 911 852",
     "phone2": "+212 669 678 459",
-    "linkedin": "https://www.linkedin.com/in/mohamed-said-kaba",
-    "linkedinLabel": "linkedin.com/in/mohamed-said-kaba",
+    "linkedin": "https://www.linkedin.com/in/mohamed-said-kaba-79aa6922a/",
+    "linkedinLabel": "linkedin.com/in/mohamed-said-kaba-79aa6922a",
     "github": "https://github.com/Mohamed-Said-Kaba",
     "githubLabel": "github.com/Mohamed-Said-Kaba"
   },
@@ -35,8 +35,8 @@ window.SITE.site = {
     { "id": "contact", "label": { "fr": "Contact", "en": "Contact" } }
   ],
   "ui": {
-    "h_struct": { "fr": "Ouvrages conçus et dimensionnés", "en": "Structural design & analysis" },
-    "lead_struct": { "fr": "Bâtiments, structures industrielles, charpentes, fondations d'équipements lourds et ouvrages en béton : de la conception au dimensionnement, selon le code du projet (Eurocodes, ACI, AISC, BAEL, RPS 2011).", "en": "Buildings, industrial structures, steel frames, heavy-equipment foundations and concrete works: from concept to design, to each project's code (Eurocodes, ACI, AISC, BAEL, RPS 2011)." },
+    "h_struct": { "fr": "Ouvrages en détail", "en": "Structures in detail" },
+    "lead_struct": { "fr": "Quelques ouvrages conçus et dimensionnés. Bâtiments, structures industrielles, charpentes, fondations d'équipements lourds et ouvrages en béton : de la conception au dimensionnement, selon le code du projet (Eurocodes, ACI, AISC, BAEL, RPS 2011).", "en": "A selection of structures I designed and sized. Buildings, industrial structures, steel frames, heavy-equipment foundations and concrete works: from concept to design, to each project's code (Eurocodes, ACI, AISC, BAEL, RPS 2011)." },
     "st_need": { "fr": "Le besoin", "en": "The need" },
     "st_model": { "fr": "Le modèle", "en": "The model" },
     "st_result": { "fr": "Le résultat", "en": "The result" },
@@ -66,8 +66,8 @@ window.SITE.site = {
     "photo": { "fr": "Photo", "en": "Photo" },
     "seeWork": { "fr": "Voir les projets", "en": "See my projects" },
     "h_projects": { "fr": "Projets", "en": "Projects" },
-    "lead_projects": { "fr": "L'ingénierie des grands projets industriels d'OCP et de la Médina Royal Mansour de Marrakech (MRM, un projet d'envergure à usages mixtes) : ce que j'ai conçu, dimensionné et piloté.", "en": "Engineering for major OCP industrial projects and the Medina Royal Mansour in Marrakech (MRM, a large mixed-use development): what I designed, sized and managed." },
-    "myRole": { "fr": "Mon implication", "en": "My role" },
+    "lead_projects": { "fr": "L'ingénierie des grands projets industriels d'OCP et la construction de la Médina Royal Mansour de Marrakech (MRM, un projet d'envergure à usages mixtes) : ce que j'ai conçu, dimensionné et piloté :", "en": "Engineering for major OCP industrial projects and the construction of the Medina Royal Mansour in Marrakech (MRM, a large mixed-use development): what I designed, sized and managed:" },
+    "myRole": { "fr": "Mon rôle", "en": "My role" },
     "viewCert": { "fr": "Voir le certificat", "en": "View certificate" },
     "viewCerts": { "fr": "Voir les certificats", "en": "View certificates" },
     "contact": { "fr": "Me contacter", "en": "Get in touch" },

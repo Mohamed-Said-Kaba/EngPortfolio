@@ -43,8 +43,8 @@ window.SITE.profile = {
       },
       "org": "Cap Ingénierie International",
       "line": {
-        "fr": "Medina Royal Mansour extension, Marrakech : analyse sismique RPS 2011, plans d'exécution, outils API Robot.",
-        "en": "Medina Royal Mansour extension, Marrakech: RPS 2011 seismic analysis, execution drawings, Robot API tools."
+        "fr": "Medina Royal Mansour (construction), Marrakech : analyse sismique RPS 2011, plans d'exécution, outils API Robot.",
+        "en": "Medina Royal Mansour (construction), Marrakech: RPS 2011 seismic analysis, execution drawings, Robot API tools."
       }
     },
     {

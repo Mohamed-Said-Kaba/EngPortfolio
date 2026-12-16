@@ -6,43 +6,85 @@ window.SITE = window.SITE || {};
 window.SITE.structures = {
   "items": [
     {
-      "id": "sleeper",
+      "id": "dryers",
+      "project": {
+        "fr": "Unité de séchage, Mzinda",
+        "en": "Drying unit, Mzinda"
+      },
+      "title": {
+        "fr": "Stockage de quatre dryers (sécheurs) de 185 t",
+        "en": "Storage of four 185 t dryers"
+      },
+      "need": {
+        "fr": "Garder quatre dryers rotatifs d'environ 185 t chacun pendant des mois, sur une dalle provisoire non armée, sans risque de fissuration ni de tassement.",
+        "en": "Keep four rotary dryers of about 185 t each for months on an unreinforced temporary slab, without risk of cracking or settlement."
+      },
+      "facts": {
+        "fr": [
+          "Dalle provisoire de 35 × 6 m sur grave compactée",
+          "Charpente sous les selles et radier en béton armé neuf",
+          "Appui ajouté à mi-portée de chaque dryer",
+          "Platines, tiges d'ancrage, vent"
+        ],
+        "en": [
+          "35 × 6 m temporary slab on compacted gravel",
+          "Steel frame under the saddles and a new reinforced raft",
+          "Extra support at each dryer's mid-span",
+          "Base plates, anchor bolts, wind"
+        ]
+      },
+      "codes": [
+        "EC2",
+        "EC3",
+        "STAAD",
+        "Mat3D"
+      ],
+      "model": null,
+      "result": null,
+      "built": {
+        "src": "assets/img/projects/dry/ossature.webp",
+        "caption": {
+          "fr": "Schéma conceptuel",
+          "en": "Conceptual diagram"
+        }
+      }
+    },
+    {
+      "id": "sump",
       "project": {
         "fr": "Corridor Safi : site existant vers SPH",
         "en": "Safi corridor: existing site to SPH"
       },
       "title": {
-        "fr": "Sleepers sous trois conduites d'acide",
-        "en": "Sleepers under three acid pipes"
+        "fr": "Sump pits semi-enterrés (fosses de relevage)",
+        "en": "Semi-buried sump pits"
       },
       "need": {
-        "fr": "Porter trois conduites d'acide phosphorique tous les 8 m, sur environ 6,5 km, sans que le support ne s'enfonce, ne glisse ni ne bascule quand les tuyaux se dilatent.",
-        "en": "Carry three phosphoric acid pipes every 8 m over about 6.5 km, without the support sinking, sliding or overturning when the pipes expand."
+        "fr": "Recueillir les fuites, les eaux de lavage et les eaux de pluie chargées d'acide dans un sump pit semi-enterré et étanche, qui résiste à la poussée de la terre et du liquide.",
+        "en": "Collect leaks, wash water and acid-laden rainwater in a semi-buried, watertight pit that resists soil and liquid pressure."
       },
       "facts": {
         "fr": [
-          "Voile 3,00 × 0,40 m sur semelle de 1,50 m, hauteur 1,70 m",
-          "Tuyaux vides, en service et en essai hydraulique, frottement, points fixes",
-          "Vent et séisme",
-          "Note de calcul IFC et plan de ferraillage"
+          "Deux types : sump pit de la zone de pompage et sump pit standard du corridor",
+          "Poussée des terres et du liquide sur les voiles",
+          "Charges de l'agitateur fournies par le fournisseur",
+          "Couverture avec trappes"
         ],
         "en": [
-          "3.00 × 0.40 m wall on a 1.50 m footing, 1.70 m high",
-          "Pipes empty, in service and under hydrotest, friction, anchor points",
-          "Wind and earthquake",
-          "IFC calculation note and reinforcement drawing"
+          "Two types: pumping-area pit and standard corridor pit",
+          "Soil and liquid pressure on the walls",
+          "Agitator loads from the supplier",
+          "Cover slab with hatches"
         ]
       },
       "codes": [
         "EC2",
-        "NV65",
-        "RPS 2011",
         "Robot"
       ],
       "model": null,
       "result": null,
       "built": {
-        "src": "assets/img/projects/sph/vue-4.webp",
+        "src": "assets/img/projects/sph/vue-7.webp",
         "caption": {
           "fr": "Visuel d'illustration",
           "en": "Illustrative visual"
@@ -60,12 +102,12 @@ window.SITE.structures = {
         "en": "Pipe bridges and pipe racks: from steelwork to foundations"
       },
       "need": {
-        "fr": "Porter les conduites d'acide au-dessus des routes : de la charpente aux fondations.",
+        "fr": "Porter les pipes d'acide au-dessus des routes : de la charpente aux fondations.",
         "en": "Carry the acid pipes over the roads: from steelwork to foundations."
       },
       "facts": {
         "fr": [
-          "Charges des tuyauteries",
+          "Charges des pipes",
           "Charpente acier",
           "Fûts sur radiers"
         ],
@@ -113,7 +155,7 @@ window.SITE.structures = {
         {
           "src": "assets/img/structures/pb-portique.webp",
           "caption": {
-            "fr": "Portique support de tuyauteries et sa fondation",
+            "fr": "Portique support de pipes et sa fondation",
             "en": "Pipe support frame and its foundation"
           }
         },
@@ -171,135 +213,6 @@ window.SITE.structures = {
       }
     },
     {
-      "id": "sump",
-      "project": {
-        "fr": "Corridor Safi : site existant vers SPH",
-        "en": "Safi corridor: existing site to SPH"
-      },
-      "title": {
-        "fr": "Fosses de relevage enterrées",
-        "en": "Buried sump pits"
-      },
-      "need": {
-        "fr": "Recueillir les fuites, les eaux de lavage et les eaux de pluie chargées d'acide dans une fosse enterrée et étanche, qui résiste à la poussée de la terre et du liquide.",
-        "en": "Collect leaks, wash water and acid-laden rainwater in a buried, watertight pit that resists soil and liquid pressure."
-      },
-      "facts": {
-        "fr": [
-          "Deux types : fosse de la zone de pompage et fosse standard du corridor",
-          "Poussée des terres et du liquide sur les voiles",
-          "Charges de l'agitateur fournies par le fournisseur",
-          "Couverture avec trappes"
-        ],
-        "en": [
-          "Two types: pumping-area pit and standard corridor pit",
-          "Soil and liquid pressure on the walls",
-          "Agitator loads from the supplier",
-          "Cover slab with hatches"
-        ]
-      },
-      "codes": [
-        "EC2",
-        "Robot"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/sph/vue-7.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
-        }
-      }
-    },
-    {
-      "id": "tposts",
-      "project": {
-        "fr": "Corridor Safi : site existant vers SPH",
-        "en": "Safi corridor: existing site to SPH"
-      },
-      "title": {
-        "fr": "Supports en T sur sol sensible",
-        "en": "T-posts on sensitive soil"
-      },
-      "need": {
-        "fr": "Porter une ou deux conduites sur un simple poteau en T, sur une marne qui perd sa résistance quand elle se mouille.",
-        "en": "Carry one or two pipes on a simple T-shaped post, on a marl that loses strength when wet."
-      },
-      "facts": {
-        "fr": [
-          "Semelles isolées ancrées à 1,50 m minimum",
-          "Contrainte au sol limitée à 1,5 bar",
-          "Poteau acier, fût et semelle en béton armé",
-          "Plan des tiges d'ancrage"
-        ],
-        "en": [
-          "Pad footings at least 1.50 m deep",
-          "Soil pressure limited to 1.5 bar",
-          "Steel post, concrete pedestal and footing",
-          "Anchor bolt drawing"
-        ]
-      },
-      "codes": [
-        "EC3",
-        "EC2",
-        "Robot"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/sph/vue-6.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
-        }
-      }
-    },
-    {
-      "id": "dryers",
-      "project": {
-        "fr": "Unité de séchage, Mzinda",
-        "en": "Drying unit, Mzinda"
-      },
-      "title": {
-        "fr": "Stockage de quatre sécheurs de 185 t",
-        "en": "Storage of four 185 t dryers"
-      },
-      "need": {
-        "fr": "Garder quatre sécheurs rotatifs d'environ 185 t chacun pendant des mois, sur une dalle provisoire non armée, sans risque de fissuration ni de tassement.",
-        "en": "Keep four rotary dryers of about 185 t each for months on an unreinforced temporary slab, without risk of cracking or settlement."
-      },
-      "facts": {
-        "fr": [
-          "Dalle provisoire de 35 × 6 m sur grave compactée",
-          "Charpente sous les selles et radier en béton armé neuf",
-          "Appui ajouté à mi-portée de chaque sécheur",
-          "Platines, tiges d'ancrage, vent"
-        ],
-        "en": [
-          "35 × 6 m temporary slab on compacted gravel",
-          "Steel frame under the saddles and a new reinforced raft",
-          "Extra support at each dryer's mid-span",
-          "Base plates, anchor bolts, wind"
-        ]
-      },
-      "codes": [
-        "EC2",
-        "EC3",
-        "STAAD",
-        "Mat3D"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/dry/ossature.webp",
-        "caption": {
-          "fr": "Schéma conceptuel",
-          "en": "Conceptual diagram"
-        }
-      }
-    },
-    {
       "id": "sap",
       "project": {
         "fr": "Unité d'acide sulfurique, Mzinda",
@@ -310,7 +223,7 @@ window.SITE.structures = {
         "en": "Pipe rack and platforms in the tank area"
       },
       "need": {
-        "fr": "Porter les tuyauteries entre les réservoirs et donner accès aux vannes. Même démarche : charpente, charges des tuyauteries, profilés, puis réactions et fondations.",
+        "fr": "Porter les pipes entre les réservoirs et donner accès aux vannes. Même démarche : charpente, charges des pipes, profilés, puis réactions et fondations.",
         "en": "Carry the piping between the tanks and give access to the valves. Same approach: steelwork, piping loads, members, then reactions and foundations."
       },
       "facts": {
@@ -344,7 +257,7 @@ window.SITE.structures = {
         {
           "src": "assets/img/structures/pr-charges.webp",
           "caption": {
-            "fr": "Charges des tuyauteries appliquées",
+            "fr": "Charges des pipes appliquées",
             "en": "Applied piping loads"
           }
         },
@@ -374,6 +287,93 @@ window.SITE.structures = {
       ],
       "built": {
         "src": "assets/img/projects/sap/vue-reservoirs.webp",
+        "caption": {
+          "fr": "Visuel d'illustration",
+          "en": "Illustrative visual"
+        }
+      }
+    },
+    {
+      "id": "sleeper",
+      "project": {
+        "fr": "Corridor Safi : site existant vers SPH",
+        "en": "Safi corridor: existing site to SPH"
+      },
+      "title": {
+        "fr": "Sleepers sous trois pipes d'acide",
+        "en": "Sleepers under three acid pipes"
+      },
+      "need": {
+        "fr": "Porter trois pipes d'acide phosphorique tous les 8 m, sur environ 6,5 km, sans que le support ne s'enfonce, ne glisse ni ne bascule quand les tuyaux se dilatent.",
+        "en": "Carry three phosphoric acid pipes every 8 m over about 6.5 km, without the support sinking, sliding or overturning when the pipes expand."
+      },
+      "facts": {
+        "fr": [
+          "Voile 3,00 × 0,40 m sur semelle de 1,50 m, hauteur 1,70 m",
+          "Tuyaux vides, en service et en essai hydraulique, frottement, points fixes",
+          "Vent et séisme",
+          "Note de calcul IFC et plan de ferraillage"
+        ],
+        "en": [
+          "3.00 × 0.40 m wall on a 1.50 m footing, 1.70 m high",
+          "Pipes empty, in service and under hydrotest, friction, anchor points",
+          "Wind and earthquake",
+          "IFC calculation note and reinforcement drawing"
+        ]
+      },
+      "codes": [
+        "EC2",
+        "NV65",
+        "RPS 2011",
+        "Robot"
+      ],
+      "model": null,
+      "result": null,
+      "built": {
+        "src": "assets/img/projects/sph/vue-4.webp",
+        "caption": {
+          "fr": "Visuel d'illustration",
+          "en": "Illustrative visual"
+        }
+      }
+    },
+    {
+      "id": "tposts",
+      "project": {
+        "fr": "Corridor Safi : site existant vers SPH",
+        "en": "Safi corridor: existing site to SPH"
+      },
+      "title": {
+        "fr": "Supports en T sur sol sensible",
+        "en": "T-posts on sensitive soil"
+      },
+      "need": {
+        "fr": "Porter une ou deux pipes sur un simple poteau en T, sur une marne qui perd sa résistance quand elle se mouille.",
+        "en": "Carry one or two pipes on a simple T-shaped post, on a marl that loses strength when wet."
+      },
+      "facts": {
+        "fr": [
+          "Semelles isolées ancrées à 1,50 m minimum",
+          "Contrainte au sol limitée à 1,5 bar",
+          "Poteau acier, fût et semelle en béton armé",
+          "Plan des tiges d'ancrage"
+        ],
+        "en": [
+          "Pad footings at least 1.50 m deep",
+          "Soil pressure limited to 1.5 bar",
+          "Steel post, concrete pedestal and footing",
+          "Anchor bolt drawing"
+        ]
+      },
+      "codes": [
+        "EC3",
+        "EC2",
+        "Robot"
+      ],
+      "model": null,
+      "result": null,
+      "built": {
+        "src": "assets/img/projects/sph/vue-6.webp",
         "caption": {
           "fr": "Visuel d'illustration",
           "en": "Illustrative visual"
