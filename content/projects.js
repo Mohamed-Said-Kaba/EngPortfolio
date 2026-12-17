@@ -275,8 +275,8 @@ window.SITE.projects = {
           "id": "sph",
           "icon": "bridge",
           "title": {
-            "fr": "Corridor Safi : site existant vers Safi Phosphate Hub",
-            "en": "Safi corridor: existing site to Safi Phosphate Hub"
+            "fr": "Corridor de pipes de Safi (Existing site Safi to SPH Corridor)",
+            "en": "Existing site Safi to SPH Corridor"
           },
           "where": {
             "fr": "Programme SP2M · Safi",
@@ -450,7 +450,7 @@ window.SITE.projects = {
           "icon": "truss",
           "title": {
             "fr": "Unité d'acide sulfurique (MPH SAP), Mzinda",
-            "en": "Sulfuric acid plant (MPH SAP), Mzinda"
+            "en": "MPH SAP (Sulfuric Acid Plant)"
           },
           "where": {
             "fr": "Programme SP2M · Mzinda Phosphate Hub",
@@ -538,8 +538,8 @@ window.SITE.projects = {
           "id": "dry",
           "icon": "beam",
           "title": {
-            "fr": "Unité de séchage : stockage de 4 dryers rotatifs",
-            "en": "Drying unit: storage of 4 rotary dryers"
+            "fr": "Unité de séchage (MPH Drying unit) : stockage de 4 dryers",
+            "en": "MPH Drying unit"
           },
           "where": {
             "fr": "Programme SP2M · Mzinda",
@@ -547,8 +547,8 @@ window.SITE.projects = {
           },
           "period": "2025 - 2026",
           "summary": {
-            "fr": "Quatre cylindres de 185 tonnes devaient attendre leur montage sur une dalle provisoire non armée. Il fallait les supporter sans risque.",
-            "en": "Four 185-tonne cylinders had to wait for erection on an unreinforced temporary slab. They had to be supported safely."
+            "fr": "Quatre dryers de 185 tonnes reposaient sur une dalle provisoire non armée, déjà fissurée. Il fallait les supporter sans risque.",
+            "en": "Four 185-tonne dryers sat on an unreinforced temporary slab that was already cracked. They had to be supported safely."
           },
           "role": {
             "fr": [
@@ -600,8 +600,8 @@ window.SITE.projects = {
           "id": "cms",
           "icon": "water",
           "title": {
-            "fr": "Pipeline d'acide phosphorique Mzinda - Safi",
-            "en": "Mzinda - Safi phosphoric acid pipeline"
+            "fr": "Pipeline d'acide phosphorique (PA Acid Pipeline: MPH to SPH)",
+            "en": "PA Acid Pipeline: MPH to SPH"
           },
           "where": {
             "fr": "Environ 96 km · stations de pompage, de vannes et terminale",
@@ -953,8 +953,8 @@ window.SITE.projects = {
             "en": "SP2M – Central Axis programme"
           },
           "intro": {
-            "fr": "SP2M (Central Axis) est le programme d'OCP qui déplace la production d'acide et d'engrais à l'intérieur des terres. La mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub), près de Youssoufia, sont reliées par des pipelines et des corridors au Safi Phosphate Hub et à son port. JESA en assure l'ingénierie. J'y ai travaillé sur quatre projets : le corridor de pipes de Safi, l'unité d'acide sulfurique et l'unité de séchage de Mzinda, et le pipeline d'acide phosphorique qui relie les deux sites.",
-            "en": "SP2M (Central Axis) is OCP's programme moving acid and fertiliser production inland. The mine and the new Mzinda plants (Mzinda Phosphate Hub), near Youssoufia, are linked by pipelines and corridors to the Safi Phosphate Hub and its port. JESA is the programme's engineer. I worked on four of its projects: the Safi pipe corridor, the sulfuric acid plant and the drying unit in Mzinda, and the phosphoric acid pipeline linking the two sites."
+            "fr": "SP2M (Central Axis) est le programme d'OCP qui déplace la production d'acide et d'engrais à l'intérieur des terres. La mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub), près de Youssoufia, sont reliées par des pipelines et des corridors au Safi Phosphate Hub et à son port. JESA en assure l'ingénierie. J'y ai travaillé sur quatre projets : le corridor de pipes de Safi (Existing site Safi to SPH Corridor), l'unité d'acide sulfurique (MPH SAP), l'unité de séchage de Mzinda (MPH Drying unit) et le pipeline d'acide phosphorique (PA Acid Pipeline: MPH to SPH).",
+            "en": "SP2M (Central Axis) is OCP's programme moving acid and fertiliser production inland. The mine and the new Mzinda plants (Mzinda Phosphate Hub), near Youssoufia, are linked by pipelines and corridors to the Safi Phosphate Hub and its port. JESA is the programme's engineer. I worked on four of its projects: Existing site Safi to SPH Corridor, MPH SAP, MPH Drying unit and PA Acid Pipeline: MPH to SPH."
           },
           "items": [
             "sph",
@@ -975,7 +975,11 @@ window.SITE.projects = {
             "jorf",
             "tsp",
             "ahf"
-          ]
+          ],
+          "intro": {
+            "fr": "En dehors du programme SP2M, d'autres projets d'OCP sur lesquels j'ai travaillé.",
+            "en": "Outside the SP2M programme, other OCP projects I worked on."
+          }
         }
       ]
     },
@@ -996,7 +1000,7 @@ window.SITE.projects = {
         "mep"
       ],
       "intro": {
-        "fr": "Pendant ma formation, j'ai effectué 5 stages en entreprise, en plus de mon projet de fin d'études.",
+        "fr": "Durant ma formation, j'ai effectué 5 stages en entreprise, en plus de mon projet de fin d'études.",
         "en": "During my studies, I completed 5 company internships, in addition to my final-year project."
       },
       "rows": [

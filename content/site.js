@@ -36,7 +36,7 @@ window.SITE.site = {
   ],
   "ui": {
     "h_struct": { "fr": "Ouvrages en détail", "en": "Structures in detail" },
-    "lead_struct": { "fr": "Quelques ouvrages conçus et dimensionnés. Bâtiments, structures industrielles, charpentes, fondations d'équipements lourds et ouvrages en béton : de la conception au dimensionnement, selon le code du projet (Eurocodes, ACI, AISC, BAEL, RPS 2011).", "en": "A selection of structures I designed and sized. Buildings, industrial structures, steel frames, heavy-equipment foundations and concrete works: from concept to design, to each project's code (Eurocodes, ACI, AISC, BAEL, RPS 2011)." },
+    "lead_struct": { "fr": "Quelques ouvrages conçus et dimensionnés. Bâtiments, structures industrielles, charpentes, fondations d'équipements et ouvrages en béton : de la conception au dimensionnement jusqu'au plan en IFC, selon le code du projet (Eurocodes, ACI, AISC, BAEL, RPS 2011).", "en": "A selection of structures I designed and sized. Buildings, industrial structures, steel frames, equipment foundations and concrete works: from concept and design through to IFC drawings, to each project's code (Eurocodes, ACI, AISC, BAEL, RPS 2011)." },
     "st_need": { "fr": "Le besoin", "en": "The need" },
     "st_model": { "fr": "Le modèle", "en": "The model" },
     "st_result": { "fr": "Le résultat", "en": "The result" },
