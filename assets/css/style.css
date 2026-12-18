@@ -702,3 +702,22 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .hyp dt{font-weight:700;color:var(--navy);padding:9px 22px 9px 0;border-top:1px solid var(--line)}
 .hyp dd{margin:0;padding:9px 0;border-top:1px solid var(--line);color:var(--ink)}
 @media (max-width:620px){.hyp dl{grid-template-columns:1fr}.hyp dt{padding-bottom:0;border-top:1px solid var(--line)}.hyp dd{border-top:0;padding-top:2px}}
+
+/* Correctifs mobile (iPhone) */
+@media (max-width:1100px){.pc-grid.bal>.s2{grid-column:span 3}}
+@media (max-width:900px){.pc-grid.bal>*,.pc-grid.bal>.s2,.pc-grid.bal>.s3,.pc-grid.bal>.s6{grid-column:1/-1}}
+@media (max-width:620px){
+  .topbar-inner{gap:8px}
+  .brand{min-width:0;flex:1 1 auto;gap:8px}
+  .brand-mark{width:34px;height:34px;flex:0 0 34px}
+  .brand-name{min-width:0;white-space:normal}
+  .brand-sub{font-size:.64rem;line-height:1.2;white-space:normal}
+  .lang{flex:0 0 auto}
+  .lang button{padding:6px 9px}
+  .burger{flex:0 0 auto;margin-left:0;padding:6px}
+}
+@media (max-width:900px){
+  .tn-row{display:flex;flex-wrap:wrap;gap:8px}
+  .tn-p{flex:1 0 100%;min-width:0}
+  .tn-p b,.tn-p small{overflow-wrap:anywhere}
+}
