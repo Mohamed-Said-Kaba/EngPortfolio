@@ -248,12 +248,12 @@ window.SITE.works = {
       },
       "period": "2023",
       "title": {
-        "fr": "Couverture métallique d'une salle omnisports",
-        "en": "Steel roof of a multi-sports hall"
+        "fr": "Couverture métallique d'une salle de sport",
+        "en": "Steel roof of a sports hall"
       },
       "summary": {
-        "fr": "Charpente en treillis de 70 x 50 m modélisée et calculée sous Robot, de la descente de charges à la vérification EC3.",
-        "en": "70 x 50 m truss roof modelled and calculated in Robot, from load take-down to EC3 checks."
+        "fr": "Mohammedia. Poutre en treillis spatial de 70 x 50 m, modélisée et calculée sous Robot, de la descente de charges à la vérification EC3.",
+        "en": "Mohammedia. 70 x 50 m spatial truss beam, modelled and calculated in Robot, from load take-down to EC3 checks."
       },
       "points": {
         "fr": [
@@ -346,19 +346,19 @@ window.SITE.works = {
         "en": "G+4 building in Temara: design and formwork"
       },
       "summary": {
-        "fr": "Ingénieur études, conception et dimensionnement. Prédimensionnement et plans de coffrage en béton armé d'un complexe immobilier R+4.",
-        "en": "Design engineer intern. Preliminary sizing and RC formwork drawings for a G+4 residential complex."
+        "fr": "Calcul et coffrage en BIM d'un complexe immobilier R+4 : prédimensionnement des éléments en béton armé (BAEL), modèle sous Revit et plans de coffrage générés depuis le modèle.",
+        "en": "BIM design and formwork for a G+4 residential complex: preliminary sizing of RC members (BAEL), Revit model and formwork drawings generated from the model."
       },
       "points": {
         "fr": [
           "Prédimensionnement des éléments en béton armé (BAEL).",
-          "Modélisation sous Revit Structure et annotation du modèle.",
-          "Plans de coffrage du complexe."
+          "Modèle BIM sous Revit Structure.",
+          "Plans de coffrage du complexe générés depuis le modèle."
         ],
         "en": [
           "Preliminary sizing of RC members (BAEL).",
-          "Revit Structure model and annotation.",
-          "Formwork drawings for the complex."
+          "BIM model in Revit Structure.",
+          "Formwork drawings of the complex generated from the model."
         ]
       },
       "tags": [
@@ -451,21 +451,21 @@ window.SITE.works = {
         "en": "Al Jinane, Rabat: site and BIM model"
       },
       "summary": {
-        "fr": "Assistant ingénieur travaux & BIM. Hôtel 5 étoiles de 8 niveaux et centre commercial de 6 niveaux, dont 3 sous-sols.",
-        "en": "Assistant site & BIM engineer. 8-storey 5-star hotel and 6-level shopping mall with 3 basements."
+        "fr": "Projet mixte du groupe Bin Ham à Rabat : un hôtel 5 étoiles (3 sous-sols, 5 étages) et, à côté, un centre commercial (3 sous-sols, 3 étages). J'ai suivi le chantier et modélisé la structure du centre commercial sous Revit.",
+        "en": "Mixed-use project of the Bin Ham group in Rabat: a 5-star hotel (3 basements, 5 floors) and, next to it, a shopping mall (3 basements, 3 floors). I followed the site and modelled the mall's structure in Revit."
       },
       "points": {
         "fr": [
           "Suivi des terrassements, des pieux, des voiles de soutènement et des fondations.",
           "Contrôle du ferraillage et du coffrage avant bétonnage, implantation et relevés topographiques.",
-          "Maquette Revit de la structure : radiers, semelles, poteaux, voiles, planchers, escaliers mécaniques.",
+          "Maquette Revit de la structure du centre commercial : radiers, semelles, poteaux, voiles, planchers, escaliers mécaniques.",
           "Métrés extraits de la maquette par nomenclatures : récapitulatif des volumes de béton par ouvrage.",
           "Lecture des plans de coffrage, de ferraillage et des plans de sécurité incendie."
         ],
         "en": [
           "Follow-up of earthworks, piles, retaining walls and foundations.",
           "Reinforcement and formwork checks before pouring, setting out and survey work.",
-          "Revit structural model: rafts, footings, columns, walls, slabs, escalators.",
+          "Revit structural model of the shopping mall: rafts, footings, columns, walls, slabs, escalators.",
           "Quantities extracted from the model through schedules: concrete volumes per structural item.",
           "Reading formwork, reinforcement and fire-safety drawings."
         ]
@@ -564,21 +564,21 @@ window.SITE.works = {
       },
       "period": "2022",
       "title": {
-        "fr": "Route RP420 : élargissement et renforcement",
-        "en": "RP420 road: widening and strengthening"
+        "fr": "Route RP4290 : élargissement et renforcement",
+        "en": "RP4290 road: widening and strengthening"
       },
       "summary": {
-        "fr": "Ingénieur d'études routières, Kénitra. Conception géométrique et dimensionnement de chaussée pour l'élargissement et le renforcement d'une chaussée existante.",
-        "en": "Road design engineer, Kenitra. Geometric design and pavement design for widening and strengthening an existing road."
+        "fr": "Kénitra. Conception géométrique et dimensionnement de chaussée pour l'élargissement et le renforcement d'une chaussée existante.",
+        "en": "Kenitra. Geometric design and pavement design for widening and strengthening an existing road."
       },
       "points": {
         "fr": [
-          "Étude d'exécution de la RP420 (3e catégorie) en vue des travaux.",
+          "Étude d'exécution de la RP4290 (3e catégorie) en vue des travaux.",
           "Profils en long et en travers de la nouvelle chaussée sous Piste 5.",
           "Relevé des coordonnées sur la carte topographique sous AutoCAD."
         ],
         "en": [
-          "Detailed design of the RP420 (3rd category) for construction.",
+          "Detailed design of the RP4290 (3rd category) for construction.",
           "Long and cross sections of the new pavement in Piste 5.",
           "Coordinates taken from the topographic map in AutoCAD."
         ]

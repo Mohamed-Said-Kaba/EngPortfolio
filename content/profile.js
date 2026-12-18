@@ -38,13 +38,13 @@ window.SITE.profile = {
         "en": "Since Sept. 2026"
       },
       "role": {
-        "fr": "Ingénieur Structure & Développement d'Outils",
-        "en": "Structural Engineer & Tools Developer"
+        "fr": "Ingénieur Civil & Structure et Développement d'Outils",
+        "en": "Civil & Structural Engineer and Tools Developer"
       },
       "org": "Cap Ingénierie International",
       "line": {
-        "fr": "Medina Royal Mansour (construction), Marrakech : analyse sismique RPS 2011, plans d'exécution, outils API Robot.",
-        "en": "Medina Royal Mansour (construction), Marrakech: RPS 2011 seismic analysis, execution drawings, Robot API tools."
+        "fr": "Medina Royal Mansour (construction), Marrakech : analyse sismique RPS 2011, plans d'exécution, BIM structure, outils API Robot.",
+        "en": "Medina Royal Mansour (construction), Marrakech: RPS 2011 seismic analysis, execution drawings, structural BIM, Robot API tools."
       }
     },
     {
@@ -58,8 +58,8 @@ window.SITE.profile = {
       },
       "org": "JESA S.A. (OCP / Worley)",
       "line": {
-        "fr": "Projets miniers et chimiques OCP : charpentes, pipe bridges, fondations d'équipements, ouvrages enterrés, ITB / TBE.",
-        "en": "OCP mining and chemical projects: steel structures, pipe bridges, equipment foundations, buried structures, ITB / TBE."
+        "fr": "Projets industriels d'OCP (minier et chimique) : charpentes, pipe bridges, fondations d'équipements, sump pits, ITB / TBE.",
+        "en": "OCP industrial projects (mining and chemical): steel structures, pipe bridges, equipment foundations, sump pits, ITB / TBE."
       }
     },
     {
@@ -84,8 +84,8 @@ window.SITE.profile = {
         "en": "MP preparatory classes"
       },
       "org": {
-        "fr": "Classes préparatoires aux grandes écoles, Agadir",
-        "en": "Preparatory classes for engineering schools, Agadir"
+        "fr": "CPGE, Lycée Réda Slaoui, Agadir",
+        "en": "CPGE, Lycée Réda Slaoui, Agadir"
       },
       "line": {
         "fr": "Mathématiques et physique, concours d'entrée aux écoles d'ingénieurs.",
@@ -99,8 +99,8 @@ window.SITE.profile = {
         "en": "Baccalaureate, Mathematical Sciences"
       },
       "org": {
-        "fr": "Guinée",
-        "en": "Guinea"
+        "fr": "Guinée, région de Kankan",
+        "en": "Guinea, Kankan region"
       },
       "line": {
         "fr": "",

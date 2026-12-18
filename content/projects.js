@@ -27,8 +27,8 @@ window.SITE.projects = {
             "en": "Since Sept. 2026"
           },
           "summary": {
-            "fr": "La Médina Royal Mansour est un grand ensemble à usages mixtes à Marrakech, en zone sismique : villas, résidences haut de gamme et commerces, en blocs de deux sous-sols et trois niveaux. Cap Ingénierie International, bureau d'études de l'entreprise, assure les études techniques, structure et coordination BIM, du modèle de calcul aux plans d'exécution.",
-            "en": "The Medina Royal Mansour is a large mixed-use development in Marrakech, in a seismic zone: villas, high-end residences and shops, in blocks of two basements and three levels. Cap Ingénierie International, the contractor's design office, carries out the technical studies, structure and BIM coordination, from the analysis model to the construction drawings."
+            "fr": "La Médina Royal Mansour est un grand ensemble à usages mixtes à Marrakech, en zone sismique : villas, résidences haut de gamme et commerces, en blocs de deux sous-sols et trois niveaux. Cap Ingénierie International assure les études techniques, structure et coordination BIM, du modèle de calcul aux plans d'exécution.",
+            "en": "The Medina Royal Mansour is a large mixed-use development in Marrakech, in a seismic zone: villas, high-end residences and shops, in blocks of two basements and three levels. Cap Ingénierie International carries out the technical studies, structure and BIM coordination, from the analysis model to the construction drawings."
           },
           "role": {
             "fr": [
@@ -142,8 +142,8 @@ window.SITE.projects = {
           ],
           "featured": true,
           "story": {
-            "fr": "Au sein de l'équipe de Cap, je travaille aux côtés du chef de projet sur plusieurs blocs à la fois :",
-            "en": "Within Cap's team, I work alongside the project manager on several blocks at once:"
+            "fr": "Je travaille aux côtés du chef de projet sur plusieurs blocs à la fois :",
+            "en": "I work alongside the project manager on several blocks at once:"
           },
           "hyp": {
             "button": {
@@ -260,8 +260,8 @@ window.SITE.projects = {
         }
       ],
       "role": {
-        "fr": "Ingénieur Structure & Développement d'Outils · CDI · depuis sept. 2026",
-        "en": "Structural & Tools Development Engineer · Permanent contract · since Sept. 2026"
+        "fr": "Ingénieur Civil & Structure et Développement d'Outils · CDI · depuis sept. 2026",
+        "en": "Civil & Structural Engineer and Tools Developer · Permanent contract · since Sept. 2026"
       }
     },
     {
@@ -284,8 +284,8 @@ window.SITE.projects = {
           },
           "period": "2024 - 2026",
           "summary": {
-            "fr": "Un corridor de plusieurs kilomètres où passent les pipes entre le site existant de Safi et le nouveau hub : pipe bridges, pipe racks, sleepers, sump pits.",
-            "en": "A multi-kilometre corridor carrying the pipes between the existing Safi site and the new hub: pipe bridges, pipe racks, sleepers, sump pits."
+            "fr": "Un corridor d'environ 7,5 km qui relie le site existant de Safi au nouveau hub (SPH, Safi Phosphate Hub) et porte les pipes d'acide phosphorique. J'ai calculé une partie des ouvrages : pipe bridges, sleepers, sump pits et supports.",
+            "en": "A corridor of about 7.5 km linking the existing Safi site to the new hub (SPH, Safi Phosphate Hub), carrying the phosphoric acid pipes. I designed part of the structures: pipe bridges, sleepers, sump pits and supports."
           },
           "role": {
             "fr": [
@@ -441,8 +441,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer chez JESA, j'ai modélisé sous Robot les pipe bridges et les pipe racks du corridor : charpente métallique, charges des pipes données par la discipline piping, dimensionnement des profilés, puis fondations (fûts sur radiers) à partir des réactions. J'ai aussi calculé les sleepers, les supports en T et les sump pits enterrés. Côté marchés, j'ai rédigé huit dossiers d'appel d'offres (génie civil, charpente, clôture, décapage, topographie, laboratoire, géotechnique) et analysé techniquement dix offres sur deux packages.",
-            "en": "As a Civil & Structural Engineer at JESA, I modelled the corridor's pipe bridges and pipe racks in Robot: steel structure, pipe loads from the piping discipline, member design, then foundations (pedestals on rafts) from the reactions. I also designed the sleepers, the T-supports and the buried sump pits. On the procurement side, I wrote eight tender packages (civil, steel, fencing, stripping, survey, laboratory, geotechnics) and technically assessed ten bids on two packages."
+            "fr": "J'ai modélisé sous Robot les pipe bridges et les pipe racks du corridor : charpente métallique, charges des pipes données par la discipline piping, dimensionnement des profilés, puis fondations (fûts sur radiers) à partir des réactions. J'ai aussi calculé les sleepers, les supports en T et les sump pits enterrés. Côté marchés, j'ai rédigé huit dossiers d'appel d'offres (génie civil, charpente, clôture, décapage, topographie, laboratoire, géotechnique) et analysé techniquement dix offres sur deux packages.",
+            "en": "I modelled the corridor's pipe bridges and pipe racks in Robot: steel structure, pipe loads from the piping discipline, member design, then foundations (pedestals on rafts) from the reactions. I also designed the sleepers, the T-supports and the buried sump pits. On the procurement side, I wrote eight tender packages (civil, steel, fencing, stripping, survey, laboratory, geotechnics) and technically assessed ten bids on two packages."
           }
         },
         {
@@ -458,8 +458,8 @@ window.SITE.projects = {
           },
           "period": "2024 - 2026",
           "summary": {
-            "fr": "Les ouvrages autour des réservoirs d'acide sulfurique : plateformes, escaliers de franchissement, pipe rack, sump pit et fondation de pompe.",
-            "en": "The structures around the sulfuric acid tanks: platforms, crossover stairs, pipe rack, sump pit and pump foundation."
+            "fr": "Pour fabriquer l'acide phosphorique à Mzinda, il faut de l'acide sulfurique, donc du soufre : ce projet couvre les unités d'acide sulfurique et le stockage du soufre liquide. J'ai conçu les ouvrages autour des réservoirs : plateformes, escaliers de franchissement, pipe rack, sump pit et fondations de pompes.",
+            "en": "To make phosphoric acid at Mzinda, sulfuric acid is needed, so sulfur: this project covers the sulfuric acid units and liquid sulfur storage. I designed the structures around the tanks: platforms, crossover stairs, pipe rack, sump pit and pump foundations."
           },
           "role": {
             "fr": [
@@ -530,8 +530,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai rédigé les notes de calcul des ouvrages autour des réservoirs : plateforme PTF01 (charpente et fondations), escalier de franchissement du mur de rétention, plateformes d'accès, pipe rack PR01, sump pit et fondation de pompe. J'ai aussi écrit les spécifications de construction et de peinture de la charpente pour l'appel d'offres. Pendant le congé du chef de projet génie civil, j'ai assuré son intérim : suivi des livrables des fournisseurs, vérification de leurs notes et plans, validation ou rejet.",
-            "en": "As a Civil & Structural Engineer, I wrote the calculation notes for the structures around the tanks: PTF01 platform (steelwork and foundations), crossover stair over the containment wall, access platforms, PR01 pipe rack, sump pit and pump foundation. I also wrote the construction and painting specifications of the steelwork for the tender. While the civil project lead was on leave, I stood in for him: follow-up of supplier deliverables, review of their notes and drawings, approval or rejection."
+            "fr": "J'ai rédigé les notes de calcul des ouvrages autour des réservoirs : plateforme PTF01 (charpente et fondations), escalier de franchissement du mur de rétention, plateformes d'accès, pipe rack PR01, sump pit et fondation de pompe. J'ai aussi écrit les spécifications de construction et de peinture de la charpente pour l'appel d'offres. Pendant le congé du chef de projet génie civil, j'ai assuré son intérim : suivi des livrables des fournisseurs, vérification de leurs notes et plans, validation ou rejet.",
+            "en": "I wrote the calculation notes for the structures around the tanks: PTF01 platform (steelwork and foundations), crossover stair over the containment wall, access platforms, PR01 pipe rack, sump pit and pump foundation. I also wrote the construction and painting specifications of the steelwork for the tender. While the civil project lead was on leave, I stood in for him: follow-up of supplier deliverables, review of their notes and drawings, approval or rejection."
           }
         },
         {
@@ -547,8 +547,8 @@ window.SITE.projects = {
           },
           "period": "2025 - 2026",
           "summary": {
-            "fr": "Quatre dryers de 185 tonnes reposaient sur une dalle provisoire non armée, déjà fissurée. Il fallait les supporter sans risque.",
-            "en": "Four 185-tonne dryers sat on an unreinforced temporary slab that was already cracked. They had to be supported safely."
+            "fr": "Une usine qui sèche le phosphate de Mzinda (7 millions de tonnes par an, 4 lignes). Quatre dryers de 185 tonnes, livrés avant leur montage, reposaient sur une dalle provisoire non armée déjà fissurée : il fallait les supporter sans risque.",
+            "en": "A plant drying the phosphate at Mzinda (7 million tonnes a year, 4 lines). Four 185-tonne dryers, delivered before their erection, sat on an unreinforced temporary slab that was already cracked: they had to be supported safely."
           },
           "role": {
             "fr": [
@@ -592,8 +592,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai conçu la solution de stockage des quatre dryers de 185 t et établi sa note de calcul jusqu'à l'IFC : une charpente métallique sous les selles, avec platines et ancrages, posée sur un radier neuf en béton armé coulé sur la dalle provisoire, et un appui ajouté à mi-portée de chaque dryer. J'ai aussi rédigé le dossier d'appel d'offres de la clôture de la zone de stockage.",
-            "en": "As a Civil & Structural Engineer, I designed the storage solution for the four 185 t dryers and issued its calculation note up to IFC: a steel frame under the saddles, with base plates and anchors, on a new reinforced concrete raft cast over the temporary slab, plus an extra support at each dryer's mid-span. I also wrote the tender package for the storage area fence."
+            "fr": "J'ai conçu la solution de stockage des quatre dryers de 185 t et établi sa note de calcul jusqu'à l'IFC : une charpente métallique sous les selles, avec platines et ancrages, posée sur un radier neuf en béton armé coulé sur la dalle provisoire, et un appui ajouté à mi-portée de chaque dryer. J'ai aussi rédigé le dossier d'appel d'offres de la clôture de la zone de stockage.",
+            "en": "I designed the storage solution for the four 185 t dryers and issued its calculation note up to IFC: a steel frame under the saddles, with base plates and anchors, on a new reinforced concrete raft cast over the temporary slab, plus an extra support at each dryer's mid-span. I also wrote the tender package for the storage area fence."
           }
         },
         {
@@ -604,13 +604,13 @@ window.SITE.projects = {
             "en": "PA Acid Pipeline: MPH to SPH"
           },
           "where": {
-            "fr": "Environ 96 km · stations de pompage, de vannes et terminale",
-            "en": "About 96 km · pumping, valve and terminal stations"
+            "fr": "Programme SP2M · phase 1 : station de pompage 1 vers le terminal SPH",
+            "en": "SP2M programme · phase 1: pumping station 1 to the SPH terminal"
           },
           "period": "2025 - 2026",
           "summary": {
-            "fr": "L'un des plus grands projets du programme : une conduite enterrée qui transporte l'acide de Mzinda jusqu'à Safi.",
-            "en": "One of the largest projects in the programme: a buried line carrying acid from Mzinda to Safi."
+            "fr": "Un pipeline d'acide phosphorique de Mzinda vers Safi, réalisé en deux phases. La phase 1, celle sur laquelle j'ai travaillé, part de la station de pompage 1 et arrive au terminal SPH. J'ai suivi sa conception, revu le basic design de génie civil et rédigé la réquisition du package EPC.",
+            "en": "A phosphoric acid pipeline from Mzinda to Safi, built in two phases. Phase 1, the one I worked on, runs from pumping station 1 to the SPH terminal. I followed its design, reviewed the civil basic design and wrote the EPC package requisition."
           },
           "role": {
             "fr": [
@@ -667,25 +667,25 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer côté maître d'ouvrage, j'ai suivi la phase de conception : coordination avec les concepteurs, réunions, contrôle de la maquette 3D des stations. J'ai revu les plans de basic design de génie civil (vent, agressivité de l'acide, fondations de pompes), qui ont servi au premier bordereau de prix, puis rédigé la réquisition génie civil, structure et architecture du package EPC.",
-            "en": "As a Civil & Structural Engineer on the owner's side, I followed the design phase: coordination with the designers, meetings, control of the stations' 3D model. I reviewed the civil basic design drawings (wind, acid aggressiveness, pump foundations), which fed the first bill of quantities, then wrote the civil, structural and architectural requisition for the EPC package."
+            "fr": "Côté maître d'ouvrage, j'ai suivi la phase de conception : coordination avec les concepteurs, réunions, contrôle de la maquette 3D des stations. J'ai revu les plans de basic design de génie civil (vent, agressivité de l'acide, fondations de pompes), qui ont servi au premier bordereau de prix, puis rédigé la réquisition génie civil, structure et architecture du package EPC.",
+            "en": "On the owner's side, I followed the design phase: coordination with the designers, meetings, control of the stations' 3D model. I reviewed the civil basic design drawings (wind, acid aggressiveness, pump foundations), which fed the first bill of quantities, then wrote the civil, structural and architectural requisition for the EPC package."
           }
         },
         {
           "id": "lph",
           "icon": "building",
           "title": {
-            "fr": "Bâtiments du PFC Laâyoune",
-            "en": "Laayoune PFC buildings"
+            "fr": "Bâtiments du PFC Laâyoune (LPH Infra)",
+            "en": "LPH Infra"
           },
           "where": {
-            "fr": "Phosboucraa · clinique, caserne de pompiers, ateliers et vestiaires",
-            "en": "Phosboucraa · clinic, fire station, workshops and changing rooms"
+            "fr": "Phosboucraa · bâtiments non process : clinique, caserne de pompiers, ateliers et vestiaires",
+            "en": "Phosboucraa · non-process buildings: clinic, fire station, workshops and changing rooms"
           },
           "period": "2025",
           "summary": {
-            "fr": "Les bâtiments de vie autour de l'usine, en béton armé, avec une charpente métallique pour la caserne.",
-            "en": "The support buildings around the plant, in reinforced concrete, with a steel frame for the fire station."
+            "fr": "Un complexe industriel au port de Laâyoune a besoin de tous les bâtiments de service d'une usine. J'en ai traité trois, en béton armé, avec une charpente métallique pour la caserne.",
+            "en": "An industrial complex at the port of Laayoune needs all the service buildings of a plant. I worked on three of them, in reinforced concrete, with a steel frame for the fire station."
           },
           "role": {
             "fr": [
@@ -740,25 +740,25 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai modélisé sous Robot la clinique, la caserne de pompiers et les ateliers-vestiaires, et produit les carnets de ferraillage des poutres : plus de 500 pages, selon le BAEL et le RPS 2011. J'ai ensuite révisé l'ensemble des plans de structure : fondations, planchers, détails et charpente.",
-            "en": "As a Civil & Structural Engineer, I modelled the clinic, the fire station and the workshops and changing rooms in Robot, and produced the beam reinforcement booklets: over 500 pages, to BAEL and RPS 2011. I then reviewed all the structural drawings: foundations, slabs, details and steel roof."
+            "fr": "J'ai modélisé sous Robot la clinique, la caserne de pompiers et les ateliers-vestiaires, et produit les carnets de ferraillage des poutres : plus de 500 pages, selon le BAEL et le RPS 2011. J'ai ensuite révisé l'ensemble des plans de structure : fondations, planchers, détails et charpente.",
+            "en": "I modelled the clinic, the fire station and the workshops and changing rooms in Robot, and produced the beam reinforcement booklets: over 500 pages, to BAEL and RPS 2011. I then reviewed all the structural drawings: foundations, slabs, details and steel roof."
           }
         },
         {
           "id": "boucraa",
           "icon": "road",
           "title": {
-            "fr": "Extension de la mine de Boucraa",
-            "en": "Boucraa mine expansion"
+            "fr": "Extension de la mine de Boucraa (Boucraa Mine Expansion, BOME)",
+            "en": "Boucraa Mine Expansion (BOME)"
           },
           "where": {
-            "fr": "Phosboucraa · convoyeurs et tours de transfert",
-            "en": "Phosboucraa · conveyors and transfer towers"
+            "fr": "Phosboucraa · phase conceptuelle et achats · convoyeurs et tours de transfert",
+            "en": "Phosboucraa · conceptual phase and procurement · conveyors and transfer towers"
           },
           "period": "2025 - 2026",
           "summary": {
-            "fr": "De nouvelles bandes transporteuses et tours de transfert pour acheminer le minerai, sur fondations béton et charpentes.",
-            "en": "New conveyors and transfer towers to move the ore, on concrete foundations and steel frames."
+            "fr": "Phosboucraa veut porter la mine à 4 millions de tonnes par an en exploitant la zone sud. JESA assure la gestion de projet et l'ingénierie conceptuelle, les entreprises réalisent en EPC.",
+            "en": "Phosboucraa wants to raise the mine to 4 million tonnes a year by opening the southern zone. JESA handles project management and conceptual engineering, contractors deliver under EPC."
           },
           "role": {
             "fr": [
@@ -796,25 +796,25 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai rédigé la réquisition et le bordereau du package génie civil et structure de la manutention, analysé techniquement les offres de la campagne géotechnique et planifié les tâches et livrables de la discipline (DTDP).",
-            "en": "As a Civil & Structural Engineer, I wrote the requisition and bill of quantities for the material handling civil and structural package, technically assessed the geotechnical survey bids and planned the discipline's tasks and deliverables (DTDP)."
+            "fr": "J'ai rédigé la réquisition et le bordereau du package génie civil et structure de la manutention, analysé techniquement les offres de la campagne géotechnique et planifié les tâches et livrables de la discipline (DTDP).",
+            "en": "I wrote the requisition and bill of quantities for the material handling civil and structural package, technically assessed the geotechnical survey bids and planned the discipline's tasks and deliverables (DTDP)."
           }
         },
         {
           "id": "jorf",
           "icon": "truss",
           "title": {
-            "fr": "Jorf Lasfar : extension du stockage aval",
-            "en": "Jorf Lasfar: downstream storage expansion"
+            "fr": "Extension du stockage aval, Jorf Lasfar (Storage Capacity Increase Downstream)",
+            "en": "Storage Capacity Increase Downstream"
           },
           "where": {
-            "fr": "Package convoyeurs · génie civil et charpente",
-            "en": "Conveyor package · civil and steel"
+            "fr": "Complexe Maroc Phosphore III-IV · génie civil et charpente",
+            "en": "Maroc Phosphore III-IV complex · civil and steel"
           },
           "period": "2025",
           "summary": {
-            "fr": "Pour stocker plus de produit, de nouveaux convoyeurs et une tour de transfert, à confier à des entreprises.",
-            "en": "To store more product, new conveyors and a transfer tower, to be awarded to contractors."
+            "fr": "Extension du stockage des produits finis de Jorf Lasfar, la plus grande plateforme d'engrais du groupe, avec les convoyeurs qui l'alimentent. Site côtier, vent extrême de 50 m/s.",
+            "en": "Extension of the finished-product storage at Jorf Lasfar, the group's largest fertilizer platform, with the conveyors that feed it. Coastal site, extreme wind of 50 m/s."
           },
           "role": {
             "fr": [
@@ -842,8 +842,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai préparé les dossiers d'appel d'offres génie civil et charpente du package convoyeurs : réquisitions, spécifications, limites de prestation et bordereaux. J'ai aussi établi le métré de classe 2 des fondations, soit environ 750 m³ de béton et 60 t d'acier.",
-            "en": "As a Civil & Structural Engineer, I prepared the civil and steel tender packages for the conveyor package: requisitions, specifications, battery limits and bills of quantities. I also produced the class 2 take-off of the foundations, about 750 m³ of concrete and 60 t of steel."
+            "fr": "J'ai préparé les dossiers d'appel d'offres génie civil et charpente du package convoyeurs : réquisitions, spécifications, limites de prestation et bordereaux. J'ai aussi établi le métré de classe 2 des fondations, soit environ 750 m³ de béton et 60 t d'acier.",
+            "en": "I prepared the civil and steel tender packages for the conveyor package: requisitions, specifications, battery limits and bills of quantities. I also produced the class 2 take-off of the foundations, about 750 m³ of concrete and 60 t of steel."
           }
         },
         {
@@ -854,13 +854,13 @@ window.SITE.projects = {
             "en": "TSP Handling & Storage, Jorf Lasfar"
           },
           "where": {
-            "fr": "Convoyeurs, tours de transfert et silo d'engrais",
-            "en": "Fertilizer conveyors, transfer towers and silo"
+            "fr": "Jorf Lasfar · marché clé en main : convoyeurs, tours de transfert, silo béton de 4 500 t",
+            "en": "Jorf Lasfar · turnkey contract: conveyors, transfer towers, 4,500 t concrete silo"
           },
           "period": "2025 - 2026",
           "summary": {
-            "fr": "Le stockage et le transport de l'engrais TSP, conçus par des fournisseurs et vérifiés par l'ingénierie.",
-            "en": "Storage and conveying of TSP fertiliser, designed by suppliers and checked by the engineering team."
+            "fr": "Le circuit qui amène le phosphate vers l'unité TSP, puis reprend et stocke l'engrais. Les convoyeurs sont conçus par le fournisseur, JESA contrôle leurs études de fondations.",
+            "en": "The circuit that brings phosphate to the TSP unit, then takes and stores the fertilizer. The conveyors are designed by the supplier, JESA checks their foundation studies."
           },
           "role": {
             "fr": [
@@ -887,8 +887,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai revu pour l'ingénierie les notes de vérification et les plans de fondations de trois convoyeurs, soit 23 documents du fournisseur, avec commentaires et statuts. J'ai aussi rédigé le dossier d'appel d'offres du suivi topographique.",
-            "en": "As a Civil & Structural Engineer, I reviewed for the engineering team the check notes and foundation drawings of three conveyors, 23 supplier documents, with comments and statuses. I also wrote the tender package for the topographic survey."
+            "fr": "J'ai revu pour l'ingénierie les notes de vérification et les plans de fondations de trois convoyeurs, soit 23 documents du fournisseur, avec commentaires et statuts. J'ai aussi rédigé le dossier d'appel d'offres du suivi topographique.",
+            "en": "I reviewed for the engineering team the check notes and foundation drawings of three conveyors, 23 supplier documents, with comments and statuses. I also wrote the tender package for the topographic survey."
           }
         },
         {
@@ -899,13 +899,13 @@ window.SITE.projects = {
             "en": "AHF1 Infra OSBL, Jorf Lasfar"
           },
           "where": {
-            "fr": "Pipe racks et fondations autour d'une usine d'acide fluorhydrique",
-            "en": "Pipe racks and foundations around a hydrofluoric acid plant"
+            "fr": "Fluoralpha · pipe racks, pipe bridges et fondations hors limites de batterie (OSBL)",
+            "en": "Fluoralpha · pipe racks, pipe bridges and foundations outside battery limits (OSBL)"
           },
           "period": "2025",
           "summary": {
-            "fr": "Les réseaux qui alimentent l'usine (vapeur, eau, matières premières) passent sur des pipe racks posés sur des fondations béton.",
-            "en": "The networks feeding the plant (steam, water, raw materials) run on pipe racks set on concrete foundations."
+            "fr": "Fluoralpha transforme le fluor rejeté par les usines d'acide phosphorique en acide fluorhydrique anhydre (AHF). Les réseaux qui alimentent l'usine passent sur des pipe racks posés sur des fondations béton.",
+            "en": "Fluoralpha turns the fluorine released by phosphoric acid plants into anhydrous hydrofluoric acid (AHF). The networks feeding the plant run on pipe racks set on concrete foundations."
           },
           "role": {
             "fr": [
@@ -936,8 +936,8 @@ window.SITE.projects = {
             }
           ],
           "story": {
-            "fr": "En tant que Civil & Structural Engineer, j'ai posé la base et les critères de conception, puis préparé les dossiers d'appel d'offres génie civil et charpente, ainsi que les réquisitions géotechnique, géoscan, topographie et bureau de contrôle. J'ai établi les métrés des pipe racks et de leurs fondations et répondu aux questions des soumissionnaires.",
-            "en": "As a Civil & Structural Engineer, I set the design basis and criteria, then prepared the civil and steel tender packages and the geotechnical, geoscan, survey and checking engineer requisitions. I produced the take-offs of the pipe racks and their foundations and answered the bidders' questions."
+            "fr": "J'ai posé la base et les critères de conception, puis préparé les dossiers d'appel d'offres génie civil et charpente, ainsi que les réquisitions géotechnique, géoscan, topographie et bureau de contrôle. J'ai établi les métrés des pipe racks et de leurs fondations et répondu aux questions des soumissionnaires.",
+            "en": "I set the design basis and criteria, then prepared the civil and steel tender packages and the geotechnical, geoscan, survey and checking engineer requisitions. I produced the take-offs of the pipe racks and their foundations and answered the bidders' questions."
           }
         }
       ],
@@ -953,8 +953,8 @@ window.SITE.projects = {
             "en": "SP2M – Central Axis programme"
           },
           "intro": {
-            "fr": "SP2M (Central Axis) est le programme d'OCP qui déplace la production d'acide et d'engrais à l'intérieur des terres. La mine et les nouvelles usines de Mzinda (Mzinda Phosphate Hub), près de Youssoufia, sont reliées par des pipelines et des corridors au Safi Phosphate Hub et à son port. JESA en assure l'ingénierie. J'y ai travaillé sur quatre projets : le corridor de pipes de Safi (Existing site Safi to SPH Corridor), l'unité d'acide sulfurique (MPH SAP), l'unité de séchage de Mzinda (MPH Drying unit) et le pipeline d'acide phosphorique (PA Acid Pipeline: MPH to SPH).",
-            "en": "SP2M (Central Axis) is OCP's programme moving acid and fertiliser production inland. The mine and the new Mzinda plants (Mzinda Phosphate Hub), near Youssoufia, are linked by pipelines and corridors to the Safi Phosphate Hub and its port. JESA is the programme's engineer. I worked on four of its projects: Existing site Safi to SPH Corridor, MPH SAP, MPH Drying unit and PA Acid Pipeline: MPH to SPH."
+            "fr": "SP2M (Central Axis) est le programme stratégique d'OCP qui construit de nouveaux sites miniers et industriels pour augmenter la production d'engrais phosphatés. Le Mzinda Phosphate Hub, près de Youssoufia, est relié au Safi Phosphate Hub et à son port par des pipelines et des corridors. JESA en assure une partie de l'ingénierie. J'ai travaillé sur quatre de ses projets, présentés ci-dessous.",
+            "en": "SP2M (Central Axis) is OCP's strategic programme building new mining and industrial sites to increase phosphate fertiliser production. The Mzinda Phosphate Hub, near Youssoufia, is linked to the Safi Phosphate Hub and its port by pipelines and corridors. JESA provides part of its engineering. I worked on four of its projects, presented below."
           },
           "items": [
             "sph",
