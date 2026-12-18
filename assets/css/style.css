@@ -734,3 +734,9 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
   .lb-info h3{font-size:1.25rem}
 }
 @media (max-width:900px){.hyp h3{padding-right:46px}}
+
+/* Visionneuse d'une image seule (outils, ouvrages, schémas) sur téléphone : centrée, au-dessus de la barre Safari */
+@media (max-width:900px){
+  .lightbox.open:not(:has(.lb-thumbs button:nth-child(2))):not(:has(.panel)){align-items:center;padding:12px 12px 76px}
+  .lightbox.open:not(:has(.lb-thumbs button:nth-child(2))):not(:has(.panel)) .lb-box{border-radius:18px;max-height:calc(var(--vh,100vh) - 88px)}
+}
