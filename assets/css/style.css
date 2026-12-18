@@ -721,3 +721,16 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
   .tn-p{flex:1 0 100%;min-width:0}
   .tn-p b,.tn-p small{overflow-wrap:anywhere}
 }
+
+/* Fiche projet (lightbox) sur téléphone et petite tablette : un seul bloc, image au-dessus du texte */
+@media (max-width:900px){
+  .lb-box{grid-template-columns:minmax(0,1fr);width:100%;max-height:calc(var(--vh,100vh) - 24px);height:auto;overflow:auto}
+  .lb-box.panel,.lb-box.no-media{width:100%;max-width:100%}
+  .lb-media{height:auto}
+  .lb-media .stage{min-height:0;max-height:none;height:auto;display:grid;place-items:center;overflow:hidden}
+  .lb-media .stage img{max-height:42vh;width:auto;max-width:100%}
+  .lb-thumbs button{width:72px;height:48px}
+  .lb-info{overflow:visible;max-height:none;padding:20px 18px 24px}
+  .lb-info h3{font-size:1.25rem}
+}
+@media (max-width:900px){.hyp h3{padding-right:46px}}
