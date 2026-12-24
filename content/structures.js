@@ -12,41 +12,300 @@ window.SITE.structures = {
         "en": "Drying unit, Mzinda"
       },
       "title": {
-        "fr": "Stockage de quatre dryers (sécheurs) de 185 t",
+        "fr": "Stockage de quatre dryers de 185 t",
         "en": "Storage of four 185 t dryers"
       },
       "need": {
-        "fr": "Garder quatre dryers rotatifs d'environ 185 t chacun pendant des mois, sur une dalle provisoire non armée, sans risque de fissuration ni de tassement.",
-        "en": "Keep four rotary dryers of about 185 t each for months on an unreinforced temporary slab, without risk of cracking or settlement."
+        "fr": "Livrés avant leurs ossatures, les dryers doivent attendre des mois sur une dalle provisoire prévue pour un stockage court.",
+        "en": "Delivered before their structures were ready, the dryers must wait for months on a temporary slab meant for short storage."
       },
       "facts": {
-        "fr": [
-          "Dalle provisoire de 35 × 6 m sur grave compactée",
-          "Charpente sous les selles et radier en béton armé neuf",
-          "Appui ajouté à mi-portée de chaque dryer",
-          "Platines, tiges d'ancrage, vent"
-        ],
-        "en": [
-          "35 × 6 m temporary slab on compacted gravel",
-          "Steel frame under the saddles and a new reinforced raft",
-          "Extra support at each dryer's mid-span",
-          "Base plates, anchor bolts, wind"
-        ]
+        "fr": [],
+        "en": []
       },
       "codes": [
         "EC2",
         "EC3",
+        "Robot",
         "STAAD",
         "Mat3D"
       ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/dry/ossature.webp",
-        "caption": {
-          "fr": "Schéma conceptuel",
-          "en": "Conceptual diagram"
+      "model": [
+        {
+          "src": "assets/img/structures/dry-modele.webp",
+          "caption": {
+            "fr": "Modèle Robot sous le poids du dryer",
+            "en": "Robot model under the dryer weight"
+          }
         }
+      ],
+      "result": [
+        {
+          "src": "assets/img/structures/dry-pression-sol.webp",
+          "caption": {
+            "fr": "Pression sur le sol (kN/m²)",
+            "en": "Soil pressure (kN/m²)"
+          }
+        },
+        {
+          "src": "assets/img/structures/dry-deplacement.webp",
+          "caption": {
+            "fr": "Tassement du radier (mm)",
+            "en": "Raft settlement (mm)"
+          }
+        },
+        {
+          "src": "assets/img/structures/dry-moment.webp",
+          "caption": {
+            "fr": "Moments dans le radier (kNm/m)",
+            "en": "Bending moments in the raft (kNm/m)"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/dry-cartes-fr.webp",
+            "en": "assets/img/structures/dry-cartes-en.webp"
+          },
+          "caption": {
+            "fr": "Ferraillage calculé, les 4 cartes (cm²/m) · pics locaux sous les poteaux",
+            "en": "Calculated reinforcement, all 4 maps (cm²/m) · local peaks under the columns"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/dry-charpente-fr.webp",
+            "en": "assets/img/structures/dry-charpente-en.webp"
+          },
+          "caption": {
+            "fr": "Taux de travail de la charpente",
+            "en": "Steel frame utilisation"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/dry-coupe-fr.webp",
+            "en": "assets/img/structures/dry-coupe-en.webp"
+          },
+          "caption": {
+            "fr": "Coupe : charpente, radier armé et liaison à la dalle existante",
+            "en": "Section: steel frame, reinforced raft and connection to the existing slab"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/dry-platine-fr.webp",
+            "en": "assets/img/structures/dry-platine-en.webp"
+          },
+          "caption": {
+            "fr": "Platine et ancrages des poteaux",
+            "en": "Column base plate and anchors"
+          }
+        }
+      ],
+      "built": [
+        {
+          "src": "assets/img/structures/dry-revit.webp",
+          "caption": {
+            "fr": "Maquette Revit",
+            "en": "Revit model"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/dry-ferraillage-fr.webp",
+            "en": "assets/img/structures/dry-ferraillage-en.webp"
+          },
+          "caption": {
+            "fr": "Ferraillage du radier",
+            "en": "Raft reinforcement"
+          }
+        },
+        {
+          "src": "assets/img/structures/dry-photo-supports.webp",
+          "caption": {
+            "fr": "Photo du site : les dryers sur leurs supports existants, avant la solution",
+            "en": "Site photo: the dryers on their existing supports, before the solution"
+          }
+        },
+        {
+          "src": "assets/img/projects/dry/ossature.webp",
+          "caption": {
+            "fr": "Un dryer sur sa charpente et son radier · schéma conceptuel",
+            "en": "One dryer on its steel frame and raft · conceptual diagram"
+          }
+        }
+      ],
+      "needImg": {
+        "src": "assets/img/structures/dry-principe.svg",
+        "caption": {
+          "fr": "Coupe de principe · en doré, l'ajout",
+          "en": "Principle section · new parts in gold"
+        }
+      },
+      "legend": [
+        {
+          "kind": "old",
+          "label": {
+            "fr": "Existant",
+            "en": "Existing"
+          }
+        },
+        {
+          "kind": "new",
+          "label": {
+            "fr": "Ajouté : charpente et radier",
+            "en": "Added: steel frame and raft"
+          }
+        }
+      ],
+      "figures": [
+        {
+          "value": "185 t",
+          "label": {
+            "fr": "par dryer",
+            "en": "per dryer"
+          }
+        },
+        {
+          "value": "36 × 7 m",
+          "label": {
+            "fr": "radier neuf",
+            "en": "new raft"
+          }
+        },
+        {
+          "value": "5",
+          "label": {
+            "fr": "portiques acier",
+            "en": "steel frames"
+          }
+        }
+      ],
+      "notes": {
+        "model": {
+          "fr": "La charpente, le radier et le sol sont calculés ensemble, sous le poids du dryer.",
+          "en": "The steel frame, the raft and the soil are analysed together, under the dryer's weight."
+        },
+        "result": {
+          "fr": "Le poids est bien réparti : le sol travaille au quart de sa capacité et le radier descend de 2,4 mm au maximum.",
+          "en": "The weight is well spread: the soil works at a quarter of its capacity and the raft settles 2.4 mm at most."
+        },
+        "built": {
+          "fr": "Le radier neuf est coulé sur la dalle, sans la démolir, avec des réservations autour des supports en place.",
+          "en": "The new raft is cast on top of the slab, without demolishing it, with openings around the supports already there."
+        }
+      },
+      "bars": [
+        {
+          "label": {
+            "fr": "Sol",
+            "en": "Soil"
+          },
+          "pct": 24,
+          "detail": {
+            "fr": "23,7 sur 100 kN/m²",
+            "en": "23.7 of 100 kN/m²"
+          }
+        },
+        {
+          "label": {
+            "fr": "Charpente",
+            "en": "Steel frame"
+          },
+          "pct": 50,
+          "detail": {
+            "fr": "taux maximal 0,50 sur 1,00 (EC3)",
+            "en": "peak ratio 0.50 of 1.00 (EC3)"
+          }
+        },
+        {
+          "label": {
+            "fr": "Poinçonnement du radier",
+            "en": "Raft punching shear"
+          },
+          "pct": 25,
+          "detail": {
+            "fr": "0,34 sur 1,36 N/mm²",
+            "en": "0.34 of 1.36 N/mm²"
+          }
+        }
+      ],
+      "specs": {
+        "model": [
+          {
+            "k": {
+              "fr": "Charge",
+              "en": "Load"
+            },
+            "v": {
+              "fr": "148 kN/m sur 5 appuis",
+              "en": "148 kN/m on 5 supports"
+            }
+          },
+          {
+            "k": {
+              "fr": "Profilés",
+              "en": "Sections"
+            },
+            "v": "HEA360, HEA240"
+          },
+          {
+            "k": {
+              "fr": "Acier",
+              "en": "Steel"
+            },
+            "v": "S275"
+          },
+          {
+            "k": {
+              "fr": "Raideur du sol",
+              "en": "Soil stiffness"
+            },
+            "v": {
+              "fr": "10 000 kN/m³",
+              "en": "10,000 kN/m³"
+            }
+          }
+        ],
+        "built": [
+          {
+            "k": {
+              "fr": "Radier",
+              "en": "Raft"
+            },
+            "v": {
+              "fr": "300 mm, béton C30",
+              "en": "300 mm, C30 concrete"
+            }
+          },
+          {
+            "k": {
+              "fr": "Armatures",
+              "en": "Rebar"
+            },
+            "v": {
+              "fr": "HA16 et HA12 / 175 mm",
+              "en": "H16 and H12 / 175 mm"
+            }
+          },
+          {
+            "k": {
+              "fr": "Platines",
+              "en": "Base plates"
+            },
+            "v": "450 × 450 × 30 mm"
+          },
+          {
+            "k": {
+              "fr": "Ancrages",
+              "en": "Anchors"
+            },
+            "v": {
+              "fr": "M24, classe 8.8",
+              "en": "M24, class 8.8"
+            }
+          }
+        ]
       }
     },
     {

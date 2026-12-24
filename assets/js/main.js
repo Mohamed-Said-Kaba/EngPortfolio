@@ -190,24 +190,35 @@
   /* ---------- Ouvrages ---------- */
   var structIdx = 0;
   function slot(img, soon, cls) {
-    var all = Array.isArray(img) ? img : (img ? [img] : []);
+    var all = (Array.isArray(img) ? img : (img ? [img] : [])).map(function (f) { return f.src && typeof f.src === 'object' ? { src: t(f.src), caption: f.caption } : f; });
     if (all.length && all[0].src) { var f = all[0]; return el('button', { type: 'button', class: 'sf-img ' + (cls || ''), onclick: function () { openWork({ title: '', images: all }, 0); } }, [el('img', { src: f.src, alt: t(f.caption), loading: 'lazy' }), f.caption ? el('span', { class: 'sf-cap', text: t(f.caption) }) : null, all.length > 1 ? el('span', { class: 'count' }, [icon('images'), String(all.length)]) : null]); }
     return el('div', { class: 'sf-img soon ' + (cls || '') }, [icon('chart'), el('span', { text: soon })]);
   }
   function structFiche(s) {
     var U = D.site.ui;
+    // Blocs facultatifs d'une fiche : phrase simple, légende, chiffres clés, barres "capacité utilisée", données techniques.
+    function note(v) { return v ? el('p', { class: 'sf-note', text: t(v) }) : null; }
+    function legend(v) { return v ? el('div', { class: 'sf-legend' }, v.map(function (x) { return el('span', { class: x.kind, text: t(x.label) }); })) : null; }
+    function figures(v) { return v ? el('div', { class: 'sf-figs' }, v.map(function (x) { return el('div', null, [el('b', { text: t(x.value) }), el('span', { text: t(x.label) })]); })) : null; }
+    function bars(v) {
+      return v ? el('div', { class: 'sf-bars' }, [el('b', { class: 'sf-bt', text: t(U.st_used) })].concat(v.map(function (x) {
+        return el('div', { class: 'sf-bar' }, [el('span', { text: t(x.label) }), el('b', { text: x.pct + (lang === 'fr' ? ' %' : '%') }), el('i', null, [el('u', { style: 'width:' + x.pct + '%' })]), el('small', { text: t(x.detail) })]);
+      }))) : null;
+    }
+    function specs(v) { return v ? el('dl', { class: 'sf-specs' }, v.reduce(function (a, x) { return a.concat([el('dt', { text: t(x.k) }), el('dd', { text: t(x.v) })]); }, [])) : null; }
+    var N = s.notes || {}, P = s.specs || {};
     function col(n, label, kids) { return el('div', { class: 'sf-col' }, [el('div', { class: 'sf-step' }, [el('i', { text: String(n) }), label])].concat(kids)); }
-    return el('article', { class: 'sf' }, [
+    return el('article', { class: 'sf' + (s.notes ? ' rich' : '') }, [
       el('header', { class: 'sf-head' }, [
         el('div', null, [el('span', { class: 'sf-proj', text: t(s.project) }), el('h3', { text: t(s.title) })]),
         tags(s.codes)
       ]),
       el('div', { class: 'sf-cols' }, [
-        col(1, t(U.st_need), [el('p', { class: 'sf-need', text: t(s.need) }),
-          el('div', { class: 'sf-keys' }, [el('b', { text: t(U.st_keys) }), el('ul', null, list(s.facts).map(function (f) { return el('li', { text: f }); }))])]),
-        col(2, t(U.st_model), [slot(s.model, t(U.st_modelSoon))]),
-        col(3, t(U.st_result), [slot(s.result, t(U.st_resultSoon))]),
-        col(4, t(U.st_built), [slot(s.built, '', 'built')])
+        col(1, t(U.st_need), [el('p', { class: 'sf-need', text: t(s.need) }), s.needImg ? slot(s.needImg, '') : null, legend(s.legend), figures(s.figures),
+          !list(s.facts).length ? null : el('div', { class: 'sf-keys' }, [el('b', { text: t(U.st_keys) }), el('ul', null, list(s.facts).map(function (f) { return el('li', { text: f }); }))])]),
+        col(2, t(U.st_model), [slot(s.model, t(U.st_modelSoon)), note(N.model), specs(P.model)]),
+        col(3, t(U.st_result), [slot(s.result, t(U.st_resultSoon)), note(N.result), bars(s.bars)]),
+        col(4, t(U.st_built), [slot(s.built, '', s.notes ? '' : 'built'), note(N.built), specs(P.built)])
       ])
     ]);
   }

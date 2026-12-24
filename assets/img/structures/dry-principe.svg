@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="600 120 1880 1380" font-family="Inter,Arial,Helvetica,sans-serif">
+<rect x="600" y="120" width="1880" height="1380" fill="#fff"/>
+<rect x="600" y="1362" width="1880" height="138" fill="#efe9df"/>
+<rect x="779" y="1362" width="1520" height="76" fill="#d5d8de" stroke="#8c919c" stroke-width="5"/>
+<path d="M652 1286H958V1362H652ZM1147 1286H1931V1362H1147ZM2120 1286H2425V1362H2120Z" fill="#d4ae5f" stroke="#8a6a26" stroke-width="5"/>
+<path d="M1002 1007H1103L1147 1362H958ZM1975 1007H2076L2120 1362H1931Z" fill="#d5d8de" stroke="#8c919c" stroke-width="5"/>
+<path d="M1216 857L1002 957V1007H1146V1083H1931V1007H2076V957L1862 857A418 418 0 0 1 1216 857Z" fill="#d5d8de" stroke="#8c919c" stroke-width="5"/>
+<circle cx="1539" cy="590" r="418" fill="#eef1f6" stroke="#4d5363" stroke-width="9"/>
+<g fill="#b8913f" stroke="#6f541b" stroke-width="5"><rect x="1266" y="1091" width="546" height="88"/><rect x="1178" y="1091" width="88" height="180"/><rect x="1812" y="1091" width="88" height="180"/><rect x="1165" y="1271" width="114" height="15"/><rect x="1799" y="1271" width="114" height="15"/><rect x="1178" y="1083" width="722" height="9"/></g>
+<text x="1539" y="560" text-anchor="middle" font-size="96" font-weight="700" fill="#141519">Dryer</text>
+<text x="1539" y="700" text-anchor="middle" font-size="130" font-weight="800" fill="#b8913f">185 t</text>
+</svg>

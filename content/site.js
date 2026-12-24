@@ -43,6 +43,7 @@ window.SITE.site = {
     "st_built": { "fr": "L'ouvrage", "en": "The structure" },
     "st_modelSoon": { "fr": "Capture du modèle Robot à venir", "en": "Robot model capture coming soon" },
     "st_resultSoon": { "fr": "Cartographie des résultats à venir", "en": "Result map coming soon" },
+    "st_used": { "fr": "Part de la capacité utilisée", "en": "Share of capacity used" },
     "st_keys": { "fr": "Points clés", "en": "Key points" },
     "t_problem": { "fr": "Le problème", "en": "The problem" },
     "t_does": { "fr": "Ce que fait l'outil", "en": "What the tool does" },
