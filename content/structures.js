@@ -319,35 +319,342 @@ window.SITE.structures = {
         "en": "Semi-buried sump pits"
       },
       "need": {
-        "fr": "Recueillir les fuites, les eaux de lavage et les eaux de pluie chargées d'acide dans un sump pit semi-enterré et étanche, qui résiste à la poussée de la terre et du liquide.",
-        "en": "Collect leaks, wash water and acid-laden rainwater in a semi-buried, watertight pit that resists soil and liquid pressure."
+        "fr": "Au point bas, une fosse étanche recueille les fuites et les eaux chargées d'acide phosphorique. L'agitateur mélange, la pompe renvoie le tout dans le circuit.",
+        "en": "At the low point, a watertight pit collects leaks and water laden with phosphoric acid. The agitator mixes, the pump sends it all back into the circuit."
       },
       "facts": {
-        "fr": [
-          "Deux types : sump pit de la zone de pompage et sump pit standard du corridor",
-          "Poussée des terres et du liquide sur les voiles",
-          "Charges de l'agitateur fournies par le fournisseur",
-          "Couverture avec trappes"
-        ],
-        "en": [
-          "Two types: pumping-area pit and standard corridor pit",
-          "Soil and liquid pressure on the walls",
-          "Agitator loads from the supplier",
-          "Cover slab with hatches"
-        ]
+        "fr": [],
+        "en": []
       },
       "codes": [
         "EC2",
-        "Robot"
+        "EC3",
+        "Robot",
+        "Navisworks"
       ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/sph/vue-7.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
+      "model": [
+        {
+          "src": "assets/img/structures/sump-modele.webp",
+          "caption": {
+            "fr": "Modèle Robot et charge sur la couverture",
+            "en": "Robot model and load on the cover"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-charges-fr.webp",
+            "en": "assets/img/structures/sump-charges-en.webp"
+          },
+          "caption": {
+            "fr": "Efforts de la pompe et de l'agitateur sur la fosse",
+            "en": "Pump and agitator loads on the pit"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-cas-fr.webp",
+            "en": "assets/img/structures/sump-cas-en.webp"
+          },
+          "caption": {
+            "fr": "Les 11 cas de charge et la poussée des terres",
+            "en": "The 11 load cases and the earth pressure"
+          }
+        },
+        {
+          "src": "assets/img/structures/sump-pompe.webp",
+          "caption": {
+            "fr": "La pompe verticale : données du fournisseur",
+            "en": "The vertical pump: supplier data"
+          }
+        },
+        {
+          "src": "assets/img/structures/sump-agitateur.webp",
+          "caption": {
+            "fr": "L'agitateur : données du fournisseur",
+            "en": "The agitator: supplier data"
+          }
         }
+      ],
+      "result": [
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-sol-fr.webp",
+            "en": "assets/img/structures/sump-sol-en.webp"
+          },
+          "caption": {
+            "fr": "Pression sur le sol et tassement",
+            "en": "Soil pressure and settlement"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-verifs-fr.webp",
+            "en": "assets/img/structures/sump-verifs-en.webp"
+          },
+          "caption": {
+            "fr": "Toutes les vérifications, pour les deux types de fosse",
+            "en": "All the checks, for both pit types"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-moments-fr.webp",
+            "en": "assets/img/structures/sump-moments-en.webp"
+          },
+          "caption": {
+            "fr": "Moments dans le radier et les voiles",
+            "en": "Bending moments in the raft and walls"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-ferr-radier-fr.webp",
+            "en": "assets/img/structures/sump-ferr-radier-en.webp"
+          },
+          "caption": {
+            "fr": "Ferraillage du radier (cm²/m)",
+            "en": "Raft reinforcement (cm²/m)"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-ferr-voiles-fr.webp",
+            "en": "assets/img/structures/sump-ferr-voiles-en.webp"
+          },
+          "caption": {
+            "fr": "Ferraillage des voiles (cm²/m) · pics locaux sous les poutres d'appui",
+            "en": "Wall reinforcement (cm²/m) · local peaks under the support beams"
+          }
+        },
+        {
+          "src": "assets/img/structures/sump-elu.webp",
+          "caption": {
+            "fr": "Pression sur le sol et moments des voiles à l'ELU",
+            "en": "Soil pressure and wall moments at ULS"
+          }
+        }
+      ],
+      "built": [
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-implantation-fr.webp",
+            "en": "assets/img/structures/sump-implantation-en.webp"
+          },
+          "caption": {
+            "fr": "Dans la zone des pompes · maquette Navisworks",
+            "en": "In the pump area · Navisworks model"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/sump-coupes-fr.webp",
+            "en": "assets/img/structures/sump-coupes-en.webp"
+          },
+          "caption": {
+            "fr": "Coupes de coffrage et de ferraillage",
+            "en": "Formwork and reinforcement sections"
+          }
+        },
+        {
+          "src": "assets/img/projects/sph/vue-7.webp",
+          "caption": {
+            "fr": "Sump pit et pompes · visuel d'illustration",
+            "en": "Sump pit and pumps · illustrative visual"
+          }
+        }
+      ],
+      "portrait": true,
+      "needImg": {
+        "src": "assets/img/structures/sump-principe.svg",
+        "caption": {
+          "fr": "Coupe de principe",
+          "en": "Principle section"
+        }
+      },
+      "legend": [
+        {
+          "kind": "new",
+          "label": {
+            "fr": "Béton armé",
+            "en": "Reinforced concrete"
+          }
+        },
+        {
+          "kind": "liquid",
+          "label": {
+            "fr": "Acide phosphorique",
+            "en": "Phosphoric acid"
+          }
+        },
+        {
+          "kind": "soil",
+          "label": {
+            "fr": "Poussée des terres",
+            "en": "Earth pressure"
+          }
+        }
+      ],
+      "figures": [
+        {
+          "value": "2",
+          "label": {
+            "fr": "types de fosse",
+            "en": "pit types"
+          }
+        },
+        {
+          "value": {
+            "fr": "2,20 m",
+            "en": "2.20 m"
+          },
+          "label": {
+            "fr": "de profondeur",
+            "en": "deep"
+          }
+        },
+        {
+          "value": {
+            "fr": "1,26 t",
+            "en": "1.26 t"
+          },
+          "label": {
+            "fr": "de pompe posée dessus",
+            "en": "pump on top"
+          }
+        }
+      ],
+      "notes": {
+        "model": {
+          "fr": "La fosse est calculée avec tout ce qui la pousse : la terre, l'acide, la pompe et l'agitateur.",
+          "en": "The pit is analysed with everything that pushes on it: soil, acid, pump and agitator."
+        },
+        "result": {
+          "fr": "Le sol travaille à environ la moitié de sa limite et les fissures restent trois fois plus fines que le maximum admis.",
+          "en": "The soil works at about half its limit and cracks stay three times finer than the maximum allowed."
+        },
+        "built": {
+          "fr": "La fosse est à côté des pompes d'acide. Elle porte la pompe verticale et l'agitateur, sous une couverture en caillebotis.",
+          "en": "The pit sits next to the acid pumps. It carries the vertical pump and the agitator, with a grating cover."
+        }
+      },
+      "barsTitle": {
+        "fr": "Part de la limite atteinte",
+        "en": "Share of the limit reached"
+      },
+      "bars": [
+        {
+          "label": {
+            "fr": "Pression sur le sol",
+            "en": "Soil pressure"
+          },
+          "pct": 53,
+          "detail": {
+            "fr": "96 sur 180 kPa",
+            "en": "96 of 180 kPa"
+          }
+        },
+        {
+          "label": {
+            "fr": "Tassement",
+            "en": "Settlement"
+          },
+          "pct": 16,
+          "detail": {
+            "fr": "3,1 sur 20 mm",
+            "en": "3.1 of 20 mm"
+          }
+        },
+        {
+          "label": {
+            "fr": "Fissures des voiles",
+            "en": "Wall cracks"
+          },
+          "pct": 30,
+          "detail": {
+            "fr": "0,09 sur 0,3 mm",
+            "en": "0.09 of 0.3 mm"
+          }
+        }
+      ],
+      "specs": {
+        "model": [
+          {
+            "k": {
+              "fr": "Radier",
+              "en": "Raft"
+            },
+            "v": "300 mm"
+          },
+          {
+            "k": {
+              "fr": "Voiles",
+              "en": "Walls"
+            },
+            "v": {
+              "fr": "200 ou 250 mm",
+              "en": "200 or 250 mm"
+            }
+          },
+          {
+            "k": {
+              "fr": "Terres",
+              "en": "Earth"
+            },
+            "v": {
+              "fr": "jusqu'à 22,5 kN/m²",
+              "en": "up to 22.5 kN/m²"
+            }
+          },
+          {
+            "k": {
+              "fr": "Charges",
+              "en": "Loads"
+            },
+            "v": {
+              "fr": "11 cas",
+              "en": "11 cases"
+            }
+          }
+        ],
+        "built": [
+          {
+            "k": {
+              "fr": "Béton",
+              "en": "Concrete"
+            },
+            "v": "C30/37"
+          },
+          {
+            "k": {
+              "fr": "Armatures",
+              "en": "Rebar"
+            },
+            "v": {
+              "fr": "B500, HA12 à HA16",
+              "en": "B500, H12 to H16"
+            }
+          },
+          {
+            "k": {
+              "fr": "Protection",
+              "en": "Lining"
+            },
+            "v": {
+              "fr": "briques antiacides",
+              "en": "acid-proof bricks"
+            }
+          },
+          {
+            "k": {
+              "fr": "Couverture",
+              "en": "Cover"
+            },
+            "v": {
+              "fr": "caillebotis 30 mm",
+              "en": "30 mm grating"
+            }
+          }
+        ]
       }
     },
     {

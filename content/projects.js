@@ -589,6 +589,14 @@ window.SITE.projects = {
                 "fr": "Vue au ras du sol · schéma conceptuel",
                 "en": "Ground-level view · conceptual diagram"
               }
+            },
+            {
+              "src": "assets/img/projects/dry/panneau.webp",
+              "kind": "photo",
+              "caption": {
+                "fr": "Panneau du projet sur le site de Mzinda : les 4 lignes de séchage · photo redressée et nettoyée",
+                "en": "Project sign at the Mzinda site: the 4 drying lines · photo straightened and cleaned"
+              }
             }
           ],
           "story": {

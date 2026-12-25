@@ -201,14 +201,14 @@
     function legend(v) { return v ? el('div', { class: 'sf-legend' }, v.map(function (x) { return el('span', { class: x.kind, text: t(x.label) }); })) : null; }
     function figures(v) { return v ? el('div', { class: 'sf-figs' }, v.map(function (x) { return el('div', null, [el('b', { text: t(x.value) }), el('span', { text: t(x.label) })]); })) : null; }
     function bars(v) {
-      return v ? el('div', { class: 'sf-bars' }, [el('b', { class: 'sf-bt', text: t(U.st_used) })].concat(v.map(function (x) {
+      return v ? el('div', { class: 'sf-bars' }, [el('b', { class: 'sf-bt', text: t(s.barsTitle || U.st_used) })].concat(v.map(function (x) {
         return el('div', { class: 'sf-bar' }, [el('span', { text: t(x.label) }), el('b', { text: x.pct + (lang === 'fr' ? ' %' : '%') }), el('i', null, [el('u', { style: 'width:' + x.pct + '%' })]), el('small', { text: t(x.detail) })]);
       }))) : null;
     }
     function specs(v) { return v ? el('dl', { class: 'sf-specs' }, v.reduce(function (a, x) { return a.concat([el('dt', { text: t(x.k) }), el('dd', { text: t(x.v) })]); }, [])) : null; }
     var N = s.notes || {}, P = s.specs || {};
     function col(n, label, kids) { return el('div', { class: 'sf-col' }, [el('div', { class: 'sf-step' }, [el('i', { text: String(n) }), label])].concat(kids)); }
-    return el('article', { class: 'sf' + (s.notes ? ' rich' : '') }, [
+    return el('article', { class: 'sf' + (s.notes ? ' rich' : '') + (s.portrait ? ' vert' : '') }, [
       el('header', { class: 'sf-head' }, [
         el('div', null, [el('span', { class: 'sf-proj', text: t(s.project) }), el('h3', { text: t(s.title) })]),
         tags(s.codes)
