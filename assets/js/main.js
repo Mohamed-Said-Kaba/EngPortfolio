@@ -208,7 +208,7 @@
     function specs(v) { return v ? el('dl', { class: 'sf-specs' }, v.reduce(function (a, x) { return a.concat([el('dt', { text: t(x.k) }), el('dd', { text: t(x.v) })]); }, [])) : null; }
     var N = s.notes || {}, P = s.specs || {};
     function col(n, label, kids) { return el('div', { class: 'sf-col' }, [el('div', { class: 'sf-step' }, [el('i', { text: String(n) }), label])].concat(kids)); }
-    return el('article', { class: 'sf' + (s.notes ? ' rich' : '') + (s.portrait ? ' vert' : '') }, [
+    return el('article', { class: 'sf' + (s.notes ? ' rich' : '') + (s.portrait ? ' vert' : ''), style: (s.ratio ? '--r:' + s.ratio + ';' : '') + (s.ratioNeed ? '--r1:' + s.ratioNeed : '') || null }, [
       el('header', { class: 'sf-head' }, [
         el('div', null, [el('span', { class: 'sf-proj', text: t(s.project) }), el('h3', { text: t(s.title) })]),
         tags(s.codes)

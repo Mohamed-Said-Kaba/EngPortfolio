@@ -658,6 +658,348 @@ window.SITE.structures = {
       }
     },
     {
+      "id": "pump",
+      "project": {
+        "fr": "Programme SP2M (Central Axis)",
+        "en": "SP2M Central Axis Program"
+      },
+      "title": {
+        "fr": "Fondations de pompes : du calcul statique à l'analyse dynamique",
+        "en": "Pump foundations: from static design to dynamic analysis"
+      },
+      "need": {
+        "fr": "Porter une pompe de 5,4 t sans que ses vibrations gênent l'installation.",
+        "en": "Support a 5.4 t pump without its vibrations disturbing the plant."
+      },
+      "facts": {
+        "fr": [],
+        "en": []
+      },
+      "portrait": true,
+      "ratio": "3/4",
+      "needImg": [
+        {
+          "src": {
+            "fr": "assets/img/structures/pump-deux-fr.webp",
+            "en": "assets/img/structures/pump-deux-en.webp"
+          },
+          "caption": {
+            "fr": "Les deux pompes étudiées",
+            "en": "The two pumps studied"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/pump-pompe-fr.webp",
+            "en": "assets/img/structures/pump-pompe-en.webp"
+          },
+          "caption": {
+            "fr": "La pompe et son moteur",
+            "en": "The pump and its motor"
+          }
+        }
+      ],
+      "legend": [
+        {
+          "kind": "new",
+          "label": {
+            "fr": "Massif en béton",
+            "en": "Concrete block"
+          }
+        },
+        {
+          "kind": "soil",
+          "label": {
+            "fr": "Ressorts du sol",
+            "en": "Soil springs"
+          }
+        },
+        {
+          "kind": "vib",
+          "label": {
+            "fr": "Vibrations",
+            "en": "Vibrations"
+          }
+        }
+      ],
+      "figures": [
+        {
+          "value": {
+            "fr": "5,4 t",
+            "en": "5.4 t"
+          },
+          "label": {
+            "fr": "pompe et moteur",
+            "en": "pump and motor"
+          }
+        },
+        {
+          "value": "22 kN",
+          "label": {
+            "fr": "effort dynamique",
+            "en": "dynamic load"
+          }
+        },
+        {
+          "value": {
+            "fr": "1,20 m",
+            "en": "1.20 m"
+          },
+          "label": {
+            "fr": "de béton",
+            "en": "of concrete"
+          }
+        }
+      ],
+      "codes": [
+        "EC2",
+        "ACI 351.3R",
+        "Robot",
+        "Dynamo",
+        "Excel"
+      ],
+      "model": [
+        {
+          "src": "assets/img/structures/pump-maillage.webp",
+          "caption": {
+            "fr": "Massif volumique maillé, sur les ressorts du sol",
+            "en": "Meshed solid block on its soil springs"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-donnees.webp",
+          "caption": {
+            "fr": "Données d'entrée : massif, ancrages, centre de gravité",
+            "en": "Input data: block, anchors, centre of gravity"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-dynamo.webp",
+          "caption": {
+            "fr": "L'outil Dynamo : d'Excel au modèle Robot",
+            "en": "The Dynamo tool: from Excel to the Robot model"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-sol.webp",
+          "caption": {
+            "fr": "Le sol modélisé par des ressorts",
+            "en": "The soil modelled with springs"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-charges.webp",
+          "caption": {
+            "fr": "Poids de la pompe et effort dynamique",
+            "en": "Pump weight and dynamic load"
+          }
+        }
+      ],
+      "result": [
+        {
+          "src": "assets/img/structures/pump-modal.webp",
+          "caption": {
+            "fr": "Analyse modale : comment le massif vibre",
+            "en": "Modal analysis: how the block vibrates"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/pump-frequences-fr.webp",
+            "en": "assets/img/structures/pump-frequences-en.webp"
+          },
+          "caption": {
+            "fr": "Fréquences du massif et de la pompe",
+            "en": "Block and pump frequencies"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-harmonique.webp",
+          "caption": {
+            "fr": "Analyse harmonique : amplitudes à 25 Hz",
+            "en": "Harmonic analysis: amplitudes at 25 Hz"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-statique.webp",
+          "caption": {
+            "fr": "Analyse statique : tassement et contraintes",
+            "en": "Static analysis: settlement and stresses"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-moments.webp",
+          "caption": {
+            "fr": "Contrôle par un modèle panneau : moments",
+            "en": "Check with a slab model: bending moments"
+          }
+        },
+        {
+          "src": "assets/img/structures/pump-ferraillage.webp",
+          "caption": {
+            "fr": "Sections d'acier : le minimum suffit",
+            "en": "Steel areas: the minimum is enough"
+          }
+        }
+      ],
+      "built": [
+        {
+          "src": {
+            "fr": "assets/img/structures/pump-plans-fr.webp",
+            "en": "assets/img/structures/pump-plans-en.webp"
+          },
+          "caption": {
+            "fr": "Coffrage, ferraillage et résultats",
+            "en": "Formwork, reinforcement and results"
+          }
+        },
+        {
+          "src": {
+            "fr": "assets/img/structures/pump-maquette-fr.webp",
+            "en": "assets/img/structures/pump-maquette-en.webp"
+          },
+          "caption": {
+            "fr": "Les pompes sur leurs massifs · maquette 3D",
+            "en": "The pumps on their blocks · 3D model"
+          }
+        }
+      ],
+      "notes": {
+        "model": {
+          "fr": "Le massif et le sol sont modélisés dans Robot à partir d'Excel, avec mon outil Dynamo.",
+          "en": "The block and the soil are modelled in Robot from Excel, with my Dynamo tool."
+        },
+        "result": {
+          "fr": "Le massif vibre entre 2,6 et 7,9 Hz, loin des 25 Hz de la pompe : pas de résonance.",
+          "en": "The block vibrates between 2.6 and 7.9 Hz, far from the pump at 25 Hz: no resonance."
+        },
+        "built": {
+          "fr": "Un second modèle, en panneau, confirme que l'acier minimal suffit sur les deux faces.",
+          "en": "A second model, as a slab, confirms that minimum steel is enough on both faces."
+        }
+      },
+      "barsTitle": {
+        "fr": "Part de la limite atteinte",
+        "en": "Share of the limit reached"
+      },
+      "bars": [
+        {
+          "label": {
+            "fr": "Amplitude transversale",
+            "en": "Transverse amplitude"
+          },
+          "pct": 50,
+          "detail": {
+            "fr": "0,10 sur 0,20 mm",
+            "en": "0.10 of 0.20 mm"
+          }
+        },
+        {
+          "label": {
+            "fr": "Amplitude verticale",
+            "en": "Vertical amplitude"
+          },
+          "pct": 20,
+          "detail": {
+            "fr": "0,04 sur 0,20 mm",
+            "en": "0.04 of 0.20 mm"
+          }
+        },
+        {
+          "label": {
+            "fr": "Traction du béton",
+            "en": "Concrete tension"
+          },
+          "pct": 3,
+          "detail": {
+            "fr": "0,08 sur 2,9 MPa",
+            "en": "0.08 of 2.9 MPa"
+          }
+        }
+      ],
+      "specs": {
+        "model": [
+          {
+            "k": {
+              "fr": "Maillage",
+              "en": "Mesh"
+            },
+            "v": {
+              "fr": "0,25 m, 5 couches",
+              "en": "0.25 m, 5 layers"
+            }
+          },
+          {
+            "k": {
+              "fr": "Sol vertical",
+              "en": "Vertical soil"
+            },
+            "v": {
+              "fr": "6 860 kN/m³",
+              "en": "6,860 kN/m³"
+            }
+          },
+          {
+            "k": {
+              "fr": "Sol horizontal",
+              "en": "Horizontal soil"
+            },
+            "v": {
+              "fr": "3 430 kN/m³",
+              "en": "3,430 kN/m³"
+            }
+          },
+          {
+            "k": {
+              "fr": "Amortissement",
+              "en": "Damping"
+            },
+            "v": {
+              "fr": "5 %",
+              "en": "5%"
+            }
+          }
+        ],
+        "built": [
+          {
+            "k": {
+              "fr": "Massif",
+              "en": "Block"
+            },
+            "v": {
+              "fr": "3,60 × 1,80 m",
+              "en": "3.60 × 1.80 m"
+            }
+          },
+          {
+            "k": {
+              "fr": "Béton",
+              "en": "Concrete"
+            },
+            "v": "C30/37"
+          },
+          {
+            "k": {
+              "fr": "Armatures",
+              "en": "Rebar"
+            },
+            "v": {
+              "fr": "HA20, deux faces",
+              "en": "H20, both faces"
+            }
+          },
+          {
+            "k": {
+              "fr": "Ancrages",
+              "en": "Anchors"
+            },
+            "v": "6"
+          }
+        ]
+      },
+      "ratioNeed": "1300/2280"
+    },
+    {
       "id": "bridges",
       "project": {
         "fr": "Corridor Safi : site existant vers SPH",

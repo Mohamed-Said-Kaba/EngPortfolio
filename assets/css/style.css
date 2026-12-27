@@ -774,8 +774,9 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 @media (max-width:900px){.lb-media .stage{position:relative}.lb-media:has(.lb-thumbs) .stage{min-height:200px}}
 
 /* Fiche ouvrage avec images verticales (portrait) */
-.sf.vert .sf-col:not(:first-child) .sf-img img{aspect-ratio:1200/2030}
-.sf.vert .sf-col:first-child .sf-img img{aspect-ratio:1300/1340}
+.sf.vert .sf-col:not(:first-child) .sf-img img{aspect-ratio:var(--r,1200/2030)}
+.sf.vert .sf-col:first-child .sf-img img{aspect-ratio:var(--r1,1300/1340)}
 .sf-legend .liquid::before{background:#8f8a5a;border-color:#5c5830}
 .sf-legend .soil::before{background:#8a5a2b;border-color:#6b431c}
 @media (max-width:700px){.sf.vert .sf-col:not(:first-child) .sf-img img{aspect-ratio:4/5}}
+.sf-legend .vib::before{background:#b3261e;border-color:#7d1a15}
