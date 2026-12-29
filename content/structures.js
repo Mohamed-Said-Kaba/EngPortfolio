@@ -1000,6 +1000,405 @@ window.SITE.structures = {
       "ratioNeed": "1300/2280"
     },
     {
+      "id": "mrm",
+      "project": {
+        "fr": "Marrakech",
+        "en": "Marrakech"
+      },
+      "title": {
+        "fr": "Projet MRM",
+        "en": "MRM Project"
+      },
+      "soon": {
+        "fr": "Fiche en préparation",
+        "en": "Coming soon"
+      }
+    },
+    {
+      "id": "sap",
+      "project": {
+        "fr": "Unité d'acide sulfurique (Sulfuric Acid Plant)",
+        "en": "Sulfuric Acid Plant"
+      },
+      "title": {
+        "fr": "Pipe rack et plateforme : structure métallique et fondations",
+        "en": "Pipe rack and platform: steel structure and foundations"
+      },
+      "need": {
+        "fr": "Porter les pipes d'acide entre quatre réservoirs et donner aux opérateurs un accès sûr aux vannes.",
+        "en": "Carry the acid pipes between four tanks and give operators safe access to the valves."
+      },
+      "facts": {
+        "fr": [],
+        "en": []
+      },
+      "portrait": true,
+      "ratio": "3/4",
+      "needImg": [
+        {
+          "src": "assets/img/structures/st-principe.svg",
+          "caption": {
+            "fr": "Schéma de principe",
+            "en": "Principle diagram"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-01-tank-area.webp",
+          "caption": {
+            "fr": "La zone des réservoirs · en bleu, les deux ouvrages",
+            "en": "The tank area · the two structures in blue"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-03b-access-overview.webp",
+          "caption": {
+            "fr": "À quoi servent ces ouvrages",
+            "en": "What the structures are for"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-03c-access-use.webp",
+          "caption": {
+            "fr": "Accès aux vannes et à la tour",
+            "en": "Access to the valves and the tower"
+          }
+        }
+      ],
+      "legend": [
+        {
+          "kind": "steel",
+          "label": {
+            "fr": "Charpente",
+            "en": "Steelwork"
+          }
+        },
+        {
+          "kind": "pipe",
+          "label": "Pipes"
+        },
+        {
+          "kind": "new",
+          "label": {
+            "fr": "Fondations",
+            "en": "Foundations"
+          }
+        }
+      ],
+      "figures": [
+        {
+          "value": "4",
+          "label": {
+            "fr": "réservoirs",
+            "en": "tanks"
+          }
+        },
+        {
+          "value": "2",
+          "label": {
+            "fr": "ouvrages raccordés",
+            "en": "connected structures"
+          }
+        },
+        {
+          "value": "6 m",
+          "label": {
+            "fr": "de hauteur",
+            "en": "high"
+          }
+        }
+      ],
+      "codes": [
+        "EC3",
+        "EC2",
+        "RPS 2011",
+        "Robot",
+        "Navisworks"
+      ],
+      "model": [
+        {
+          "src": "assets/img/structures/st-03-pipe-rack-platform.webp",
+          "caption": {
+            "fr": "De la maquette 3D aux modèles Robot",
+            "en": "From the 3D model to the Robot models"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-04-pipe-rack-model.webp",
+          "caption": {
+            "fr": "Pipe rack : charpente et profilés",
+            "en": "Pipe rack: steelwork and sections"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-05-platform-model.webp",
+          "caption": {
+            "fr": "Plateforme : charpente et profilés",
+            "en": "Platform: steelwork and sections"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-06-pipe-rack-loading.webp",
+          "caption": {
+            "fr": "Pipe rack : poids des pipes et vent",
+            "en": "Pipe rack: pipe loads and wind"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-07-platform-loading.webp",
+          "caption": {
+            "fr": "Plateforme : poids propre et friction des pipes",
+            "en": "Platform: dead load and pipe friction"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-08-load-transfer.webp",
+          "caption": {
+            "fr": "Du pipe rack à la plateforme : transfert des réactions",
+            "en": "From pipe rack to platform: transfer of reactions"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-05b-crossover.webp",
+          "caption": {
+            "fr": "Crossover : modèle de calcul et déplacements en tête de poteaux (ELS)",
+            "en": "Crossover: calculation model and column head displacements (SLS)"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-05c-tank-access.webp",
+          "caption": {
+            "fr": "Tank access : modèle de calcul et simulation",
+            "en": "Tank access: calculation model and simulation"
+          }
+        }
+      ],
+      "result": [
+        {
+          "src": "assets/img/structures/st-13-platform-verification.webp",
+          "caption": {
+            "fr": "Plateforme : vérification de l'acier",
+            "en": "Platform: steel verification"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-12-pipe-rack-verification.webp",
+          "caption": {
+            "fr": "Pipe rack : vérification de l'acier",
+            "en": "Pipe rack: steel verification"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-09-pipe-rack-modal.webp",
+          "caption": {
+            "fr": "Pipe rack : analyse modale",
+            "en": "Pipe rack: modal analysis"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-10-platform-modal.webp",
+          "caption": {
+            "fr": "Plateforme : analyse modale",
+            "en": "Platform: modal analysis"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-11-pipe-rack-seismic.webp",
+          "caption": {
+            "fr": "Pipe rack : spectres sismiques RPS 2011",
+            "en": "Pipe rack: RPS 2011 seismic spectra"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-14-beam-column-connection.webp",
+          "caption": {
+            "fr": "Assemblage poutre-poteau",
+            "en": "Beam to column connection"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-15-column-base-check.webp",
+          "caption": {
+            "fr": "Pied de poteau et ancrages",
+            "en": "Column base and anchors"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-16-foundation-reactions.webp",
+          "caption": {
+            "fr": "Réactions d'appui",
+            "en": "Support reactions"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-18-footing-check.webp",
+          "caption": {
+            "fr": "Vérification d'une semelle",
+            "en": "Footing check"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-19-platform-footings.webp",
+          "caption": {
+            "fr": "Plateforme : semelles et ferraillage",
+            "en": "Platform: footings and reinforcement"
+          }
+        }
+      ],
+      "built": [
+        {
+          "src": "assets/img/structures/st-02-structures.webp",
+          "caption": {
+            "fr": "Les ouvrages de la zone · maquette 3D",
+            "en": "The structures of the area · 3D model"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-17-foundation-design.webp",
+          "caption": {
+            "fr": "Fondations du pipe rack et de la plateforme",
+            "en": "Foundations of the pipe rack and the platform"
+          }
+        },
+        {
+          "src": "assets/img/structures/st-20-details.webp",
+          "caption": {
+            "fr": "Détails : platine et ferraillage",
+            "en": "Details: base plate and reinforcement"
+          }
+        }
+      ],
+      "notes": {
+        "model": {
+          "fr": "Deux ouvrages, une seule étude : les réactions du pipe rack deviennent des charges sur la plateforme.",
+          "en": "Two structures, one study: the pipe rack reactions become loads on the platform."
+        },
+        "result": {
+          "fr": "L'acier travaille au plus à 72 % de sa résistance et les déplacements restent sous la limite.",
+          "en": "The steel works at 72% of its strength at most, and displacements stay below the limit."
+        },
+        "built": {
+          "fr": "De la poutre à la semelle : charpente, assemblages, ancrages et fondations.",
+          "en": "From beam to footing: steelwork, connections, anchors and foundations."
+        }
+      },
+      "barsTitle": {
+        "fr": "Part de la limite atteinte",
+        "en": "Share of the limit reached"
+      },
+      "bars": [
+        {
+          "label": {
+            "fr": "Acier du pipe rack",
+            "en": "Pipe rack steel"
+          },
+          "pct": 72,
+          "detail": {
+            "fr": "taux maximal 0,72 sur 1,00",
+            "en": "peak ratio 0.72 of 1.00"
+          }
+        },
+        {
+          "label": {
+            "fr": "Acier de la plateforme",
+            "en": "Platform steel"
+          },
+          "pct": 64,
+          "detail": {
+            "fr": "taux maximal 0,64 sur 1,00",
+            "en": "peak ratio 0.64 of 1.00"
+          }
+        },
+        {
+          "label": {
+            "fr": "Déplacement des poteaux",
+            "en": "Column displacement"
+          },
+          "pct": 82,
+          "detail": {
+            "fr": "24,7 sur 30,1 mm",
+            "en": "24.7 of 30.1 mm"
+          }
+        }
+      ],
+      "specs": {
+        "model": [
+          {
+            "k": "Pipes",
+            "v": {
+              "fr": "14,5 à 15,7 kN",
+              "en": "14.5 to 15.7 kN"
+            }
+          },
+          {
+            "k": {
+              "fr": "Vent",
+              "en": "Wind"
+            },
+            "v": {
+              "fr": "0,25 kN/m",
+              "en": "0.25 kN/m"
+            }
+          },
+          {
+            "k": {
+              "fr": "Friction max",
+              "en": "Max friction"
+            },
+            "v": {
+              "fr": "20,7 kN",
+              "en": "20.7 kN"
+            }
+          },
+          {
+            "k": {
+              "fr": "Séisme",
+              "en": "Seismic"
+            },
+            "v": "RPS 2011"
+          }
+        ],
+        "built": [
+          {
+            "k": {
+              "fr": "Profilés",
+              "en": "Sections"
+            },
+            "v": "HEA, IPE, UPN"
+          },
+          {
+            "k": {
+              "fr": "Semelles",
+              "en": "Footings"
+            },
+            "v": {
+              "fr": "jusqu'à 2,7 × 2,5 m",
+              "en": "up to 2.7 × 2.5 m"
+            }
+          },
+          {
+            "k": {
+              "fr": "Armatures",
+              "en": "Rebar"
+            },
+            "v": {
+              "fr": "HA14 / 150 mm",
+              "en": "H14 / 150 mm"
+            }
+          },
+          {
+            "k": {
+              "fr": "Ancrages",
+              "en": "Anchors"
+            },
+            "v": {
+              "fr": "Ø20, classe 8.8",
+              "en": "Ø20, class 8.8"
+            }
+          }
+        ]
+      }
+    },
+    {
       "id": "bridges",
       "project": {
         "fr": "Corridor Safi : site existant vers SPH",
@@ -1121,87 +1520,6 @@ window.SITE.structures = {
       }
     },
     {
-      "id": "sap",
-      "project": {
-        "fr": "Unité d'acide sulfurique, Mzinda",
-        "en": "Sulfuric acid plant, Mzinda"
-      },
-      "title": {
-        "fr": "Pipe rack et plateformes de la zone des réservoirs",
-        "en": "Pipe rack and platforms in the tank area"
-      },
-      "need": {
-        "fr": "Porter les pipes entre les réservoirs et donner accès aux vannes. Même démarche : charpente, charges des pipes, profilés, puis réactions et fondations.",
-        "en": "Carry the piping between the tanks and give access to the valves. Same approach: steelwork, piping loads, members, then reactions and foundations."
-      },
-      "facts": {
-        "fr": [
-          "Pipe rack : tuyaux pleins, dilatation, frottement, vent, séisme",
-          "Plateforme à 6 m et quatre plateformes d'accès aux réservoirs",
-          "Escalier de franchissement du mur de rétention",
-          "Fondations : fûts sur semelles, ancrages"
-        ],
-        "en": [
-          "Pipe rack: full pipes, expansion, friction, wind, seismic",
-          "6 m platform and four tank access platforms",
-          "Crossover stair over the containment wall",
-          "Foundations: pedestals on footings, anchors"
-        ]
-      },
-      "codes": [
-        "EC3",
-        "EC2",
-        "RPS 2011",
-        "Robot"
-      ],
-      "model": [
-        {
-          "src": "assets/img/structures/pr-modele.webp",
-          "caption": {
-            "fr": "Pipe rack, escalier et plateformes · modèle Robot",
-            "en": "Pipe rack, stair and platforms · Robot model"
-          }
-        },
-        {
-          "src": "assets/img/structures/pr-charges.webp",
-          "caption": {
-            "fr": "Charges des pipes appliquées",
-            "en": "Applied piping loads"
-          }
-        },
-        {
-          "src": "assets/img/structures/pr-rendu.webp",
-          "caption": {
-            "fr": "Vue 3D de l'ensemble",
-            "en": "3D view of the assembly"
-          }
-        }
-      ],
-      "result": [
-        {
-          "src": "assets/img/structures/pr-acier.webp",
-          "caption": {
-            "fr": "Dimensionnement des profilés",
-            "en": "Member design"
-          }
-        },
-        {
-          "src": "assets/img/structures/pr-reactions.webp",
-          "caption": {
-            "fr": "Réactions transmises aux fondations",
-            "en": "Reactions passed to the foundations"
-          }
-        }
-      ],
-      "built": {
-        "src": "assets/img/projects/sap/vue-reservoirs.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
-        }
-      }
-    },
-    {
       "id": "sleeper",
       "project": {
         "fr": "Corridor Safi : site existant vers SPH",
@@ -1285,49 +1603,6 @@ window.SITE.structures = {
         "caption": {
           "fr": "Visuel d'illustration",
           "en": "Illustrative visual"
-        }
-      }
-    },
-    {
-      "id": "lph",
-      "project": {
-        "fr": "Bâtiments du PFC Laâyoune",
-        "en": "Laâyoune PFC buildings"
-      },
-      "title": {
-        "fr": "Trois bâtiments, poutre par poutre",
-        "en": "Three buildings, beam by beam"
-      },
-      "need": {
-        "fr": "Donner au chantier, pour chaque poutre, les armatures à poser dans trois bâtiments : clinique, caserne de pompiers, ateliers et vestiaires.",
-        "en": "Give the site, for every beam, the reinforcement to place in three buildings: clinic, fire station, workshops and changing rooms."
-      },
-      "facts": {
-        "fr": [
-          "Modèles Robot des trois bâtiments",
-          "Plus de 500 pages de carnets de ferraillage",
-          "Charpente métallique pour la caserne",
-          "Révision des plans structure"
-        ],
-        "en": [
-          "Robot models of the three buildings",
-          "Over 500 pages of beam reinforcement booklets",
-          "Steel roof for the fire station",
-          "Structural drawing review"
-        ]
-      },
-      "codes": [
-        "BAEL 91",
-        "RPS 2011",
-        "Robot"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/lph/caserne_structure.webp",
-        "caption": {
-          "fr": "Schéma conceptuel",
-          "en": "Conceptual diagram"
         }
       }
     }

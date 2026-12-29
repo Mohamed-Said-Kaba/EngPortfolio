@@ -780,3 +780,8 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .sf-legend .soil::before{background:#8a5a2b;border-color:#6b431c}
 @media (max-width:700px){.sf.vert .sf-col:not(:first-child) .sf-img img{aspect-ratio:4/5}}
 .sf-legend .vib::before{background:#b3261e;border-color:#7d1a15}
+.sf-legend .steel::before{background:#2f5597;border-color:#1f3a69}
+.sf-legend .pipe::before{background:#c0281f;border-color:#7d1a15}
+.sf-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:260px;color:var(--muted);font-weight:600}
+.sf-soon .ico{width:38px;height:38px;color:var(--gold)}
+.sf-soon p{margin:0}

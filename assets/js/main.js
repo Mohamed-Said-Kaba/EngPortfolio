@@ -196,6 +196,7 @@
   }
   function structFiche(s) {
     var U = D.site.ui;
+    if (s.soon) return el('article', { class: 'sf' }, [el('header', { class: 'sf-head' }, [el('div', null, [el('span', { class: 'sf-proj', text: t(s.project) }), el('h3', { text: t(s.title) })])]), el('div', { class: 'sf-soon' }, [icon('beam'), el('p', { text: t(s.soon) })])]);
     // Blocs facultatifs d'une fiche : phrase simple, légende, chiffres clés, barres "capacité utilisée", données techniques.
     function note(v) { return v ? el('p', { class: 'sf-note', text: t(v) }) : null; }
     function legend(v) { return v ? el('div', { class: 'sf-legend' }, v.map(function (x) { return el('span', { class: x.kind, text: t(x.label) }); })) : null; }
