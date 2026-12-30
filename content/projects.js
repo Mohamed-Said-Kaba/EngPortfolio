@@ -267,8 +267,8 @@ window.SITE.projects = {
     {
       "org": "JESA S.A. (OCP / Worley)",
       "line": {
-        "fr": "Ingénierie et gestion de projets du groupe OCP",
-        "en": "Engineering and project management for the OCP Group"
+        "fr": "Ingénierie et gestion de projets",
+        "en": "Engineering and project management"
       },
       "items": [
         {

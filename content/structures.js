@@ -1002,12 +1002,12 @@ window.SITE.structures = {
     {
       "id": "mrm",
       "project": {
-        "fr": "Marrakech",
-        "en": "Marrakech"
+        "fr": "Béton armé",
+        "en": "Reinforced concrete"
       },
       "title": {
-        "fr": "Projet MRM",
-        "en": "MRM Project"
+        "fr": "Projet Médina Royal Mansour de Marrakech",
+        "en": "Medina Royal Mansour Project, Marrakech"
       },
       "soon": {
         "fr": "Fiche en préparation",
@@ -1405,118 +1405,12 @@ window.SITE.structures = {
         "en": "Safi corridor: existing site to SPH"
       },
       "title": {
-        "fr": "Pipe bridges et pipe racks : de la charpente aux fondations",
-        "en": "Pipe bridges and pipe racks: from steelwork to foundations"
+        "fr": "Pipe Bridges and T-Posts Foundations",
+        "en": "Pipe Bridges and T-Posts Foundations"
       },
-      "need": {
-        "fr": "Porter les pipes d'acide au-dessus des routes : de la charpente aux fondations.",
-        "en": "Carry the acid pipes over the roads: from steelwork to foundations."
-      },
-      "facts": {
-        "fr": [
-          "Charges des pipes",
-          "Charpente acier",
-          "Fûts sur radiers"
-        ],
-        "en": [
-          "Piping loads",
-          "Steel structure",
-          "Pedestals on rafts"
-        ]
-      },
-      "codes": [
-        "EC3",
-        "EC2",
-        "RPS 2011",
-        "Robot"
-      ],
-      "model": [
-        {
-          "src": "assets/img/structures/pb-positions.webp",
-          "caption": {
-            "fr": "Position des ponts 1 à 4 le long du corridor · maquette 3D",
-            "en": "Location of bridges 1 to 4 along the corridor · 3D model"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-modele.webp",
-          "caption": {
-            "fr": "Pipe bridge sur ses deux radiers · modèle Robot",
-            "en": "Pipe bridge on its two rafts · Robot model"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-pont-type.webp",
-          "caption": {
-            "fr": "Pont type, ponts 1 à 4 · modèle Robot",
-            "en": "Typical bridge, bridges 1 to 4 · Robot model"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-pipe-rack.webp",
-          "caption": {
-            "fr": "Pipe rack du corridor · modèle Robot",
-            "en": "Corridor pipe rack · Robot model"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-portique.webp",
-          "caption": {
-            "fr": "Portique support de pipes et sa fondation",
-            "en": "Pipe support frame and its foundation"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-charges-dl.webp",
-          "caption": {
-            "fr": "Cas de charge : poids propre (dead load)",
-            "en": "Load case: dead load"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-charges-friction.webp",
-          "caption": {
-            "fr": "Cas de charge : frottement des tuyaux (friction)",
-            "en": "Load case: pipe friction"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-charges-hydrotest.webp",
-          "caption": {
-            "fr": "Cas de charge : essai hydraulique (hydrotest)",
-            "en": "Load case: hydrotest"
-          }
-        }
-      ],
-      "result": [
-        {
-          "src": "assets/img/structures/pb-reactions.webp",
-          "caption": {
-            "fr": "Réactions en pied de poteau",
-            "en": "Column base reactions"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-pression-sol.webp",
-          "caption": {
-            "fr": "Pression sur le sol sous les radiers",
-            "en": "Soil pressure under the rafts"
-          }
-        },
-        {
-          "src": "assets/img/structures/pb-ferraillage.webp",
-          "caption": {
-            "fr": "Ferraillage du radier",
-            "en": "Raft reinforcement"
-          }
-        }
-      ],
-      "built": {
-        "src": "assets/img/structures/pb-navis.webp",
-        "caption": {
-          "fr": "Pipe bridges sur fûts et radiers · maquette 3D Navisworks",
-          "en": "Pipe bridges on pedestals and rafts · Navisworks 3D model"
-        }
+      "soon": {
+        "fr": "Fiche en préparation",
+        "en": "Coming soon"
       }
     },
     {
@@ -1526,84 +1420,12 @@ window.SITE.structures = {
         "en": "Safi corridor: existing site to SPH"
       },
       "title": {
-        "fr": "Sleepers sous trois pipes d'acide",
-        "en": "Sleepers under three acid pipes"
+        "fr": "Acid Pipes Concrete Sleepers",
+        "en": "Acid Pipes Concrete Sleepers"
       },
-      "need": {
-        "fr": "Porter trois pipes d'acide phosphorique tous les 8 m, sur environ 6,5 km, sans que le support ne s'enfonce, ne glisse ni ne bascule quand les tuyaux se dilatent.",
-        "en": "Carry three phosphoric acid pipes every 8 m over about 6.5 km, without the support sinking, sliding or overturning when the pipes expand."
-      },
-      "facts": {
-        "fr": [
-          "Voile 3,00 × 0,40 m sur semelle de 1,50 m, hauteur 1,70 m",
-          "Tuyaux vides, en service et en essai hydraulique, frottement, points fixes",
-          "Vent et séisme",
-          "Note de calcul IFC et plan de ferraillage"
-        ],
-        "en": [
-          "3.00 × 0.40 m wall on a 1.50 m footing, 1.70 m high",
-          "Pipes empty, in service and under hydrotest, friction, anchor points",
-          "Wind and earthquake",
-          "IFC calculation note and reinforcement drawing"
-        ]
-      },
-      "codes": [
-        "EC2",
-        "NV65",
-        "RPS 2011",
-        "Robot"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/sph/vue-4.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
-        }
-      }
-    },
-    {
-      "id": "tposts",
-      "project": {
-        "fr": "Corridor Safi : site existant vers SPH",
-        "en": "Safi corridor: existing site to SPH"
-      },
-      "title": {
-        "fr": "Supports en T sur sol sensible",
-        "en": "T-posts on sensitive soil"
-      },
-      "need": {
-        "fr": "Porter une ou deux pipes sur un simple poteau en T, sur une marne qui perd sa résistance quand elle se mouille.",
-        "en": "Carry one or two pipes on a simple T-shaped post, on a marl that loses strength when wet."
-      },
-      "facts": {
-        "fr": [
-          "Semelles isolées ancrées à 1,50 m minimum",
-          "Contrainte au sol limitée à 1,5 bar",
-          "Poteau acier, fût et semelle en béton armé",
-          "Plan des tiges d'ancrage"
-        ],
-        "en": [
-          "Pad footings at least 1.50 m deep",
-          "Soil pressure limited to 1.5 bar",
-          "Steel post, concrete pedestal and footing",
-          "Anchor bolt drawing"
-        ]
-      },
-      "codes": [
-        "EC3",
-        "EC2",
-        "Robot"
-      ],
-      "model": null,
-      "result": null,
-      "built": {
-        "src": "assets/img/projects/sph/vue-6.webp",
-        "caption": {
-          "fr": "Visuel d'illustration",
-          "en": "Illustrative visual"
-        }
+      "soon": {
+        "fr": "Fiche en préparation",
+        "en": "Coming soon"
       }
     }
   ]
