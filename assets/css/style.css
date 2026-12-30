@@ -785,3 +785,21 @@ section.dark>.wrap{max-width:calc(var(--max) - 48px)}
 .sf-soon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:260px;color:var(--muted);font-weight:600}
 .sf-soon .ico{width:38px;height:38px;color:var(--gold)}
 .sf-soon p{margin:0}
+
+/* Outils : carte + fiche technique (type, logiciel, date, version) */
+.tc{flex-direction:column;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.tc.flat{cursor:default}.tc.flat:hover{border-color:var(--line,#e3e7ee)}
+.tc.dev{background:#fafaf8;border-style:dashed}
+.tc-h{display:flex;align-items:center;gap:14px;padding:14px 16px;flex:1}
+.tc-h>.ico{flex:none}
+.tc-t b{color:var(--navy);letter-spacing:.01em}
+.tc-i{flex:none;width:46px;height:46px;border-radius:10px;display:grid;place-items:center;background:#f6f1e4;color:var(--gold)}
+.tc-i .ico{width:22px;height:22px}
+.tc-spec{display:grid;grid-template-columns:1.75fr .95fr 1.2fr .8fr;border-top:1px solid var(--line,#e3e7ee);background:#f8f9fb}
+.tc.dev .tc-spec{background:transparent;border-top-style:dashed}
+.tc-c{display:flex;flex-direction:column;gap:2px;padding:9px 6px 10px 16px;min-width:0}
+.tc-c small{font-size:.66rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.tc-c b{font-size:.84rem;font-weight:700;color:var(--navy);white-space:nowrap}
+.tc-c.k-macro b{color:#1e7a46}.tc-c.k-dynamo b{color:#94690f}.tc-c.k-plugin b{color:var(--blue)}
+@media (max-width:700px){.tc-h{padding:12px}.tc-c{padding:8px 4px 9px 12px}.tc-c b{font-size:.76rem}.tc-c small{font-size:.6rem}.tc-h .st{white-space:nowrap}}
+@media (max-width:700px){.tc-spec{grid-template-columns:1.75fr 1fr 1.05fr .95fr}.tc.dev .tc-h{flex-wrap:wrap}.tc.dev .tc-t{flex:1 1 calc(100% - 64px)}.tc.dev .st{margin:-6px 0 0 60px}}

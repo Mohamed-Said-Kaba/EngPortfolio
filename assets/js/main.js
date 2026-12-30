@@ -345,12 +345,12 @@
   }
   function toolFiche(x, i) {
     var U = D.site.ui;
-    var shot = el('button', { type: 'button', class: 'tf-shot', 'aria-label': t(U.t_capture) + ' ' + x.name, onclick: function () { openWork({ title: x.name + ' ' + x.version, summary: x.subtitle, images: [{ src: x.capture, caption: x.captureLabel || U.t_capture }] }, 0); } }, [
+    var shot = el('button', { type: 'button', class: 'tf-shot', 'aria-label': t(U.t_capture) + ' ' + x.name, onclick: function () { openWork({ title: (x.name + ' ' + (x.version || '')).trim(), summary: x.subtitle, images: [{ src: x.capture, caption: x.captureLabel || U.t_capture }] }, 0); } }, [
       el('img', { src: x.capture, alt: t(x.captureLabel || U.t_capture) + ' ' + x.name, loading: 'lazy' }),
       el('span', { class: 'tf-shot-cap', text: t(x.captureLabel || U.t_capture) })
     ]);
     var info = el('div', { class: 'tf-info' }, [
-      el('div', { class: 'tf-top' }, [el('span', { class: 'st prod', text: t(x.badge || U.t_live) }), el('span', { class: 'tf-ver', text: x.version })]),
+      el('div', { class: 'tf-top' }, [el('span', { class: 'st prod', text: t(x.badge || U.t_live) }), el('span', { class: 'tf-ver', text: [t(U['tk_' + x.kind]), x.host, t(x.date), x.version].filter(Boolean).join(' · ') })]),
       el('h3', { text: x.name }),
       el('div', { class: 'tf-sub', text: t(x.subtitle) }),
       el('div', { class: 'tf-block' }, [el('b', { text: t(U.t_problem) }), el('p', { text: t(x.problem) })]),
@@ -368,30 +368,48 @@
     ]);
     return el('article', { class: 'tf' + (i % 2 ? ' rev' : '') }, [shot, info]);
   }
+  function toolSpecs(x) {
+    var U = D.site.ui;
+    return el('span', { class: 'tc-spec' }, [['kind', t(U['tk_' + x.kind])], ['host', x.host], ['date', t(x.date)], ['version', x.version]].map(function (c) {
+      return c[1] ? el('span', { class: 'tc-c ' + c[0] + (c[0] === 'kind' ? ' k-' + x.kind : '') }, [el('small', { text: t(U['tm_' + c[0]]) }), el('b', { text: c[1] })]) : null;
+    }));
+  }
   function renderTools() {
     var T = D.tools, U = D.site.ui; if (!T) return null;
     var kids = [head(t(U.h_tools), t(U.lead_tools))];
     var grid = el('div', { class: 'tc-grid' });
+    var cards = {};
     (T.live || []).forEach(function (x, i) {
       var det = toolFiche(x, 0);
       det.querySelectorAll('.tf-block').forEach(function (bl) { if (bl.querySelector('.tf-steps')) bl.remove(); });
       var open = function () { openPanel(det); };
-      grid.appendChild(el('button', { type: 'button', class: 'tc', onclick: open }, [
-        el('img', { src: x.capture, alt: '', loading: 'lazy' }),
-        el('span', { class: 'tc-t' }, [el('b', { text: x.name }), el('i', { text: x.version }), el('small', { text: t(x.subtitle) })]),
-        icon('arrow')]));
+      cards[x.id] = (el('button', { type: 'button', class: 'tc', onclick: open }, [
+        el('span', { class: 'tc-h' }, [
+          el('img', { src: x.capture, alt: '', loading: 'lazy' }),
+          el('span', { class: 'tc-t' }, [el('b', { text: x.name }), el('small', { text: t(x.subtitle) })]),
+          icon('arrow')]),
+        toolSpecs(x)]));
     });
-    kids.push(grid);
-    var more = el('div', { class: 'tf-more' }, (T.dev || []).map(function (n) {
-      return el('div', { class: 'tf-dev' }, [icon('code'), el('b', { text: n }), el('span', { class: 'st dev', text: t(U.t_dev) })]);
-    }));
     if (T.pfe) {
       var p = T.pfe, has = p.images && p.images.length;
-      more.appendChild(el('div', { class: 'tf-dev pfe' }, [icon('building'), el('div', null, [el('b', { text: p.name }), el('span', { class: 'tf-pfe-line', text: t(p.line) })]),
-        has ? el('button', { type: 'button', class: 'btn ghost sm', onclick: function () { openWork({ title: p.name, summary: p.line, tags: p.stack, images: p.images }, 0); } }, [icon('images'), String(p.images.length)])
-            : el('span', { class: 'st pfe', text: t(U.t_pfe) + ' · ' + t(U.t_pfeSoon) })]));
+      cards[p.id] = (el(has ? 'button' : 'div', has ? { type: 'button', class: 'tc', onclick: function () { openWork({ title: p.name, summary: p.line, tags: p.stack, images: p.images }, 0); } } : { class: 'tc flat' }, [
+        el('span', { class: 'tc-h' }, [
+          el('span', { class: 'tc-i' }, [icon('building')]),
+          el('span', { class: 'tc-t' }, [el('b', { text: p.name }), el('small', { text: t(p.line) })]),
+          has ? icon('arrow') : null]),
+        toolSpecs(p)]));
     }
-    kids.push(more);
+    (T.dev || []).forEach(function (x) {
+      cards[x.id] = (el('div', { class: 'tc flat dev' }, [
+        el('span', { class: 'tc-h' }, [
+          el('span', { class: 'tc-i' }, [icon('code')]),
+          el('span', { class: 'tc-t' }, [el('b', { text: x.name }), x.line ? el('small', { text: t(x.line) }) : null]),
+          el('span', { class: 'st ' + (x.status === 'soon' ? 'pfe' : 'dev'), text: t(x.status === 'soon' ? U.t_soon : U.t_dev) })]),
+        toolSpecs(x)]));
+    });
+    var order = T.order || [];
+    order.concat(Object.keys(cards).filter(function (k) { return order.indexOf(k) < 0; })).forEach(function (k) { if (cards[k]) grid.appendChild(cards[k]); });
+    kids.push(grid);
     return section('outils', '', kids);
   }
 

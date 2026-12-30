@@ -1,15 +1,21 @@
 // Outils sur l'API Robot (section "Outils").
 // "live" : outils en usage au bureau d'études, présentés en fiche complète.
 // "video" : chemin d'une vidéo MP4 (ex. "assets/video/footing-loads.mp4") ou lien YouTube ; laisser "" tant qu'elle n'est pas prête.
-// "dev" : outils en cours d'amélioration, affichés par leur nom seulement.
+// "dev" : outils en cours d'amélioration, affichés par leur nom et leur fiche technique.
+// "kind" : "macro" (Macro VBA), "dynamo" (Script Dynamo) ou "plugin" (Plug-in) ; "host" : logiciel hôte.
+// "order" : ordre d'affichage des cartes (par "id") ; "status": "soon" affiche "Fiche en préparation".
+// "date" et "version" : laisser "" si inconnu, la case ne s'affiche pas.
 // "pfe" : JESA Takeoffs, projet de fin d'études ; "images" à compléter avec les visuels retraités.
 window.SITE = window.SITE || {};
 window.SITE.tools = {
   "live": [
     {
       "id": "wallfdn",
-      "name": "WALL FOUNDATION",
-      "version": "Dynamo + Python",
+      "name": "Wall Tank Foundation",
+      "kind": "dynamo",
+      "host": "Robot",
+      "date": "2024 - 2026",
+      "version": "",
       "badge": {
         "fr": "Développé chez JESA",
         "en": "Built at JESA"
@@ -236,7 +242,10 @@ window.SITE.tools = {
     },
     {
       "id": "footing",
-      "name": "FOOTING LOADS",
+      "name": "Footing Loads",
+      "kind": "macro",
+      "host": "Robot",
+      "date": "2026",
       "version": "v3.1",
       "subtitle": {
         "fr": "Semelle filante sous voile sismique",
@@ -306,7 +315,10 @@ window.SITE.tools = {
     },
     {
       "id": "raft",
-      "name": "RAFT LOADS",
+      "name": "Raft Loads Foundation",
+      "kind": "macro",
+      "host": "Robot",
+      "date": "2026",
       "version": "v1.3",
       "subtitle": {
         "fr": "Des réactions d'appui aux actions sur le radier",
@@ -372,7 +384,10 @@ window.SITE.tools = {
     },
     {
       "id": "panel",
-      "name": "PanelShellCut",
+      "name": "Transfer Slab Cut",
+      "kind": "macro",
+      "host": "Robot",
+      "date": "2026",
       "version": "v2.0",
       "subtitle": {
         "fr": "Coupes sur panneaux : effort tranchant et poinçonnement",
@@ -441,14 +456,22 @@ window.SITE.tools = {
       "video": ""
     }
   ],
+  "order": ["analytix", "wallfdn", "raft", "pump", "footing", "panel", "seismic", "takeoffs", "vertical", "beam"],
   "dev": [
-    "VERTICAL DESIGN",
-    "BEAM DESIGN",
-    "SLAB TRANSFER",
-    "SEISMIC CHECK"
+    { "id": "analytix", "name": "CAP Analytix", "kind": "plugin", "host": "Revit", "date": "2026", "version": "v1.1", "status": "soon",
+      "line": { "fr": "Crée et contrôle le modèle analytique à partir du modèle physique", "en": "Creates and checks the analytical model from the physical model" } },
+    { "id": "pump", "name": "Pump Foundation Design", "kind": "dynamo", "host": "Robot", "date": "2025", "version": "", "status": "soon" },
+    { "id": "seismic", "name": "Seismic Check", "kind": "macro", "host": "Robot", "date": "2026", "version": "v1.0" },
+    { "id": "vertical", "name": "Vertical Design", "kind": "macro", "host": "Robot", "date": "2026", "version": "v0.2" },
+    { "id": "beam", "name": "Beam Design", "kind": "macro", "host": "Robot", "date": "", "version": "" }
   ],
   "pfe": {
+    "id": "takeoffs",
     "name": "JESA Takeoffs",
+    "kind": "plugin",
+    "host": "Revit",
+    "date": "2024",
+    "version": "",
     "line": {
       "fr": "Projet de fin d'études chez JESA : extension Revit qui lit la maquette et sort les métrés en Excel.",
       "en": "Final-year project at JESA: a Revit add-in that reads the model and exports quantities to Excel."
