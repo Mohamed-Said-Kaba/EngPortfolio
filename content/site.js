@@ -88,7 +88,7 @@ window.SITE.site = {
     "lead_edu": { "fr": "Modules de formation", "en": "Training modules" },
     "edu_projects": { "fr": "Projets académiques réalisés", "en": "Academic projects" },
     "h_contact": { "fr": "Travaillons ensemble", "en": "Let's work together" },
-    "lead_contact": { "fr": "Un bâtiment, une infrastructure, un appel d'offres ou un calcul à automatiser : écrivez-moi.", "en": "A building, an infrastructure project, a tender or a calculation to automate: get in touch." },
+    "lead_contact": { "fr": "Un bâtiment, une infrastructure, un appel d'offres ou un outil sur mesure pour votre workflow : écrivez-moi.", "en": "A building, an infrastructure project, a tender or a custom tool for your workflow: get in touch." },
     "phone": { "fr": "Téléphone", "en": "Phone" },
     "writeMe": { "fr": "M'écrire", "en": "Email me" },
     "mailSubject": { "fr": "Prise de contact via votre portfolio", "en": "Contact via your portfolio" },
